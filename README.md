@@ -80,7 +80,7 @@ This list helps you build that foundation — for free.
 |----------|-----------|-----------|--------|-----------|-----------|-------|
 | [GitHub](https://github.com) | 86 | mixed | medium | ✅ Open | 97/100 | Profile README + pinned repos. Tier 1 asset for developers. |
 | [SourceForge](https://sourceforge.net) | 69 | nofollow | hard | ✅ Open | 90/100 | Open source project hosting. |
-| [HuggingFace](https://huggingface.co) | 63 | mixed | medium | ✅ Open | 90/100 | AI/ML model hosting with profile pages. |
+| [HuggingFace](https://huggingface.co) | 63 | mixed | medium | ✅ Open | 91/100 | AI/ML model hosting with profile pages. |
 | [Bitbucket](https://bitbucket.org) | 62 | dofollow | low | ✅ Open | 91/100 | Atlassian git hosting with public profiles. |
 | [GitLab](https://gitlab.com) | 62 | dofollow | low | ✅ Open | 87/100 | Alternative to GitHub with profile pages. |
 | [DEV.to](https://dev.to) | 61 | dofollow | low | ✅ Open | 91/100 | Publish articles with canonical URLs back to your site. |
@@ -239,7 +239,7 @@ This list helps you build that foundation — for free.
 | [Reddit](https://reddit.com) | 80 | nofollow | low | ❌ Blocked | 59/100 | Subreddit participation, profile links. |
 | [DZone](https://dzone.com) | 55 | mixed | medium | ✅ Open | 71/100 | Developer content zone. |
 | [Slashdot](https://slashdot.org) | 55 | mixed | medium | ✅ Open | 74/100 | Tech news discussion. |
-| [Spiceworks](https://community.spiceworks.com) | 48 | dofollow | low | ⚠️ 2/5 | 55/100 | IT professional community. |
+| [Spiceworks](https://community.spiceworks.com) | 48 | dofollow | low | ⚠️ 3/5 | 58/100 | IT professional community. |
 | [GrowthHackers](https://growthhackers.com) | 47 | dofollow | low | ✅ Open | 73/100 | Growth marketing community. |
 | [WebmasterWorld](https://www.webmasterworld.com) | 46 | mixed | medium | ⚠️ 4/5 | 72/100 | SEO and webmaster forum. |
 | [SitePoint](https://community.sitepoint.com) | 33 | mixed | medium | ✅ Open | 53/100 | Web dev community forums. |

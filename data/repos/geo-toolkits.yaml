@@ -107,3 +107,15 @@
   maintained: true
   license: MIT
   pushedAt: 2026-08-10
+
+- name: citedby-check
+  repo: citedby-eu/citedby-check
+  url: https://github.com/citedby-eu/citedby-check
+  category: geo-toolkits
+  description: MIT CLI and GitHub Action that fetches a site over plain HTTP (no JavaScript), checks AI-crawler access in robots.txt, server-rendered text, Organization and Product JSON-LD and llms.txt, and prints a fix per failing check. No account or API key.
+  stars: 0
+  language: JavaScript
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-06

@@ -1,6 +1,6 @@
 # Awesome GEO [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of **158 free platforms** and **66 open-source repos & tools** for **Generative Engine Optimization (GEO)** — SEO for the AI era.
+> A curated list of **158 free platforms** and **67 open-source repos & tools** for **Generative Engine Optimization (GEO)** — SEO for the AI era.
 >
 > Browse it with scores, search and free tools at **[geo.deeflect.com](https://geo.deeflect.com)**.
 
@@ -26,7 +26,7 @@ This list helps you build that foundation — for free.
 | Metric | Count |
 |--------|-------|
 | Total platforms | 158 |
-| Open-source repos & tools | 66 |
+| Open-source repos & tools | 67 |
 | Automated checks completed | 158 |
 | Representative public pages seeded | 99 |
 | Root-fallback checks | 59 |
@@ -50,7 +50,7 @@ This list helps you build that foundation — for free.
   - [Research & Frameworks](#research--frameworks) (10)
   - [llms.txt Ecosystem](#llmstxt-ecosystem) (12)
   - [AI Crawler Management](#ai-crawler-management) (4)
-  - [GEO Monitoring & Tracking](#geo-monitoring--tracking) (9)
+  - [GEO Monitoring & Tracking](#geo-monitoring--tracking) (10)
   - [Structured Data & Schema](#structured-data--schema) (6)
   - [GEO Toolkits](#geo-toolkits) (9)
   - [Agent-Readable Content](#agent-readable-content) (2)
@@ -487,6 +487,7 @@ This list helps you build that foundation — for free.
 | [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) | ⭐ 326 | 🔧 Tool | TypeScript | Self-hosted AI visibility tracker with a dashboard, MCP server, and CLI. Scores brand mentions, position, citations, and sentiment in ChatGPT, Perplexity, Gemini, and Google AI Mode; collects answers through paid Bright Data calls. |
 | [Searchstack AEO](https://github.com/alexpospekhov/searchstack-aeo) | ⭐ 115 | 🔧 Tool | Python | CLI stack for monitoring visibility across Google, AI Overviews, ChatGPT, Perplexity, Claude, and Grok with markdown reports. |
 | [gego](https://github.com/AI2HU/gego) | ⭐ 109 | 🔧 Tool | Go | Open-source GEO tracker — schedules prompts across LLMs, extracts keywords, tracks visibility over time. |
+| [Marmalade](https://github.com/AlexjComeau/marmalade) | ⭐ 93 | 🔧 Tool | Python | Local AI visibility tracker. Asks ChatGPT, Gemini, Perplexity, Copilot, Google AI Mode, AI Overviews and Claude your buyers' questions, scores who gets named and cited with a noise band, and ranks the pages to write. CLI, MCP server and a free AI crawler audit. |
 | [AiCMO](https://github.com/AICMO/ai-cmo) | ⭐ 57 | 🔧 Tool | Vue | Open-source AI SEO platform. Monitor brand visibility across ChatGPT, Claude, Perplexity, Gemini. Self-hostable. |
 | [SEO & AI Search Dashboard](https://github.com/codyschneiderx/seo-ai-search-dashboard) | ⭐ 32 | 🔧 Tool | HTML | Open-source dashboard template for SEO and AI-search performance, with GA4, Search Console, Ads, and AI referral panels. |
 
@@ -613,6 +614,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [LLM Pulse Brand Mention Checker](https://llmpulse.ai/brand-mention-checker): one free report per email covering mentions, citations and sentiment in ChatGPT, Perplexity, Gemini, AI Mode and AI Overviews; submitting also subscribes you to its newsletter
 - [Bing Webmaster Tools](https://www.bing.com/webmasters): free account; the AI Performance report shows citations in Copilot and Bing AI answers
 - [Google Search Console generative AI reports](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports): impressions by page, country, device and date in AI Overviews and AI Mode, for all websites since August 31, 2026
+- [SagBot](https://sagbot.app/): free AI-readiness scan of one domain: robots.txt rules for 24 AI crawlers, Content-Signal, llms.txt, Markdown for agents, JSON-LD entity and sameAs, with a fix for each failed check; 3 scans a day without an account. AI visibility checks are paid
 
 ### AI Crawler User-Agents
 
@@ -704,6 +706,7 @@ Tokens and purposes as stated in each vendor's docs (linked). Tokens marked *rob
 - [Goodie: AI Citations & News Publishers](https://higoodie.com/blog/publishers-and-ai-search-study/) — 31M citations (October 2025–July 2026) and robots.txt audits of 105 publishers; blocking only affects labs that honor it
 - [Superlines: 60+ AI Search Statistics](https://www.superlines.io/articles/ai-search-statistics/) — Verified data points on visibility, citations, and traffic across ChatGPT, Perplexity, and AI Mode
 - [Superlines: State of GEO Q1 2026](https://www.superlines.io/articles/the-state-of-geo-in-q1-2026) — Quarterly benchmarks and market data
+- [Mimetic: Most llms.txt files on online stores were written by the platform](https://trymimetic.com/research/llms-txt-online-stores): vendor study of 22,684 online stores, September to November 2026; 63% serve an llms.txt, but 51% have the default file from their platform, such as Shopify or Wix, and 12% published their own
 
 ### Practitioner Tests
 

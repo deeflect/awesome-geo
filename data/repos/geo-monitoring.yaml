@@ -107,3 +107,15 @@
   maintained: true
   license: MIT
   pushedAt: 2026-11-11
+
+- name: Marmalade
+  repo: AlexjComeau/marmalade
+  url: https://github.com/AlexjComeau/marmalade
+  category: geo-monitoring
+  description: Local AI visibility tracker. Asks ChatGPT, Gemini, Perplexity, Copilot, Google AI Mode, AI Overviews and Claude your buyers' questions, scores who gets named and cited with a noise band, and ranks the pages to write. CLI, MCP server and a free AI crawler audit.
+  stars: 93
+  language: Python
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-06

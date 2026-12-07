@@ -29,31 +29,31 @@
   url: https://github.com/gbessoni/seobuild-onpage
   category: geo-toolkits
   description: AI agent that writes pages for Google ranking and LLM citation, formerly SEO AGI. Built on DeerFlow with competitive analysis and entity consensus.
-  stars: 265
+  stars: 268
   language: Python
   type: tool
   maintained: true
-  license: null
-  pushedAt: 2026-10-20
+  license: MIT
+  pushedAt: 2026-12-01
 
 - name: Open SEO
   repo: every-app/open-seo
   url: https://github.com/every-app/open-seo
   category: geo-toolkits
   description: Self-hosted open-source SEO tool — keyword research, competitor analysis, backlink tracking, technical audits. AI-native.
-  stars: 27357
+  stars: 29978
   language: TypeScript
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-11-11
+  pushedAt: 2026-12-05
 
 - name: SEOnaut
   repo: StJudeWasHere/seonaut
   url: https://github.com/StJudeWasHere/seonaut
   category: geo-toolkits
   description: Open-source SEO audit tool — crawls sites for broken links, redirects, missing meta tags, heading issues. Self-hostable.
-  stars: 867
+  stars: 885
   language: Go
   type: tool
   maintained: true
@@ -70,38 +70,38 @@
   type: tool
   maintained: true
   license: GPL-2.0
-  pushedAt: 2026-10-19
+  pushedAt: 2026-11-26
 
 - name: SEO Audit Console
   repo: houtini-ai/seo-audit
   url: https://github.com/houtini-ai/seo-audit
   category: geo-toolkits
   description: MCP server that gathers raw technical SEO audit data from Google Search Console, a first-party crawl, DataForSEO and Majestic. Replaces houtini SEO Crawler MCP and GEO Analyzer.
-  stars: 101
+  stars: 109
   language: TypeScript
   type: tool
   maintained: true
-  license: Apache-2.0
-  pushedAt: 2026-11-11
+  license: null
+  pushedAt: 2026-12-05
 
 - name: The Website Specification
   repo: jdevalk/specification.website
   url: https://github.com/jdevalk/specification.website
   category: geo-toolkits
   description: Sourced, platform-agnostic website spec covering HTML, accessibility, security, SEO and agent-readiness, including llms.txt. Has an MCP server.
-  stars: 923
+  stars: 930
   language: TypeScript
   type: reference
   maintained: true
   license: null
-  pushedAt: 2026-11-11
+  pushedAt: 2026-12-07
 
 - name: GeoLook
   repo: aigclink/geolook
   url: https://github.com/aigclink/geolook
   category: geo-toolkits
   description: Self-hosted GEO platform that samples AI engine answers, audits a site, and turns gaps into tickets and verification runs.
-  stars: 814
+  stars: 846
   language: Python
   type: tool
   maintained: true

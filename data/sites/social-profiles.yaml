@@ -37,7 +37,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 82
   geoTier: high
   geoSignals:
@@ -85,7 +85,7 @@
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 72
   geoTier: medium
   geoSignals:
@@ -106,7 +106,7 @@
   effort: medium
   description: Link-in-bio alternative.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -155,7 +155,7 @@
   effort: medium
   description: Decentralized microblogging.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -204,7 +204,7 @@
   effort: low
   description: One-page personal sites.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -253,7 +253,7 @@
   effort: medium
   description: Developer news with profiles.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -302,7 +302,7 @@
   effort: low
   description: Community platform with server listings.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -378,7 +378,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 84
   geoTier: high
   geoSignals:
@@ -399,7 +399,7 @@
   effort: low
   description: Photo sharing with profile links.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -448,7 +448,7 @@
   effort: medium
   description: Book reviews with author profiles.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -524,7 +524,7 @@
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 77
   geoTier: high
   geoSignals:
@@ -545,7 +545,7 @@
   effort: medium
   description: Photo/video with bio link.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -594,7 +594,7 @@
   effort: medium
   description: Film reviews with profiles.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -643,7 +643,7 @@
   effort: medium
   description: Link-in-bio platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -692,7 +692,7 @@
   effort: medium
   description: Federated social profile
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -741,7 +741,7 @@
   effort: low
   description: Personal CRM, formerly Clay.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -790,7 +790,7 @@
   effort: medium
   description: Professional profiles for devs.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -839,7 +839,7 @@
   effort: medium
   description: Visual bookmarking with profile links.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -888,7 +888,7 @@
   effort: low
   description: Podcast hosting with profiles, formerly Spotify for Podcasters.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -936,7 +936,7 @@
   effort: low
   description: Messaging with public channels.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -985,7 +985,7 @@
   effort: medium
   description: Meta microblogging platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -1034,7 +1034,7 @@
   effort: medium
   description: Short video with bio link.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -1083,7 +1083,7 @@
   effort: medium
   description: Streaming platform with bio links.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1132,7 +1132,7 @@
   effort: medium
   description: Video hosting with profiles.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -1181,7 +1181,7 @@
   effort: low
   description: Meta messaging channels.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -1257,7 +1257,7 @@
     bytespider: blocked
   indexable: false
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 47
   geoTier: low
   geoSignals:
@@ -1305,7 +1305,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 91
   geoTier: high
   geoSignals:

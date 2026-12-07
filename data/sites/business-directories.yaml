@@ -10,7 +10,7 @@
   effort: low
   description: Small business networking.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -86,7 +86,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 88
   geoTier: high
   geoSignals:
@@ -107,7 +107,7 @@
   effort: hard
   description: App development directory.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -156,7 +156,7 @@
   effort: low
   description: Apple Maps business listings.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -204,7 +204,7 @@
   effort: low
   description: Business accreditation directory.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -253,7 +253,7 @@
   effort: medium
   description: Bing business listings.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -302,7 +302,7 @@
   effort: low
   description: Small business content sharing.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -351,7 +351,7 @@
   effort: medium
   description: Software comparison directory.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -488,7 +488,7 @@
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 78
   geoTier: high
   geoSignals:
@@ -509,7 +509,7 @@
   effort: medium
   description: Agency directory for design/dev.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -585,7 +585,7 @@
     bytespider: blocked
   indexable: false
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 63
   geoTier: medium
   geoSignals:
@@ -606,7 +606,7 @@
   effort: low
   description: Location-based business listings.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -655,7 +655,7 @@
   effort: medium
   description: Software review platform.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -704,7 +704,7 @@
   effort: medium
   description: Company reviews and salaries.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -780,7 +780,7 @@
     bytespider: allowed
   indexable: false
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 72
   geoTier: medium
   geoSignals:
@@ -828,7 +828,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 76
   geoTier: high
   geoSignals:
@@ -847,7 +847,7 @@
   effort: medium
   description: International business directory.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -923,7 +923,7 @@
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 80
   geoTier: high
   geoSignals:
@@ -944,7 +944,7 @@
   effort: medium
   description: Small business directory.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1020,7 +1020,7 @@
     bytespider: allowed
   indexable: false
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 79
   geoTier: high
   geoSignals:
@@ -1041,7 +1041,7 @@
   effort: medium
   description: Agency matching platform.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1090,7 +1090,7 @@
   effort: medium
   description: Developer company directory.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1237,7 +1237,7 @@
   effort: medium
   description: Local business reviews.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked

@@ -1,10 +1,10 @@
 # Awesome GEO [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of **158 free platforms** and **67 open-source repos & tools** for **Generative Engine Optimization (GEO)** — SEO for the AI era.
+> A curated list of **158 free platforms** and **69 open-source repos & tools** for **Generative Engine Optimization (GEO)** — SEO for the AI era.
 >
 > Browse it with scores, search and free tools at **[geo.deeflect.com](https://geo.deeflect.com)**.
 
-[Browse platforms](#platforms) · [Find tools](#open-source-repos--tools) · [Suggest a resource](https://github.com/deeflect/awesome-geo/issues/new/choose)
+[Browse platforms](#platforms) · [Find tools](#open-source-repos--tools) · [Free audit tools](https://geo.deeflect.com/tools/) · [Hire a GEO Sprint](https://www.dee.agency/services/geo/?utm_source=awesomegeo&utm_medium=readme) · [Suggest a resource](https://github.com/deeflect/awesome-geo/issues/new/choose)
 
 ## Why GEO?
 
@@ -26,7 +26,7 @@ This list helps you build that foundation — for free.
 | Metric | Count |
 |--------|-------|
 | Total platforms | 158 |
-| Open-source repos & tools | 67 |
+| Open-source repos & tools | 69 |
 | Automated checks completed | 158 |
 | Representative public pages seeded | 99 |
 | Root-fallback checks | 59 |
@@ -47,14 +47,14 @@ This list helps you build that foundation — for free.
 - [Niche Directories](#niche-directories) (13)
 - [Social Bookmarking](#social-bookmarking) (8)
 - [Open-Source Repos & Tools](#open-source-repos--tools)
-  - [Research & Frameworks](#research--frameworks) (10)
+  - [Research & Frameworks](#research--frameworks) (11)
   - [llms.txt Ecosystem](#llmstxt-ecosystem) (12)
   - [AI Crawler Management](#ai-crawler-management) (4)
   - [GEO Monitoring & Tracking](#geo-monitoring--tracking) (10)
   - [Structured Data & Schema](#structured-data--schema) (6)
   - [GEO Toolkits](#geo-toolkits) (9)
   - [Agent-Readable Content](#agent-readable-content) (2)
-  - [Agent Skills & MCP Servers](#agent-skills--mcp-servers) (14)
+  - [Agent Skills & MCP Servers](#agent-skills--mcp-servers) (15)
 - [AI Discoverability](#ai-discoverability)
 - [Research & Reading](#research--reading)
 - [Contributing](#contributing)
@@ -184,10 +184,10 @@ This list helps you build that foundation — for free.
 | [Blogger](https://www.blogger.com) | 70 | dofollow | low | ✅ Open | 88/100 | Google blogging platform. |
 | [Tumblr](https://www.tumblr.com) | 70 | mixed | medium | ⚠️ 3/5 | 80/100 | Microblogging platform. |
 | [Issuu](https://issuu.com) | 69 | dofollow | low | ✅ Open | 86/100 | Digital publication platform. |
-| [SlideShare](https://www.slideshare.net) | 68 | mixed | medium | ✅ Open | 85/100 | Presentation sharing platform. |
+| [SlideShare](https://www.slideshare.net) | 68 | mixed | medium | ⚠️ 4/5 | 81/100 | Presentation sharing platform. |
 | [WordPress.com](https://wordpress.com) | 66 | dofollow | low | ✅ Open | 87/100 | Hosted WordPress blogs. |
 | [Notion](https://www.notion.com) | 65 | dofollow | low | ✅ Open | 85/100 | Published Notion pages. |
-| [Scribd](https://www.scribd.com) | 65 | mixed | medium | ✅ Open | 85/100 | Document sharing platform. |
+| [Scribd](https://www.scribd.com) | 65 | mixed | medium | ⚠️ 4/5 | 81/100 | Document sharing platform. |
 | [CSS-Tricks](https://css-tricks.com) | 60 | dofollow | low | ✅ Open | 82/100 | Frontend dev resource. |
 | [Smashing Magazine](https://www.smashingmagazine.com) | 60 | dofollow | low | ✅ Open | 84/100 | Web dev publication accepting articles. |
 | [Substack](https://substack.com) | 60 | dofollow | low | ✅ Open | 88/100 | Newsletter platform with web presence. |
@@ -433,16 +433,17 @@ This list helps you build that foundation — for free.
 
 | Repository | Stars | Type | Language | Description |
 |------------|-------|------|----------|-------------|
-| [Awesome Generative Engine Optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization) | ⭐ 540 | 📚 Reference | — | Curated guide to GEO resources — guides, tools, and research for AI search visibility. |
-| [GEO (Princeton)](https://github.com/GEO-optim/GEO) | ⭐ 350 | 🔬 Research | Python | Original GEO research from Princeton — KDD '24 paper with GEO-BENCH benchmark. Proves 40% visibility boost. |
-| [AutoGEO](https://github.com/cxcscmu/AutoGEO) | ⭐ 238 | 🔬 Research | Python | ICLR '26 framework that learns generative-engine preferences and rewrites web content for higher visibility while preserving utility. |
-| [Awesome GEO (luka2chat)](https://github.com/luka2chat/awesome-geo) | ⭐ 132 | 📚 Reference | — | Broad curated GEO resource list covering research papers, tools, AI search engines, analytics, communities, and checklists. |
-| [Awesome GEO (Research)](https://github.com/DavidHuji/Awesome-GEO) | ⭐ 128 | 📚 Reference | — | Curated collection of GEO research papers and academic resources. |
-| [E-GEO](https://github.com/psbagga17/E-GEO) | ⭐ 51 | 🔬 Research | Python | E-commerce GEO benchmark with 7,000+ product queries and experiments on rewriting heuristics for generative shopping engines. |
-| [AgenticGEO](https://github.com/AIcling/agentic_geo) | ⭐ 46 | 🔬 Research | Python | Self-evolving agentic GEO system using strategy memory and a surrogate critic to adapt content optimization to black-box engines. |
-| [MAGEO](https://github.com/Wu-beining/MAGEO) | ⭐ 37 | 🔬 Research | Python | ACL '26 multi-agent GEO framework that learns reusable, engine-specific optimization strategies with fidelity-aware evaluation. |
+| [Awesome Generative Engine Optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization) | ⭐ 549 | 📚 Reference | — | Curated guide to GEO resources — guides, tools, and research for AI search visibility. |
+| [GEO (Princeton)](https://github.com/GEO-optim/GEO) | ⭐ 356 | 🔬 Research | Python | Original GEO research from Princeton — KDD '24 paper with GEO-BENCH benchmark. Proves 40% visibility boost. |
+| [AutoGEO](https://github.com/cxcscmu/AutoGEO) | ⭐ 240 | 🔬 Research | Python | ICLR '26 framework that learns generative-engine preferences and rewrites web content for higher visibility while preserving utility. |
+| [Awesome GEO (luka2chat)](https://github.com/luka2chat/awesome-geo) | ⭐ 138 | 📚 Reference | — | Broad curated GEO resource list covering research papers, tools, AI search engines, analytics, communities, and checklists. |
+| [Awesome GEO (Research)](https://github.com/DavidHuji/Awesome-GEO) | ⭐ 129 | 📚 Reference | — | Curated collection of GEO research papers and academic resources. |
+| [E-GEO](https://github.com/psbagga17/E-GEO) | ⭐ 53 | 🔬 Research | Python | E-commerce GEO benchmark with 7,000+ product queries and experiments on rewriting heuristics for generative shopping engines. |
+| [AgenticGEO](https://github.com/AIcling/agentic_geo) | ⭐ 47 | 🔬 Research | Python | Self-evolving agentic GEO system using strategy memory and a surrogate critic to adapt content optimization to black-box engines. |
+| [MAGEO](https://github.com/Wu-beining/MAGEO) | ⭐ 38 | 🔬 Research | Python | ACL '26 multi-agent GEO framework that learns reusable, engine-specific optimization strategies with fidelity-aware evaluation. |
 | [GEO Research Hub](https://github.com/Wu-beining/generative-engine-optimization-research-hub) | ⭐ 31 | 📚 Reference | TeX | Maintained GEO/AEO/AIO/GSEO research hub covering papers, benchmarks, code repos, platform rules, and research agendas. |
-| [C-SEO Bench](https://github.com/parameterlab/c-seo-bench) | ⭐ 20 | 🔬 Research | Jupyter Notebook | NeurIPS D&B '25 benchmark testing whether conversational SEO techniques improve rankings in AI-mediated search and recommendations. |
+| [C-SEO Bench](https://github.com/parameterlab/c-seo-bench) | ⭐ 22 | 🔬 Research | Jupyter Notebook | NeurIPS D&B '25 benchmark testing whether conversational SEO techniques improve rankings in AI-mediated search and recommendations. |
+| [GEO Basics](https://github.com/paladini/generative-engine-optimization-basic-guide) | ⭐ 14 | 📚 Reference | HTML | Open-source bilingual beginner guide to GEO (English and Brazilian Portuguese) covering discoverability, content structure, citations, crawler controls and measurement. |
 
 ### llms.txt Ecosystem
 
@@ -450,18 +451,18 @@ This list helps you build that foundation — for free.
 
 | Repository | Stars | Type | Language | Description |
 |------------|-------|------|----------|-------------|
-| [Firecrawl](https://github.com/firecrawl/firecrawl) | ⭐ 200.9k | 🔧 Tool | TypeScript | Web data API for AI — turn websites into LLM-ready markdown. llms.txt generation built in. |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) | ⭐ 217.9k | 🔧 Tool | TypeScript | Web data API for AI — turn websites into LLM-ready markdown. llms.txt generation built in. |
 | [llms.txt Specification](https://github.com/AnswerDotAI/llms-txt) | ⭐ 2.7k | 📐 Standard | Jupyter Notebook | The official llms.txt spec by Jeremy Howard. The standard for making your site AI-readable. |
-| [llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub) | ⭐ 926 | 📚 Reference | TypeScript | Largest directory of sites implementing llms.txt — reference list and tooling. |
-| [vitepress-plugin-llms](https://github.com/okineadev/vitepress-plugin-llms) | ⭐ 415 | 📦 Library | TypeScript | VitePress plugin that generates llms.txt, llms-full.txt, and Markdown versions of each docs page at build time. |
-| [create-llmstxt-py](https://github.com/firecrawl/create-llmstxt-py) | ⭐ 327 | 🔧 Tool | Python | Firecrawl Python generator for producing llms.txt files from websites. |
+| [llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub) | ⭐ 934 | 📚 Reference | TypeScript | Largest directory of sites implementing llms.txt — reference list and tooling. |
+| [vitepress-plugin-llms](https://github.com/okineadev/vitepress-plugin-llms) | ⭐ 422 | 📦 Library | TypeScript | VitePress plugin that generates llms.txt, llms-full.txt, and Markdown versions of each docs page at build time. |
+| [create-llmstxt-py](https://github.com/firecrawl/create-llmstxt-py) | ⭐ 328 | 🔧 Tool | Python | Firecrawl Python generator for producing llms.txt files from websites. |
 | [Nuxt LLMs](https://github.com/nuxt-content/nuxt-llms) | ⭐ 171 | 📦 Library | TypeScript | Nuxt module that generates and prerenders /llms.txt and optional /llms-full.txt documentation. |
 | [llmstxt](https://github.com/dotenvx/llmstxt) | ⭐ 149 | 🔧 Tool | JavaScript | CLI that converts sitemap.xml entries into llms.txt markdown links. |
-| [mkdocs-llmstxt](https://github.com/pawamoy/mkdocs-llmstxt) | ⭐ 132 | 📦 Library | Python | MkDocs plugin for generating /llms.txt and optional llms-full.txt from documentation sections. |
-| [Dualmark](https://github.com/dodopayments/dualmark) | ⭐ 123 | 🔧 Tool | TypeScript | Serves Markdown versions of pages to AI agents alongside HTML, chosen by HTTP content negotiation. |
+| [mkdocs-llmstxt](https://github.com/pawamoy/mkdocs-llmstxt) | ⭐ 133 | 📦 Library | Python | MkDocs plugin for generating /llms.txt and optional llms-full.txt from documentation sections. |
+| [Dualmark](https://github.com/dodopayments/dualmark) | ⭐ 127 | 🔧 Tool | TypeScript | Serves Markdown versions of pages to AI agents alongside HTML, chosen by HTTP content negotiation. |
 | [sphinx-llms-txt](https://github.com/jdillard/sphinx-llms-txt) | ⭐ 33 | 📦 Library | Python | Sphinx extension that generates a summary llms.txt and a combined llms-full.txt from the docs. |
-| [agentmarkup](https://github.com/agentmarkup/agentmarkup) | ⭐ 27 | 📦 Library | TypeScript | Build-time llms.txt, JSON-LD, Markdown mirrors, and AI crawler robots.txt rules for Vite, Astro, Next.js, and Nuxt, plus a CLI for any static output and a live audit tool. |
-| [llms-generator](https://github.com/Francesco-Fera/llms-generator) | ⭐ 26 | 🔧 Tool | TypeScript | Free no-code tool for generating llms.txt files for LLM SEO compliance. |
+| [agentmarkup](https://github.com/agentmarkup/agentmarkup) | ⭐ 29 | 📦 Library | TypeScript | Build-time llms.txt, JSON-LD, Markdown mirrors, and AI crawler robots.txt rules for Vite, Astro, Next.js, and Nuxt, plus a CLI for any static output and a live audit tool. |
+| [llms-generator](https://github.com/Francesco-Fera/llms-generator) | ⭐ 27 | 🔧 Tool | TypeScript | Free no-code tool for generating llms.txt files for LLM SEO compliance. |
 
 ### AI Crawler Management
 
@@ -470,7 +471,7 @@ This list helps you build that foundation — for free.
 | Repository | Stars | Type | Language | Description |
 |------------|-------|------|----------|-------------|
 | [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) | ⭐ 4.3k | 📚 Reference | Python | Community-maintained list of AI bots to block. Generates robots.txt, .htaccess, nginx, HAProxy configs. |
-| [GEOInflow](https://github.com/yaojingang/GEOInflow) | ⭐ 836 | 🔧 Tool | TypeScript | Self-hosted analytics for AI crawler visits, AI search referrals, server crawl logs and content coverage. |
+| [GEOInflow](https://github.com/yaojingang/GEOInflow) | ⭐ 897 | 🔧 Tool | TypeScript | Self-hosted analytics for AI crawler visits, AI search referrals, server crawl logs and content coverage. |
 | [AI Training Opt-Out](https://github.com/healsdata/ai-training-opt-out) | ⭐ 160 | 📚 Reference | HTML | Reference repo for AI training opt-out tags, headers, robots.txt directives, and .well-known patterns. |
 | [geo-monitor](https://github.com/tianpengg/geo-monitor) | ⭐ 99 | 🔧 Tool | HTML | Self-hosted AI crawler monitor that reads Nginx or OpenResty access logs and verifies crawler sources. README mostly in Chinese. |
 
@@ -480,16 +481,16 @@ This list helps you build that foundation — for free.
 
 | Repository | Stars | Type | Language | Description |
 |------------|-------|------|----------|-------------|
-| [Elmo](https://github.com/elmohq/elmo) | ⭐ 593 | 🔧 Tool | TypeScript | Self-hosted AI visibility platform. Tracks how ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews mention and cite a brand, with share of voice and citation analysis. |
-| [GEOrank](https://github.com/yaojingang/GEORank) | ⭐ 536 | 🔧 Tool | Python | Self-hosted GEO workbench. Diagnoses site and brand visibility in AI search (schema, meta, readability, citation signals) and turns results into Q&A, action plans, and keyword lists. Chinese and English docs. |
-| [Limelit Open](https://github.com/limelit-co/open) | ⭐ 442 | 🔧 Tool | Go | Self-hosted AI visibility tracker for ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews and AI Mode. Single Go binary with SQLite and an MCP server. |
+| [Elmo](https://github.com/elmohq/elmo) | ⭐ 813 | 🔧 Tool | TypeScript | Self-hosted AI visibility platform. Tracks how ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews mention and cite a brand, with share of voice and citation analysis. |
+| [GEOrank](https://github.com/yaojingang/GEORank) | ⭐ 559 | 🔧 Tool | Python | Self-hosted GEO workbench. Diagnoses site and brand visibility in AI search (schema, meta, readability, citation signals) and turns results into Q&A, action plans, and keyword lists. Chinese and English docs. |
+| [Limelit Open](https://github.com/limelit-co/open) | ⭐ 470 | 🔧 Tool | Go | Self-hosted AI visibility tracker for ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews and AI Mode. Single Go binary with SQLite and an MCP server. |
 | [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) | ⭐ 427 | 🔧 Tool | TypeScript | Open-source AI search optimization tool for AIO, AEO, and GEO visibility workflows. |
-| [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) | ⭐ 326 | 🔧 Tool | TypeScript | Self-hosted AI visibility tracker with a dashboard, MCP server, and CLI. Scores brand mentions, position, citations, and sentiment in ChatGPT, Perplexity, Gemini, and Google AI Mode; collects answers through paid Bright Data calls. |
+| [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) | ⭐ 340 | 🔧 Tool | TypeScript | Self-hosted AI visibility tracker with a dashboard, MCP server, and CLI. Scores brand mentions, position, citations, and sentiment in ChatGPT, Perplexity, Gemini, and Google AI Mode; collects answers through paid Bright Data calls. |
 | [Searchstack AEO](https://github.com/alexpospekhov/searchstack-aeo) | ⭐ 115 | 🔧 Tool | Python | CLI stack for monitoring visibility across Google, AI Overviews, ChatGPT, Perplexity, Claude, and Grok with markdown reports. |
-| [gego](https://github.com/AI2HU/gego) | ⭐ 109 | 🔧 Tool | Go | Open-source GEO tracker — schedules prompts across LLMs, extracts keywords, tracks visibility over time. |
-| [Marmalade](https://github.com/AlexjComeau/marmalade) | ⭐ 93 | 🔧 Tool | Python | Local AI visibility tracker. Asks ChatGPT, Gemini, Perplexity, Copilot, Google AI Mode, AI Overviews and Claude your buyers' questions, scores who gets named and cited with a noise band, and ranks the pages to write. CLI, MCP server and a free AI crawler audit. |
-| [AiCMO](https://github.com/AICMO/ai-cmo) | ⭐ 57 | 🔧 Tool | Vue | Open-source AI SEO platform. Monitor brand visibility across ChatGPT, Claude, Perplexity, Gemini. Self-hostable. |
-| [SEO & AI Search Dashboard](https://github.com/codyschneiderx/seo-ai-search-dashboard) | ⭐ 32 | 🔧 Tool | HTML | Open-source dashboard template for SEO and AI-search performance, with GA4, Search Console, Ads, and AI referral panels. |
+| [gego](https://github.com/AI2HU/gego) | ⭐ 112 | 🔧 Tool | Go | Open-source GEO tracker — schedules prompts across LLMs, extracts keywords, tracks visibility over time. |
+| [Marmalade](https://github.com/AlexjComeau/marmalade) | ⭐ 95 | 🔧 Tool | Python | Local AI visibility tracker. Asks ChatGPT, Gemini, Perplexity, Copilot, Google AI Mode, AI Overviews and Claude your buyers' questions, scores who gets named and cited with a noise band, and ranks the pages to write. CLI, MCP server and a free AI crawler audit. |
+| [AiCMO](https://github.com/AICMO/ai-cmo) | ⭐ 60 | 🔧 Tool | Vue | Open-source AI SEO platform. Monitor brand visibility across ChatGPT, Claude, Perplexity, Gemini. Self-hostable. |
+| [SEO & AI Search Dashboard](https://github.com/codyschneiderx/seo-ai-search-dashboard) | ⭐ 34 | 🔧 Tool | HTML | Open-source dashboard template for SEO and AI-search performance, with GA4, Search Console, Ads, and AI referral panels. |
 
 ### Structured Data & Schema
 
@@ -500,7 +501,7 @@ This list helps you build that foundation — for free.
 | [Schema.org](https://github.com/schemaorg/schemaorg) | ⭐ 6.3k | 📐 Standard | HTML | Official Schema.org schemas and supporting software — the foundational vocabulary for JSON-LD structured data. |
 | [schema-org (Spatie)](https://github.com/spatie/schema-org) | ⭐ 1.5k | 📦 Library | PHP | Fluent PHP builder for all Schema.org types and JSON-LD generation. Battle-tested. |
 | [schema-dts](https://github.com/google/schema-dts) | ⭐ 1.3k | 📦 Library | TypeScript | TypeScript types for Schema.org JSON-LD vocabulary, useful for type-safe structured data generation. |
-| [react-schemaorg](https://github.com/google/react-schemaorg) | ⭐ 523 | 📦 Library | TypeScript | Type-checked Schema.org JSON-LD components for React applications. |
+| [react-schemaorg](https://github.com/google/react-schemaorg) | ⭐ 526 | 📦 Library | TypeScript | Type-checked Schema.org JSON-LD components for React applications. |
 | [Structured Data JSON-LD](https://github.com/JayHoltslander/Structured-Data-JSON-LD) | ⭐ 279 | 📚 Reference | — | Ready-to-use JSON-LD snippets in Google-preferred format for every common schema type. |
 | [SEO Graph](https://github.com/jdevalk/seo-graph) | ⭐ 50 | 📦 Library | TypeScript | Agent-ready Schema.org JSON-LD graph builder for JavaScript with an Astro integration. |
 
@@ -510,13 +511,13 @@ This list helps you build that foundation — for free.
 
 | Repository | Stars | Type | Language | Description |
 |------------|-------|------|----------|-------------|
-| [Open SEO](https://github.com/every-app/open-seo) | ⭐ 27.4k | 🔧 Tool | TypeScript | Self-hosted open-source SEO tool — keyword research, competitor analysis, backlink tracking, technical audits. AI-native. |
-| [The Website Specification](https://github.com/jdevalk/specification.website) | ⭐ 923 | 📚 Reference | TypeScript | Sourced, platform-agnostic website spec covering HTML, accessibility, security, SEO and agent-readiness, including llms.txt. Has an MCP server. |
-| [SEOnaut](https://github.com/StJudeWasHere/seonaut) | ⭐ 867 | 🔧 Tool | Go | Open-source SEO audit tool — crawls sites for broken links, redirects, missing meta tags, heading issues. Self-hostable. |
-| [GeoLook](https://github.com/aigclink/geolook) | ⭐ 814 | 🔧 Tool | Python | Self-hosted GEO platform that samples AI engine answers, audits a site, and turns gaps into tickets and verification runs. |
-| [SEOBuild Onpage](https://github.com/gbessoni/seobuild-onpage) | ⭐ 265 | 🔧 Tool | Python | AI agent that writes pages for Google ranking and LLM citation, formerly SEO AGI. Built on DeerFlow with competitive analysis and entity consensus. |
+| [Open SEO](https://github.com/every-app/open-seo) | ⭐ 30.0k | 🔧 Tool | TypeScript | Self-hosted open-source SEO tool — keyword research, competitor analysis, backlink tracking, technical audits. AI-native. |
+| [The Website Specification](https://github.com/jdevalk/specification.website) | ⭐ 930 | 📚 Reference | TypeScript | Sourced, platform-agnostic website spec covering HTML, accessibility, security, SEO and agent-readiness, including llms.txt. Has an MCP server. |
+| [SEOnaut](https://github.com/StJudeWasHere/seonaut) | ⭐ 885 | 🔧 Tool | Go | Open-source SEO audit tool — crawls sites for broken links, redirects, missing meta tags, heading issues. Self-hostable. |
+| [GeoLook](https://github.com/aigclink/geolook) | ⭐ 846 | 🔧 Tool | Python | Self-hosted GEO platform that samples AI engine answers, audits a site, and turns gaps into tickets and verification runs. |
+| [SEOBuild Onpage](https://github.com/gbessoni/seobuild-onpage) | ⭐ 268 | 🔧 Tool | Python | AI agent that writes pages for Google ranking and LLM citation, formerly SEO AGI. Built on DeerFlow with competitive analysis and entity consensus. |
+| [SEO Audit Console](https://github.com/houtini-ai/seo-audit) | ⭐ 109 | 🔧 Tool | TypeScript | MCP server that gathers raw technical SEO audit data from Google Search Console, a first-party crawl, DataForSEO and Majestic. Replaces houtini SEO Crawler MCP and GEO Analyzer. |
 | [geo-optimizer](https://github.com/geo-team-red/geo-optimizer) | ⭐ 103 | ⚙️ Framework | Go | Pluggable Go framework for GEO optimization strategies with built-in tactics and custom strategy registration. |
-| [SEO Audit Console](https://github.com/houtini-ai/seo-audit) | ⭐ 101 | 🔧 Tool | TypeScript | MCP server that gathers raw technical SEO audit data from Google Search Console, a first-party crawl, DataForSEO and Majestic. Replaces houtini SEO Crawler MCP and GEO Analyzer. |
 | [ai-seo-tools (RivalSee)](https://github.com/RivalSee/ai-seo-tools) | ⭐ 20 | 🔧 Tool | — | Open-source tools and prompts for AI crawler optimization by RivalSee. |
 | [AEO God Mode](https://github.com/AEO-God-Mode/aeo-god-mode) | ⭐ 15 | 🔧 Tool | PHP | WordPress plugin for AI-search readiness with schema, llms.txt, AI crawler logs, content gaps, and citation tracking. |
 
@@ -535,20 +536,21 @@ This list helps you build that foundation — for free.
 
 | Repository | Stars | Type | Language | Description |
 |------------|-------|------|----------|-------------|
-| [claude-seo](https://github.com/AgriciDaniel/claude-seo) | ⭐ 28.2k | 🤖 Skill | Python | 13 sub-skills, 7 subagents for Claude Code — technical SEO, E-E-A-T, GEO/AEO, DataForSEO integration. |
-| [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) | ⭐ 11.6k | 🤖 Skill | Python | GEO-first SEO skill for Claude Code — citability scoring, AI crawler analysis, schema markup, PDF reports. |
-| [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | ⭐ 4.1k | 🤖 Skill | — | Open-source SEO, GEO, and marketing skills for AI agents, formerly toprank. |
-| [Ilias Ism's SEO Skills](https://github.com/Illyism/seo-skills) | ⭐ 1.8k | 🤖 Skill | JavaScript | 30 skills for Claude Code, Cursor, and Codex covering technical SEO audits, keyword research, backlinks, and AI search visibility. |
+| [claude-seo](https://github.com/AgriciDaniel/claude-seo) | ⭐ 35.0k | 🤖 Skill | Python | 13 sub-skills, 7 subagents for Claude Code — technical SEO, E-E-A-T, GEO/AEO, DataForSEO integration. |
+| [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) | ⭐ 12.2k | 🤖 Skill | Python | GEO-first SEO skill for Claude Code — citability scoring, AI crawler analysis, schema markup, PDF reports. |
+| [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | ⭐ 4.4k | 🤖 Skill | — | Open-source SEO, GEO, and marketing skills for AI agents, formerly toprank. |
+| [Ilias Ism's SEO Skills](https://github.com/Illyism/seo-skills) | ⭐ 2.3k | 🤖 Skill | JavaScript | 30 skills for Claude Code, Cursor, and Codex covering technical SEO audits, keyword research, backlinks, and AI search visibility. |
+| [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) | ⭐ 1.5k | 🤖 Skill | Python | GEO audit and optimization skill for making websites visible to ChatGPT, Perplexity, Claude, and Gemini. |
 | [GTM Engineer Skills](https://github.com/onvoyage-ai/gtm-engineer-skills) | ⭐ 1.4k | 🤖 Skill | HTML | Claude Code skill for website AEO/GEO audits with foundational checks, intelligence dimensions, and framework-specific fixes. |
-| [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) | ⭐ 1.3k | 🤖 Skill | Python | GEO audit and optimization skill for making websites visible to ChatGPT, Perplexity, Claude, and Gemini. |
-| [seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | ⭐ 242 | 🤖 Skill | — | 20 SEO & GEO skills for Claude Code, Cursor, Codex. CORE-EEAT + CITE frameworks. |
-| [GEO Content Optimizer Skill](https://github.com/liangdabiao/GEO-Content-Optimizer-Skill) | ⭐ 238 | 🤖 Skill | Python | Claude Code skill that analyzes a URL against Google AI Overview and search summaries, then writes content optimization reports. |
-| [eGEOagents](https://github.com/mverab/eGEOagents) | ⭐ 218 | 🤖 Skill | Python | Agent skills for optimizing content across ChatGPT, Perplexity, Claude, and Gemini. |
+| [seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | ⭐ 261 | 🤖 Skill | — | 20 SEO & GEO skills for Claude Code, Cursor, Codex. CORE-EEAT + CITE frameworks. |
+| [GEO Content Optimizer Skill](https://github.com/liangdabiao/GEO-Content-Optimizer-Skill) | ⭐ 252 | 🤖 Skill | Python | Claude Code skill that analyzes a URL against Google AI Overview and search summaries, then writes content optimization reports. |
+| [eGEOagents](https://github.com/mverab/eGEOagents) | ⭐ 223 | 🤖 Skill | Python | Agent skills for optimizing content across ChatGPT, Perplexity, Claude, and Gemini. |
 | [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | ⭐ 80 | 🤖 Skill | Markdown | Claude Code plugin with 12 skills, 5 agents, and 3 commands for site audits, content planning, schema generation, link checks, and estimated AI visibility. |
-| [seo-skill-bench](https://github.com/aleclindz/seo-skill-bench) | ⭐ 43 | 🔬 Research | JavaScript | Benchmark that runs Claude Code SEO skills headless against fixture sites with planted defects and scores detection, trap avoidance, and judgment. The maintainer's own skill is an entrant. |
-| [Google Search Console MCP](https://github.com/surendranb/google-search-console-mcp) | ⭐ 40 | 🔧 Tool | Python | MCP server for Google Search Console: search performance, keyword rankings, sitemaps, and indexing health for AI agents. |
-| [Foundvia Discovery](https://github.com/ronaldships/foundvia-discovery) | ⭐ 29 | 🤖 Skill | Python | Python auditor and coding-agent skill that finds what blocks public SaaS pages on Google and ChatGPT, formerly SEO + GEO Playbook. |
-| [Search Console MCP](https://github.com/FlorianBruniaux/google-search-console-mcp) | ⭐ 24 | 🔧 Tool | Python | MCP server with 96 tools for Google Search Console, Bing, GA4, and CrUX, plus 15 shared Claude and Codex SEO playbooks. |
+| [Google Search Console MCP](https://github.com/surendranb/google-search-console-mcp) | ⭐ 48 | 🔧 Tool | Python | MCP server for Google Search Console: search performance, keyword rankings, sitemaps, and indexing health for AI agents. |
+| [seo-skill-bench](https://github.com/aleclindz/seo-skill-bench) | ⭐ 43 | 🔬 Research | TypeScript | Benchmark that runs Claude Code SEO skills headless against fixture sites with planted defects and scores detection, trap avoidance, and judgment. The maintainer's own skill is an entrant. |
+| [Foundvia Discovery](https://github.com/ronaldships/foundvia-discovery) | ⭐ 30 | 🤖 Skill | Python | Python auditor and coding-agent skill that finds what blocks public SaaS pages on Google and ChatGPT, formerly SEO + GEO Playbook. |
+| [Search Console MCP](https://github.com/FlorianBruniaux/google-search-console-mcp) | ⭐ 30 | 🔧 Tool | Python | MCP server with 96 tools for Google Search Console, Bing, GA4, and CrUX, plus 15 shared Claude and Codex SEO playbooks. |
+| [Visibian SEO & GEO Skills](https://github.com/visibian/seo-geo-skills) | ⭐ 19 | 🤖 Skill | Python | 24 SEO, GEO and AEO agent skills with tested Python scripts for site audits, Search Console, Core Web Vitals, structured data, llms.txt and AI crawler access. |
 
 ---
 
@@ -586,6 +588,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [AI crawler user agents and which to allow in robots.txt](https://geo.deeflect.com/guides/ai-crawler-user-agents/) — 25 AI crawler user agents from 12 operators in four groups, with how many of 157 platforms block each in robots.txt. Read on 11 November 2026.
 - [Audit a website for AI search readiness for free](https://geo.deeflect.com/guides/audit-a-website-for-ai-search-for-free/) — Five steps with Awesome GEO's free browser tools to check crawler access, robots.txt, schema, assistant answers and AI traffic on one website.
 - [Check if your site blocks AI crawlers with Site check](https://geo.deeflect.com/guides/check-if-your-site-blocks-ai-crawlers/) — Awesome GEO's free Site check shows what your robots.txt says about each AI crawler and the HTTP status your server returns to each one.
+- [Claude Code skills and MCP servers for SEO and GEO](https://geo.deeflect.com/guides/claude-code-skills-for-seo-and-geo/) — Compares open-source Claude Code skills and MCP servers for technical SEO, GEO audits and Search Console workflows.
 - [Does llms.txt help AI search? How to make one](https://geo.deeflect.com/guides/does-llms-txt-help-ai-search/) — No AI assistant has said it reads llms.txt for citations. For docs sites: build the file with a free tool, then check your server log for requests to it.
 - [Best free GEO tools to use before you pay for tracking](https://geo.deeflect.com/guides/free-geo-tools/) — Six free GEO tools compared by price and limits, from Awesome GEO's 8 browser checks to Otterly's trial. For anyone testing AI visibility before paying.
 - [Best free profile sites for AI assistants, ranked](https://geo.deeflect.com/guides/free-profile-sites-for-ai-visibility/) — Awesome GEO scored 157 free platforms out of 100. GitHub and LinkedIn Articles lead at 98. See which of four AI crawlers each top-30 site allows.
@@ -594,6 +597,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [GEO researchers to follow: Awesome GEO reading list authors](https://geo.deeflect.com/guides/geo-researchers-to-follow/) — Researchers from Awesome GEO's 32-paper reading list, grouped by topic with what each paper found, plus practitioners named by four other expert lists.
 - [GEO vs SEO: what changes and what stays the same](https://geo.deeflect.com/guides/geo-vs-seo/) — SEO ranks a page in a list of results; GEO gets a brand named or cited in an AI answer. Compares signals, measurement and click data, with sources.
 - [How to get your brand mentioned by ChatGPT](https://geo.deeflect.com/guides/get-your-brand-mentioned-by-chatgpt/) — Let AI crawlers read your site, build linked profiles, add markup, then tally which assistants name you. Free tools, 13 steps. No mention is guaranteed.
+- [Best open-source GEO and AEO trackers compared](https://geo.deeflect.com/guides/open-source-geo-aeo-trackers/) — Compares open-source GitHub trackers for ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews visibility alongside free browser tools.
 - [Platforms that block GPTBot and ClaudeBot, 11 November 2026](https://geo.deeflect.com/guides/platforms-that-block-gptbot-and-claudebot/) — As of 11 November 2026, 45 of 157 free platforms block GPTBot, 43 block ClaudeBot and 39 block both. Per-platform table from robots.txt checks.
 - [Track ChatGPT and Perplexity traffic in GA4 with a regex](https://geo.deeflect.com/guides/track-chatgpt-and-perplexity-traffic-in-ga4/) — Build a regex with Awesome GEO's free AI traffic filter, then use it in a GA4 exploration or custom channel group to show ChatGPT and Perplexity visits.
 - [What is generative engine optimization (GEO)?](https://geo.deeflect.com/guides/what-is-generative-engine-optimization/) — Generative engine optimization (GEO) is improving your visibility in AI-written answers. Covers its origin, four layers of work and the evidence.
@@ -615,6 +619,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [Bing Webmaster Tools](https://www.bing.com/webmasters): free account; the AI Performance report shows citations in Copilot and Bing AI answers
 - [Google Search Console generative AI reports](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports): impressions by page, country, device and date in AI Overviews and AI Mode, for all websites since August 31, 2026
 - [SagBot](https://sagbot.app/): free AI-readiness scan of one domain: robots.txt rules for 24 AI crawlers, Content-Signal, llms.txt, Markdown for agents, JSON-LD entity and sameAs, with a fix for each failed check; 3 scans a day without an account. AI visibility checks are paid
+- [Vanny Rosso llms.txt Generator](https://www.vannyrosso.it/generatore-llms-txt/): reads the home page, the sitemap and up to ten main pages and writes an llms.txt draft in the llmstxt.org format; rule-based, no LLM, no signup; companion [llms.txt checker](https://www.vannyrosso.it/llms-txt/) (Italian interface)
 
 ### AI Crawler User-Agents
 
@@ -780,6 +785,6 @@ Curated by [Dmitry (Dee) Kargaev](https://deeflect.com), a design engineer and i
 
 Submit a platform, fix an entry, or just star it if you found something useful. CC0 — take it, fork it, ship it.
 
-Working on GEO and want this built into your stack? [dee.agency](https://dee.agency?utm_source=awesomegeo&utm_medium=readme).
+Working on GEO and want crawlers, schema, entity proof and answer-ready pages shipped into your stack in one week? See the [GEO Sprint at dee.agency](https://www.dee.agency/services/geo/?utm_source=awesomegeo&utm_medium=readme).
 
 [deeflect.com](https://deeflect.com) · [ORCID](https://orcid.org/0009-0001-4788-2675) · [Google Scholar](https://scholar.google.com/citations?user=gEVwv4QAAAAJ) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10899908) · [Wikidata](https://www.wikidata.org/entity/Q138828544) · [LinkedIn](https://www.linkedin.com/in/dkargaev/) · [X](https://x.com/deeflectcom)

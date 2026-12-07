@@ -5,7 +5,7 @@
   url: https://github.com/GEO-optim/GEO
   category: geo-research
   description: Original GEO research from Princeton — KDD '24 paper with GEO-BENCH benchmark. Proves 40% visibility boost.
-  stars: 350
+  stars: 356
   language: Python
   type: research
   maintained: false
@@ -17,7 +17,7 @@
   url: https://github.com/cxcscmu/AutoGEO
   category: geo-research
   description: ICLR '26 framework that learns generative-engine preferences and rewrites web content for higher visibility while preserving utility.
-  stars: 238
+  stars: 240
   language: Python
   type: research
   maintained: true
@@ -29,7 +29,7 @@
   url: https://github.com/Wu-beining/MAGEO
   category: geo-research
   description: ACL '26 multi-agent GEO framework that learns reusable, engine-specific optimization strategies with fidelity-aware evaluation.
-  stars: 37
+  stars: 38
   language: Python
   type: research
   maintained: true
@@ -41,19 +41,19 @@
   url: https://github.com/DavidHuji/Awesome-GEO
   category: geo-research
   description: Curated collection of GEO research papers and academic resources.
-  stars: 128
+  stars: 129
   language: null
   type: reference
   maintained: true
   license: null
-  pushedAt: 2026-09-24
+  pushedAt: 2026-11-21
 
 - name: Awesome Generative Engine Optimization
   repo: amplifying-ai/awesome-generative-engine-optimization
   url: https://github.com/amplifying-ai/awesome-generative-engine-optimization
   category: geo-research
   description: Curated guide to GEO resources — guides, tools, and research for AI search visibility.
-  stars: 540
+  stars: 549
   language: null
   type: reference
   maintained: true
@@ -65,7 +65,7 @@
   url: https://github.com/luka2chat/awesome-geo
   category: geo-research
   description: Broad curated GEO resource list covering research papers, tools, AI search engines, analytics, communities, and checklists.
-  stars: 132
+  stars: 138
   language: null
   type: reference
   maintained: true
@@ -89,7 +89,7 @@
   url: https://github.com/parameterlab/c-seo-bench
   category: geo-research
   description: NeurIPS D&B '25 benchmark testing whether conversational SEO techniques improve rankings in AI-mediated search and recommendations.
-  stars: 20
+  stars: 22
   language: Jupyter Notebook
   type: research
   maintained: false
@@ -101,7 +101,7 @@
   url: https://github.com/psbagga17/E-GEO
   category: geo-research
   description: E-commerce GEO benchmark with 7,000+ product queries and experiments on rewriting heuristics for generative shopping engines.
-  stars: 51
+  stars: 53
   language: Python
   type: research
   maintained: true
@@ -113,9 +113,21 @@
   url: https://github.com/AIcling/agentic_geo
   category: geo-research
   description: Self-evolving agentic GEO system using strategy memory and a surrogate critic to adapt content optimization to black-box engines.
-  stars: 46
+  stars: 47
   language: Python
   type: research
   maintained: true
   license: Apache-2.0
   pushedAt: 2026-08-05
+
+- name: GEO Basics
+  repo: paladini/generative-engine-optimization-basic-guide
+  url: https://github.com/paladini/generative-engine-optimization-basic-guide
+  category: geo-research
+  description: Open-source bilingual beginner guide to GEO (English and Brazilian Portuguese) covering discoverability, content structure, citations, crawler controls and measurement.
+  stars: 14
+  language: HTML
+  type: reference
+  maintained: true
+  license: MIT
+  pushedAt: 2026-06-30

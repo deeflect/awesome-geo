@@ -10,7 +10,7 @@
   effort: medium
   description: Academic paper sharing.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -59,7 +59,7 @@
   effort: medium
   description: Academic profile with citations.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -107,7 +107,7 @@
   effort: medium
   description: Researcher identifier system.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -156,7 +156,7 @@
   effort: medium
   description: Academic social network.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -205,7 +205,7 @@
   effort: medium
   description: AI-powered research tool.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -281,7 +281,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 86
   geoTier: high
   geoSignals:
@@ -329,7 +329,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 71
   geoTier: medium
   geoSignals:
@@ -376,7 +376,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 94
   geoTier: high
   geoSignals:

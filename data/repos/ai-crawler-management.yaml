@@ -5,12 +5,12 @@
   url: https://github.com/ai-robots-txt/ai.robots.txt
   category: ai-crawler-management
   description: Community-maintained list of AI bots to block. Generates robots.txt, .htaccess, nginx, HAProxy configs.
-  stars: 4256
+  stars: 4297
   language: Python
   type: reference
   maintained: true
   license: MIT
-  pushedAt: 2026-11-05
+  pushedAt: 2026-12-07
 
 - name: AI Training Opt-Out
   repo: healsdata/ai-training-opt-out
@@ -22,19 +22,19 @@
   type: reference
   maintained: false
   license: Unlicense
-  pushedAt: 2024-06-21
+  pushedAt: 2026-11-29
 
 - name: GEOInflow
   repo: yaojingang/GEOInflow
   url: https://github.com/yaojingang/GEOInflow
   category: ai-crawler-management
   description: Self-hosted analytics for AI crawler visits, AI search referrals, server crawl logs and content coverage.
-  stars: 836
+  stars: 897
   language: TypeScript
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-11-03
+  pushedAt: 2026-12-01
 
 - name: geo-monitor
   repo: tianpengg/geo-monitor

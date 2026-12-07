@@ -10,7 +10,7 @@
   effort: medium
   description: Article directory.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -59,7 +59,7 @@
   effort: low
   description: Google blogging platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -108,7 +108,7 @@
   effort: low
   description: Frontend dev resource.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -157,7 +157,7 @@
   effort: low
   description: Coding education with contributor profiles.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -206,7 +206,7 @@
   effort: low
   description: Modern publishing platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -282,7 +282,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 83
   geoTier: high
   geoSignals:
@@ -302,7 +302,7 @@
   effort: medium
   description: Tech blog platform with author profiles.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -351,7 +351,7 @@
   effort: low
   description: Digital publication platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -427,7 +427,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 98
   geoTier: high
   geoSignals:
@@ -448,7 +448,7 @@
   effort: low
   description: Frontend monitoring blog accepting posts.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -523,7 +523,7 @@
     bytespider: blocked
   indexable: false
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 70
   geoTier: medium
   geoSignals:
@@ -544,7 +544,7 @@
   effort: low
   description: Local news content platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -593,7 +593,7 @@
   effort: low
   description: Published Notion pages.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -642,7 +642,7 @@
   effort: medium
   description: Q&A platform with content spaces.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -691,13 +691,13 @@
   effort: medium
   description: Document sharing platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
     chatgptUser: allowed
     oaiAdsBot: allowed
-    claudeBot: allowed
+    claudeBot: blocked
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
@@ -716,15 +716,15 @@
     amznUser: allowed
     mistralaiUser: allowed
     duckAssistBot: allowed
-    ccBot: allowed
-    bytespider: allowed
+    ccBot: blocked
+    bytespider: blocked
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 85
+  geoScore: 81
   geoTier: high
   geoSignals:
-    crawlAccessScore: 30
+    crawlAccessScore: 26
     indexabilityScore: 10
     popularityScore: 19
     queryFitScore: 12
@@ -740,7 +740,7 @@
   effort: medium
   description: Web dev articles platform.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -789,13 +789,13 @@
   effort: medium
   description: Presentation sharing platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
     chatgptUser: allowed
     oaiAdsBot: allowed
-    claudeBot: allowed
+    claudeBot: blocked
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
@@ -814,15 +814,15 @@
     amznUser: allowed
     mistralaiUser: allowed
     duckAssistBot: allowed
-    ccBot: allowed
-    bytespider: allowed
+    ccBot: blocked
+    bytespider: blocked
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 85
+  geoScore: 81
   geoTier: high
   geoSignals:
-    crawlAccessScore: 30
+    crawlAccessScore: 26
     indexabilityScore: 10
     popularityScore: 19
     queryFitScore: 12
@@ -838,7 +838,7 @@
   effort: low
   description: Web dev publication accepting articles.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -914,7 +914,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 88
   geoTier: high
   geoSignals:
@@ -935,7 +935,7 @@
   effort: medium
   description: Instant publishing by Telegram.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1011,7 +1011,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 66
   geoTier: medium
   geoSignals:
@@ -1032,7 +1032,7 @@
   effort: medium
   description: Microblogging platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1081,7 +1081,7 @@
   effort: low
   description: General content platform with payouts.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1130,7 +1130,7 @@
   effort: low
   description: Hosted WordPress blogs.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed

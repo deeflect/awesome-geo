@@ -10,7 +10,7 @@
   effort: medium
   description: Webmaster forum.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -59,7 +59,7 @@
   effort: medium
   description: Developer content zone.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -108,7 +108,7 @@
   effort: low
   description: Growth marketing community.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -157,7 +157,7 @@
   effort: medium
   description: Builder community with product listings.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -206,7 +206,7 @@
   effort: low
   description: Invite-only tech link aggregator.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -282,7 +282,7 @@
     bytespider: blocked
   indexable: false
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 49
   geoTier: low
   geoSignals:
@@ -330,7 +330,7 @@
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 59
   geoTier: medium
   geoSignals:
@@ -351,7 +351,7 @@
   effort: medium
   description: Web dev community forums.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -399,7 +399,7 @@
   effort: medium
   description: Tech news discussion.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -448,7 +448,7 @@
   effort: low
   description: IT professional community.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -496,7 +496,7 @@
   effort: medium
   description: Digital marketing forum.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -545,7 +545,7 @@
   effort: medium
   description: SEO and webmaster forum.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed

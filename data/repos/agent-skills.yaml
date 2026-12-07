@@ -5,7 +5,7 @@
   url: https://github.com/onvoyage-ai/gtm-engineer-skills
   category: agent-skills
   description: Claude Code skill for website AEO/GEO audits with foundational checks, intelligence dimensions, and framework-specific fixes.
-  stars: 1361
+  stars: 1393
   language: HTML
   type: skill
   maintained: true
@@ -17,55 +17,55 @@
   url: https://github.com/Auriti-Labs/geo-optimizer-skill
   category: agent-skills
   description: GEO audit and optimization skill for making websites visible to ChatGPT, Perplexity, Claude, and Gemini.
-  stars: 1311
+  stars: 1458
   language: Python
   type: skill
   maintained: true
   license: MIT
-  pushedAt: 2026-11-04
+  pushedAt: 2026-12-02
 
 - name: eGEOagents
   repo: mverab/eGEOagents
   url: https://github.com/mverab/eGEOagents
   category: agent-skills
   description: Agent skills for optimizing content across ChatGPT, Perplexity, Claude, and Gemini.
-  stars: 218
+  stars: 223
   language: Python
   type: skill
   maintained: true
   license: MIT
-  pushedAt: 2026-11-11
+  pushedAt: 2026-12-07
 
 - name: geo-seo-claude
   repo: zubair-trabzada/geo-seo-claude
   url: https://github.com/zubair-trabzada/geo-seo-claude
   category: agent-skills
   description: GEO-first SEO skill for Claude Code — citability scoring, AI crawler analysis, schema markup, PDF reports.
-  stars: 11626
+  stars: 12186
   language: Python
   type: skill
   maintained: true
   license: MIT
-  pushedAt: 2026-11-11
+  pushedAt: 2026-12-07
 
 - name: claude-seo
   repo: AgriciDaniel/claude-seo
   url: https://github.com/AgriciDaniel/claude-seo
   category: agent-skills
   description: 13 sub-skills, 7 subagents for Claude Code — technical SEO, E-E-A-T, GEO/AEO, DataForSEO integration.
-  stars: 28225
+  stars: 35048
   language: Python
   type: skill
   maintained: true
   license: MIT
-  pushedAt: 2026-11-11
+  pushedAt: 2026-12-01
 
 - name: seo-geo-claude-skills
   repo: aaron-he-zhu/seo-geo-claude-skills
   url: https://github.com/aaron-he-zhu/seo-geo-claude-skills
   category: agent-skills
   description: 20 SEO & GEO skills for Claude Code, Cursor, Codex. CORE-EEAT + CITE frameworks.
-  stars: 242
+  stars: 261
   language: null
   type: skill
   maintained: true
@@ -77,19 +77,19 @@
   url: https://github.com/nowork-studio/notfair-plugin
   category: agent-skills
   description: Open-source SEO, GEO, and marketing skills for AI agents, formerly toprank.
-  stars: 4139
+  stars: 4379
   language: null
   type: skill
   maintained: true
   license: MIT
-  pushedAt: 2026-11-11
+  pushedAt: 2026-12-01
 
 - name: Foundvia Discovery
   repo: ronaldships/foundvia-discovery
   url: https://github.com/ronaldships/foundvia-discovery
   category: agent-skills
   description: Python auditor and coding-agent skill that finds what blocks public SaaS pages on Google and ChatGPT, formerly SEO + GEO Playbook.
-  stars: 29
+  stars: 30
   language: Python
   type: skill
   maintained: true
@@ -101,7 +101,7 @@
   url: https://github.com/liangdabiao/GEO-Content-Optimizer-Skill
   category: agent-skills
   description: Claude Code skill that analyzes a URL against Google AI Overview and search summaries, then writes content optimization reports.
-  stars: 238
+  stars: 252
   language: Python
   type: skill
   maintained: true
@@ -118,7 +118,7 @@
   type: skill
   maintained: true
   license: MIT
-  pushedAt: 2026-11-11
+  pushedAt: 2026-12-03
 
 - name: seo-skill-bench
   repo: aleclindz/seo-skill-bench
@@ -126,44 +126,56 @@
   category: agent-skills
   description: Benchmark that runs Claude Code SEO skills headless against fixture sites with planted defects and scores detection, trap avoidance, and judgment. The maintainer's own skill is an entrant.
   stars: 43
-  language: JavaScript
+  language: TypeScript
   type: research
   maintained: true
   license: MIT
-  pushedAt: 2026-10-19
+  pushedAt: 2026-11-24
 
 - name: Google Search Console MCP
   repo: surendranb/google-search-console-mcp
   url: https://github.com/surendranb/google-search-console-mcp
   category: agent-skills
   description: "MCP server for Google Search Console: search performance, keyword rankings, sitemaps, and indexing health for AI agents."
-  stars: 40
+  stars: 48
   language: Python
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-11-10
+  pushedAt: 2026-11-27
 
 - name: Search Console MCP
   repo: FlorianBruniaux/google-search-console-mcp
   url: https://github.com/FlorianBruniaux/google-search-console-mcp
   category: agent-skills
   description: MCP server with 96 tools for Google Search Console, Bing, GA4, and CrUX, plus 15 shared Claude and Codex SEO playbooks.
-  stars: 24
+  stars: 30
   language: Python
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-10-18
+  pushedAt: 2026-12-01
 
 - name: Ilias Ism's SEO Skills
   repo: Illyism/seo-skills
   url: https://github.com/Illyism/seo-skills
   category: agent-skills
   description: 30 skills for Claude Code, Cursor, and Codex covering technical SEO audits, keyword research, backlinks, and AI search visibility.
-  stars: 1809
+  stars: 2340
   language: JavaScript
   type: skill
   maintained: true
-  license: null
-  pushedAt: 2026-11-20
+  license: MIT
+  pushedAt: 2026-12-03
+
+- name: Visibian SEO & GEO Skills
+  repo: visibian/seo-geo-skills
+  url: https://github.com/visibian/seo-geo-skills
+  category: agent-skills
+  description: 24 SEO, GEO and AEO agent skills with tested Python scripts for site audits, Search Console, Core Web Vitals, structured data, llms.txt and AI crawler access.
+  stars: 19
+  language: Python
+  type: skill
+  maintained: true
+  license: MIT
+  pushedAt: 2026-11-18

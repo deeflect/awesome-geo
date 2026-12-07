@@ -38,4 +38,4 @@ Name the people, organizations, products and standards a page is about, and keep
 
 ---
 
-Written by [Dmitry (Dee) Kargaev](https://deeflect.com), maintainer of [Awesome GEO](https://geo.deeflect.com) and author of [The SEO-to-GEO Gap](https://doi.org/10.2139/ssrn.6476021) and [SEEN](https://doi.org/10.2139/ssrn.6815500).
+Written by [Dmitry (Dee) Kargaev](https://deeflect.com), maintainer of [Awesome GEO](https://geo.deeflect.com) and author of [The SEO-to-GEO Gap](https://doi.org/10.2139/ssrn.6476021) and [SEEN](https://doi.org/10.2139/ssrn.6815500). Need this audited and shipped into your site in one week? See the [GEO Sprint at dee.agency](https://www.dee.agency/services/geo/?utm_source=awesomegeo&utm_medium=docs).

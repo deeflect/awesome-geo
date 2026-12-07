@@ -10,7 +10,7 @@
   effort: low
   description: Atlassian git hosting with public profiles.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -59,7 +59,7 @@
   effort: medium
   description: Non-profit git hosting.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -135,7 +135,7 @@
     bytespider: blocked
   indexable: false
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 68
   geoTier: medium
   geoSignals:
@@ -214,7 +214,7 @@
     bytespider: allowed
   indexable: false
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 76
   geoTier: high
   geoSignals:
@@ -262,7 +262,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 91
   geoTier: high
   geoSignals:
@@ -283,7 +283,7 @@
   effort: low
   description: Container image registry with profiles.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -331,7 +331,7 @@
   effort: low
   description: Coding exercises with public profiles.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -380,7 +380,7 @@
   effort: low
   description: Self-hosted git with public instances.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -456,7 +456,7 @@
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 97
   geoTier: high
   geoSignals:
@@ -504,7 +504,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   geoScore: 87
   geoTier: high
   geoSignals:
@@ -552,7 +552,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 72
   geoTier: medium
   geoSignals:
@@ -574,7 +574,7 @@
   effort: low
   description: Developer skills platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -650,7 +650,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 83
   geoTier: high
   geoSignals:
@@ -698,7 +698,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 91
   geoTier: high
   geoSignals:
@@ -719,7 +719,7 @@
   effort: medium
   description: JavaScript playground with user profiles.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -768,7 +768,7 @@
   effort: medium
   description: Data science competition platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -817,7 +817,7 @@
   effort: medium
   description: Ubuntu/Canonical project hosting.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -866,7 +866,7 @@
   effort: medium
   description: Coding challenge platform.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -945,7 +945,7 @@
   effort: low
   description: .NET package registry.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1025,7 +1025,7 @@
   effort: medium
   description: PHP/Composer package registry.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1101,7 +1101,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 88
   geoTier: high
   geoSignals:
@@ -1122,7 +1122,7 @@
   effort: medium
   description: Documentation hosting platform.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1198,7 +1198,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 89
   geoTier: high
   geoSignals:
@@ -1219,7 +1219,7 @@
   effort: low
   description: Ruby package registry with profile pages.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1268,7 +1268,7 @@
   effort: hard
   description: Open source project hosting.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed

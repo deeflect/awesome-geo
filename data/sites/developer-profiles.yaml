@@ -49,7 +49,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 2042
+  trancoRank: 2138
 - name: Codeberg
   url: https://codeberg.org
   category: developer-profiles
@@ -98,7 +98,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 3355
+  trancoRank: 3267
 - name: CodePen
   url: https://codepen.io
   category: developer-profiles
@@ -145,7 +145,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 4331
+  trancoRank: 4255
   sampleProfile: https://codepen.io/chriscoyier
 - name: CodeSandbox
   url: https://codesandbox.io
@@ -177,7 +177,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 24491
+  trancoRank: 24512
 - name: crates.io
   url: https://crates.io
   category: developer-profiles
@@ -224,7 +224,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 3
-  trancoRank: 6801
+  trancoRank: 6601
   sampleProfile: ""
 - name: DEV.to
   url: https://dev.to
@@ -272,7 +272,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 3733
+  trancoRank: 3646
   sampleProfile: https://dev.to/deeflect
 - name: Docker Hub
   url: https://hub.docker.com
@@ -370,7 +370,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 56672
+  trancoRank: 56848
 - name: Gitea
   url: https://gitea.com
   category: developer-profiles
@@ -419,7 +419,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 3957
+  trancoRank: 3886
 - name: GitHub
   url: https://github.com
   category: developer-profiles
@@ -514,7 +514,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 406
+  trancoRank: 411
   sampleProfile: https://gitlab.com/deeflect
 - name: Google Developers
   url: https://developers.google.com/program
@@ -613,7 +613,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 11479
+  trancoRank: 12075
 - name: Hashnode
   url: https://hashnode.com
   category: developer-profiles
@@ -660,7 +660,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 23267
+  trancoRank: 22580
   sampleProfile: https://hashnode.com/@deeflect
 - name: HuggingFace
   url: https://huggingface.co
@@ -708,7 +708,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 974
+  trancoRank: 955
   sampleProfile: https://huggingface.co/openai
 - name: JSFiddle
   url: https://jsfiddle.net
@@ -758,7 +758,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 12553
+  trancoRank: 12882
 - name: Kaggle
   url: https://www.kaggle.com
   category: developer-profiles
@@ -807,7 +807,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 4592
+  trancoRank: 4494
 - name: Launchpad
   url: https://launchpad.net
   category: developer-profiles
@@ -856,7 +856,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 308
+  trancoRank: 319
 - name: LeetCode
   url: https://leetcode.com
   category: developer-profiles
@@ -905,7 +905,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 4478
+  trancoRank: 4484
 - name: npm
   url: https://www.npmjs.com
   category: developer-profiles
@@ -934,7 +934,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 1995
+  trancoRank: 2078
   sampleProfile: https://www.npmjs.com/~sindresorhus
 - name: NuGet
   url: https://www.nuget.org
@@ -984,7 +984,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 6816
+  trancoRank: 6776
 - name: Observable
   url: https://observablehq.com
   category: developer-profiles
@@ -1015,7 +1015,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 40560
+  trancoRank: 40175
 - name: Packagist
   url: https://packagist.org
   category: developer-profiles
@@ -1064,7 +1064,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 4456
+  trancoRank: 4379
 - name: PyPI
   url: https://pypi.org
   category: developer-profiles
@@ -1111,7 +1111,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 2306
+  trancoRank: 2285
   sampleProfile: https://pypi.org/project/openai/
 - name: Read the Docs
   url: https://readthedocs.org
@@ -1161,7 +1161,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 4447
+  trancoRank: 4343
 - name: Replit
   url: https://replit.com
   category: developer-profiles
@@ -1208,7 +1208,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 3896
+  trancoRank: 4017
   sampleProfile: ""
 - name: RubyGems
   url: https://rubygems.org
@@ -1258,7 +1258,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 12220
+  trancoRank: 12463
 - name: SourceForge
   url: https://sourceforge.net
   category: developer-profiles
@@ -1307,7 +1307,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 255
+  trancoRank: 252
 - name: Stack Overflow
   url: https://stackoverflow.com
   category: developer-profiles
@@ -1326,7 +1326,7 @@
     bytespider: unknown
   indexable: true
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   geoScore: 64
   geoTier: medium
   geoSignals:
@@ -1336,5 +1336,5 @@
     queryFitScore: 20
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 552
+  trancoRank: 568
   sampleProfile: https://stackoverflow.com/users/22656/jon-skeet

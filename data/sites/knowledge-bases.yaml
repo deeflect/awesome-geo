@@ -49,7 +49,7 @@
     queryFitScore: 16
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 875
+  trancoRank: 885
 - name: Google Scholar
   url: https://scholar.google.com
   category: knowledge-bases
@@ -146,7 +146,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1879
+  trancoRank: 1912
 - name: ResearchGate
   url: https://www.researchgate.net
   category: knowledge-bases
@@ -195,7 +195,7 @@
     queryFitScore: 16
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 243
+  trancoRank: 246
 - name: Semantic Scholar
   url: https://www.semanticscholar.org
   category: knowledge-bases
@@ -244,7 +244,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1963
+  trancoRank: 2061
 - name: Wikidata
   url: https://wikidata.org
   category: knowledge-bases
@@ -291,7 +291,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 3935
+  trancoRank: 3829
   sampleProfile: https://www.wikidata.org/wiki/Q42
 - name: Wikimedia Commons
   url: https://commons.wikimedia.org
@@ -386,5 +386,5 @@
     queryFitScore: 20
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 38
+  trancoRank: 39
   sampleProfile: https://en.wikipedia.org/wiki/OpenAI

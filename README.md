@@ -130,7 +130,7 @@ This list helps you build that foundation — for free.
 
 | Platform | Authority | Link Type | Effort | AI Access | GEO Score | Notes |
 |----------|-----------|-----------|--------|-----------|-----------|-------|
-| [LinkedIn Company](https://linkedin.com) | 100 | nofollow | low | ⚠️ 1/5 | 80/100 | Company page with website link. |
+| [LinkedIn Company](https://linkedin.com) | 100 | mixed | medium | ⚠️ 1/5 | 81/100 | Company page with website link. |
 | [Google Business](https://business.google.com) | 67 | dofollow | low | ✅ Open | 76/100 | Local business listing in Google ecosystem. |
 | [Foursquare](https://foursquare.com) | 62 | dofollow | low | ⚠️ 4/5 | 87/100 | Location-based business listings. |
 | [Product Hunt](https://producthunt.com) | 62 | nofollow | low | ✅ Open | 79/100 | Launch products and build maker profile. |
@@ -143,7 +143,7 @@ This list helps you build that foundation — for free.
 | [AngelList / Wellfound](https://wellfound.com) | 50 | dofollow | low | ✅ Open | 88/100 | Startup ecosystem profiles. |
 | [Yellow Pages](https://www.yellowpages.com) | 50 | mixed | medium | ✅ Open | 85/100 | Classic business directory. |
 | [Bing Places](https://www.bing.com/forbusiness) | 48 | mixed | medium | ✅ Open | 88/100 | Bing business listings. |
-| [Chamber of Commerce](https://www.chamberofcommerce.com) | 47 | dofollow | low | ✅ Open | 84/100 | Business membership directory. |
+| [Chamber of Commerce](https://www.chamberofcommerce.com) | 47 | dofollow | low | ✅ Open | 82/100 | Business membership directory. |
 
 <details>
 <summary>🟡 Medium GEO Value (12 platforms)</summary>
@@ -184,10 +184,10 @@ This list helps you build that foundation — for free.
 | [Blogger](https://www.blogger.com) | 70 | dofollow | low | ✅ Open | 88/100 | Google blogging platform. |
 | [Tumblr](https://www.tumblr.com) | 70 | mixed | medium | ⚠️ 3/5 | 80/100 | Microblogging platform. |
 | [Issuu](https://issuu.com) | 69 | dofollow | low | ✅ Open | 86/100 | Digital publication platform. |
-| [SlideShare](https://www.slideshare.net) | 68 | mixed | medium | ⚠️ 4/5 | 81/100 | Presentation sharing platform. |
+| [SlideShare](https://www.slideshare.net) | 68 | mixed | medium | ✅ Open | 85/100 | Presentation sharing platform. |
 | [WordPress.com](https://wordpress.com) | 66 | dofollow | low | ✅ Open | 87/100 | Hosted WordPress blogs. |
 | [Notion](https://www.notion.com) | 65 | dofollow | low | ✅ Open | 85/100 | Published Notion pages. |
-| [Scribd](https://www.scribd.com) | 65 | mixed | medium | ⚠️ 4/5 | 81/100 | Document sharing platform. |
+| [Scribd](https://www.scribd.com) | 65 | mixed | medium | ✅ Open | 85/100 | Document sharing platform. |
 | [CSS-Tricks](https://css-tricks.com) | 60 | dofollow | low | ✅ Open | 82/100 | Frontend dev resource. |
 | [Smashing Magazine](https://www.smashingmagazine.com) | 60 | dofollow | low | ✅ Open | 84/100 | Web dev publication accepting articles. |
 | [Substack](https://substack.com) | 60 | dofollow | low | ✅ Open | 88/100 | Newsletter platform with web presence. |
@@ -266,7 +266,7 @@ This list helps you build that foundation — for free.
 | [YouTube](https://youtube.com) | 100 | dofollow | low | ✅ Open | 91/100 | Channel and video description links. |
 | [Vimeo](https://vimeo.com) | 83 | mixed | medium | ⚠️ 2/5 | 77/100 | Video hosting with profiles. |
 | [Flickr](https://flickr.com) | 79 | dofollow | low | ⚠️ 2/5 | 76/100 | Photo sharing with profile links. |
-| [Telegram](https://t.me) | 79 | dofollow | low | ✅ Open | 87/100 | Messaging with public channels. |
+| [Telegram](https://t.me) | 79 | dofollow | low | ✅ Open | 88/100 | Messaging with public channels. |
 | [Linktree](https://linktr.ee) | 76 | mixed | medium | ✅ Open | 76/100 | Link-in-bio platform. |
 | [Discord](https://discord.com) | 75 | dofollow | low | ✅ Open | 87/100 | Community platform with server listings. |
 | [Twitch](https://twitch.tv) | 75 | mixed | medium | ✅ Open | 86/100 | Streaming platform with bio links. |

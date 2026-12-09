@@ -376,6 +376,7 @@ Small first-party tests on a single site; read them as anecdotes, not benchmarks
 
 - [The GEO Lab: ChatGPT Crawled Label vs OAI-SearchBot](https://thegeolab.net/chatgpt-crawled-label-oai-searchbot/): one site, 16 verified OAI-SearchBot visits in October 2026; the "Crawled" label did not reliably reflect the latest visit
 - [LumenGeo: 12 Days of AI Crawler Logs](https://lumengeo.co/blog/ai-crawler-traffic-study-2026): one site, 2,746 AI bot fetches in June 2026; agent fetches were 48.5%, training-only crawls 23.2%
+- [AI SEO Lab Notes: Can you see a click from ChatGPT or Claude in your analytics?](https://aiseolabnotes.com/notes/chatgpt-clicks-are-tagged-claude-clicks-are-not/): one site, 40 clicks the authors made themselves and then looked for in the server log and GA4; all 20 from ChatGPT arrived with utm_source=chatgpt.com, none of the 20 from Claude carried a tag
 
 ### Standards & Specifications
 

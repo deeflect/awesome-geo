@@ -49,7 +49,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 20370
+  trancoRank: 20921
 - name: AngelList / Wellfound
   url: https://wellfound.com
   category: business-directories
@@ -96,7 +96,7 @@
     queryFitScore: 20
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 18830
+  trancoRank: 18879
   sampleProfile: ""
 - name: AppFutura
   url: https://www.appfutura.com
@@ -146,7 +146,7 @@
     queryFitScore: 18
     authorityScore: 4
     linkValueScore: 3
-  trancoRank: 629042
+  trancoRank: 658029
 - name: Apple Business Connect
   url: https://business.apple.com
   category: business-directories
@@ -243,7 +243,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 1379
+  trancoRank: 1386
 - name: Bing Places
   url: https://www.bing.com/forbusiness
   category: business-directories
@@ -292,7 +292,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 44
+  trancoRank: 45
 - name: BizSugar
   url: https://bizsugar.com
   category: business-directories
@@ -341,7 +341,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 308723
+  trancoRank: 314142
 - name: Capterra
   url: https://www.capterra.com
   category: business-directories
@@ -390,7 +390,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 5770
+  trancoRank: 5671
 - name: Chamber of Commerce
   url: https://www.chamberofcommerce.com
   category: business-directories
@@ -400,7 +400,7 @@
   effort: low
   description: Business membership directory.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -412,16 +412,16 @@
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 84
+  geoScore: 82
   geoTier: high
   geoSignals:
     crawlAccessScore: 30
     indexabilityScore: 10
-    popularityScore: 15
+    popularityScore: 13
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 24856
+  trancoRank: 25093
 - name: Clutch
   url: https://clutch.co
   category: business-directories
@@ -450,7 +450,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 7318
+  trancoRank: 7250
   sampleProfile: https://clutch.co/profile/toptal
 - name: Crunchbase
   url: https://crunchbase.com
@@ -498,7 +498,7 @@
     queryFitScore: 20
     authorityScore: 8
     linkValueScore: 3
-  trancoRank: 3063
+  trancoRank: 3041
   sampleProfile: https://www.crunchbase.com/person/dmitry-kargaev
 - name: DesignRush
   url: https://www.designrush.com
@@ -548,7 +548,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 15691
+  trancoRank: 15648
 - name: F6S
   url: https://f6s.com
   category: business-directories
@@ -595,7 +595,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 21559
+  trancoRank: 21797
   sampleProfile: https://www.f6s.com/deeflectcom
 - name: Foursquare
   url: https://foursquare.com
@@ -645,7 +645,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 3750
+  trancoRank: 3626
 - name: G2
   url: https://www.g2.com
   category: business-directories
@@ -694,7 +694,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 3560
+  trancoRank: 3589
 - name: Glassdoor
   url: https://www.glassdoor.com
   category: business-directories
@@ -743,7 +743,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 3120
+  trancoRank: 3115
 - name: GoodFirms
   url: https://goodfirms.co
   category: business-directories
@@ -790,7 +790,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 25797
+  trancoRank: 26111
   sampleProfile: https://www.goodfirms.co/company/toptal
 - name: Google Business
   url: https://business.google.com
@@ -886,13 +886,13 @@
     queryFitScore: 18
     authorityScore: 4
     linkValueScore: 4
-  trancoRank: 28437
+  trancoRank: 30032
 - name: LinkedIn Company
   url: https://linkedin.com
   category: business-directories
   dr: 100
-  linkType: nofollow
-  effort: low
+  linkType: mixed
+  effort: medium
   aiCrawled: true
   description: Company page with website link.
   aiAccess:
@@ -924,7 +924,7 @@
   indexable: true
   verified: true
   lastVerified: 2026-12-07
-  geoScore: 80
+  geoScore: 81
   geoTier: high
   geoSignals:
     crawlAccessScore: 12
@@ -932,7 +932,7 @@
     popularityScore: 20
     queryFitScore: 20
     authorityScore: 15
-    linkValueScore: 3
+    linkValueScore: 4
   trancoRank: 16
   sampleProfile: https://www.linkedin.com/company/openai
 - name: Manta
@@ -983,7 +983,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 16074
+  trancoRank: 16181
 - name: Product Hunt
   url: https://producthunt.com
   category: business-directories
@@ -1030,7 +1030,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 4477
+  trancoRank: 4384
   sampleProfile: https://www.producthunt.com/@dkargaev
 - name: Sortlist
   url: https://www.sortlist.com
@@ -1080,7 +1080,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 72210
+  trancoRank: 70538
 - name: TopDevelopers
   url: https://www.topdevelopers.co
   category: business-directories
@@ -1129,7 +1129,7 @@
     queryFitScore: 18
     authorityScore: 4
     linkValueScore: 4
-  trancoRank: 332025
+  trancoRank: 324305
 - name: TrustPilot
   url: https://www.trustpilot.com
   category: business-directories
@@ -1188,7 +1188,7 @@
   effort: medium
   description: Classic business directory.
   verified: true
-  lastVerified: 2026-11-30
+  lastVerified: 2026-12-07
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1227,7 +1227,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 10394
+  trancoRank: 10545
 - name: Yelp
   url: https://www.yelp.com
   category: business-directories
@@ -1276,4 +1276,4 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 730
+  trancoRank: 755

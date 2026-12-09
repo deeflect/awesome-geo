@@ -49,7 +49,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 138615
+  trancoRank: 134743
 - name: Awesome Tools
   url: https://awesome.tools
   category: niche-directories
@@ -99,7 +99,7 @@
     queryFitScore: 15
     authorityScore: 0
     linkValueScore: 4
-  trancoRank: null
+  trancoRank: 3459471
 - name: Clarity.fm
   url: https://clarity.fm
   category: niche-directories
@@ -148,7 +148,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 176507
+  trancoRank: 172667
 - name: Contra
   url: https://contra.com
   category: niche-directories
@@ -197,7 +197,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 43371
+  trancoRank: 42418
 - name: Featured.com
   url: https://featured.com
   category: niche-directories
@@ -246,7 +246,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 354826
+  trancoRank: 343581
 - name: Gun.io
   url: https://gun.io
   category: niche-directories
@@ -295,7 +295,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 328952
+  trancoRank: 321011
 - name: HARO
   url: https://www.helpareporter.com
   category: niche-directories
@@ -344,7 +344,7 @@
     queryFitScore: 15
     authorityScore: 4
     linkValueScore: 5
-  trancoRank: 106633
+  trancoRank: 111170
 - name: Maven
   url: https://maven.com
   category: niche-directories
@@ -393,7 +393,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 119430
+  trancoRank: 121072
 - name: MentionMatch
   url: https://mentionmatch.com
   category: niche-directories
@@ -442,7 +442,7 @@
     queryFitScore: 15
     authorityScore: 4
     linkValueScore: 3
-  trancoRank: 1884921
+  trancoRank: 1879158
 - name: MuckRack
   url: https://muckrack.com
   category: niche-directories
@@ -473,7 +473,7 @@
     queryFitScore: 15
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 11518
+  trancoRank: 11899
 - name: Qwoted
   url: https://app.qwoted.com
   category: niche-directories
@@ -570,7 +570,7 @@
     queryFitScore: 15
     authorityScore: 4
     linkValueScore: 5
-  trancoRank: 717494
+  trancoRank: 660199
 - name: Toptal
   url: https://www.toptal.com
   category: niche-directories
@@ -619,4 +619,4 @@
     queryFitScore: 15
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 7415
+  trancoRank: 7491

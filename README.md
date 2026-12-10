@@ -613,6 +613,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 
 ### Free Hosted Tools (not open source)
 
+- [Tokino free AI visibility scan](https://tokino.ai/free-scan?utm_source=github-awesome-geo&utm_medium=free-tool) - checks whether ChatGPT, Gemini, Claude and Perplexity name a local business, who they name instead and the pages they cite; no account.
 - [Ahrefs AI Visibility Checker](https://ahrefs.com/ai-visibility-checker): one-time snapshot of brand mentions in ChatGPT, Gemini, Perplexity, Copilot, AI Overviews and AI Mode; no signup, top 5 results per section
 - [AI SEO Tracker Visibility Checker](https://aiseotracker.com/ai-visibility-checker) — check whether ChatGPT mentions your brand in response to one buyer question for free. Full reports and ongoing tracking are paid.
 - [LLM Pulse Brand Mention Checker](https://llmpulse.ai/brand-mention-checker): one free report per email covering mentions, citations and sentiment in ChatGPT, Perplexity, Gemini, AI Mode and AI Overviews; submitting also subscribes you to its newsletter

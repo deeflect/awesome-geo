@@ -35,7 +35,18 @@ jobs:
         run: |
           if [ -f verify-report.md ]; then
             cat verify-report.md >> "$GITHUB_STEP_SUMMARY"
+            printf '%s' "${{ github.event.pull_request.number }}" > pr-number.txt
           fi
+      - name: Upload site verification artifact
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: verify-sites-report
+          path: |
+            verify-report.md
+            pr-number.txt
+          retention-days: 1
+          if-no-files-found: ignore
 
   verify-repos:
     runs-on: ubuntu-latest
@@ -62,4 +73,15 @@ jobs:
         run: |
           if [ -f verify-repo-report.md ]; then
             cat verify-repo-report.md >> "$GITHUB_STEP_SUMMARY"
+            printf '%s' "${{ github.event.pull_request.number }}" > pr-number.txt
           fi
+      - name: Upload repo verification artifact
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: verify-repos-report
+          path: |
+            verify-repo-report.md
+            pr-number.txt
+          retention-days: 1
+          if-no-files-found: ignore

@@ -28,12 +28,16 @@ jobs:
           OPENPAGERANK_API_KEY: ${{ secrets.OPENPAGERANK_API_KEY }}
       - name: Recalculate scores
         run: npx tsx scripts/score-sites.ts
-      - name: Regenerate README
-        run: npx tsx scripts/generate-readme.ts
+      - name: Refresh GitHub repo metrics
+        run: npx tsx scripts/refresh-repos.ts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Validate and regenerate README
+        run: npm run validate
       - name: Create PR if changed
         uses: peter-evans/create-pull-request@c5a7806660adbe173f04e3e038b0ccdcd758773c # v6.1.0
         with:
-          commit-message: "data: weekly re-verification"
-          title: "🔄 Weekly Site Re-verification"
+          commit-message: "data: weekly site and repo re-verification"
+          title: "🔄 Weekly Site & Repo Re-verification"
           branch: auto/weekly-verify
-          body: "Automated weekly re-verification of all sites."
+          body: "Automated weekly re-verification of all sites and GitHub repo metrics."

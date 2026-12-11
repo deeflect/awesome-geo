@@ -66,7 +66,7 @@ jobs:
               marker,
               ...sections,
               '',
-              `_Run: [Verify PR](${context.payload.workflow_run.html_url}) · Maintainers can comment \`/vet\` for an AI editorial check._`,
+              `_Run: [Verify PR](${context.payload.workflow_run.html_url})_`,
             ].join('\n\n');
 
             const { data: comments } = await github.rest.issues.listComments({

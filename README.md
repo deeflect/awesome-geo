@@ -1,6 +1,6 @@
 # Awesome GEO [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of **158 free platforms** and **69 open-source repos & tools** for **Generative Engine Optimization (GEO)** — SEO for the AI era.
+> A curated list of **158 free platforms** and **70 open-source repos & tools** for **Generative Engine Optimization (GEO)** — SEO for the AI era.
 >
 > Browse it with scores, search and free tools at **[geo.deeflect.com](https://geo.deeflect.com)**.
 
@@ -26,7 +26,7 @@ This list helps you build that foundation — for free.
 | Metric | Count |
 |--------|-------|
 | Total platforms | 158 |
-| Open-source repos & tools | 69 |
+| Open-source repos & tools | 70 |
 | Automated checks completed | 158 |
 | Representative public pages seeded | 99 |
 | Root-fallback checks | 59 |
@@ -50,7 +50,7 @@ This list helps you build that foundation — for free.
   - [Research & Frameworks](#research--frameworks) (11)
   - [llms.txt Ecosystem](#llmstxt-ecosystem) (12)
   - [AI Crawler Management](#ai-crawler-management) (4)
-  - [GEO Monitoring & Tracking](#geo-monitoring--tracking) (10)
+  - [GEO Monitoring & Tracking](#geo-monitoring--tracking) (11)
   - [Structured Data & Schema](#structured-data--schema) (6)
   - [GEO Toolkits](#geo-toolkits) (9)
   - [Agent-Readable Content](#agent-readable-content) (2)
@@ -486,6 +486,7 @@ This list helps you build that foundation — for free.
 | [Limelit Open](https://github.com/limelit-co/open) | ⭐ 470 | 🔧 Tool | Go | Self-hosted AI visibility tracker for ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews and AI Mode. Single Go binary with SQLite and an MCP server. |
 | [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) | ⭐ 427 | 🔧 Tool | TypeScript | Open-source AI search optimization tool for AIO, AEO, and GEO visibility workflows. |
 | [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) | ⭐ 340 | 🔧 Tool | TypeScript | Self-hosted AI visibility tracker with a dashboard, MCP server, and CLI. Scores brand mentions, position, citations, and sentiment in ChatGPT, Perplexity, Gemini, and Google AI Mode; collects answers through paid Bright Data calls. |
+| [Canonry](https://github.com/Canonry/canonry) | ⭐ 226 | 🔧 Tool | TypeScript | Self-hosted tracker for brand mentions and citations by location, with a CLI and MCP server for checking AI answers and crawler traffic. |
 | [Searchstack AEO](https://github.com/alexpospekhov/searchstack-aeo) | ⭐ 115 | 🔧 Tool | Python | CLI stack for monitoring visibility across Google, AI Overviews, ChatGPT, Perplexity, Claude, and Grok with markdown reports. |
 | [gego](https://github.com/AI2HU/gego) | ⭐ 112 | 🔧 Tool | Go | Open-source GEO tracker — schedules prompts across LLMs, extracts keywords, tracks visibility over time. |
 | [Marmalade](https://github.com/AlexjComeau/marmalade) | ⭐ 95 | 🔧 Tool | Python | Local AI visibility tracker. Asks ChatGPT, Gemini, Perplexity, Copilot, Google AI Mode, AI Overviews and Claude your buyers' questions, scores who gets named and cited with a noise band, and ranks the pages to write. CLI, MCP server and a free AI crawler audit. |

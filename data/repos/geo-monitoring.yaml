@@ -119,3 +119,15 @@
   maintained: true
   license: MIT
   pushedAt: 2026-12-07
+
+- name: Canonry
+  repo: Canonry/canonry
+  url: https://github.com/Canonry/canonry
+  category: geo-monitoring
+  description: Self-hosted tracker for brand mentions and citations by location, with a CLI and MCP server for checking AI answers and crawler traffic.
+  stars: 226
+  language: TypeScript
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-10

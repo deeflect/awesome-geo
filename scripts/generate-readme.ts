@@ -75,7 +75,7 @@ let md = `# Awesome GEO [![Awesome](https://awesome.re/badge.svg)](https://aweso
 
 ## Why GEO?
 
-**Generative Engine Optimization** is SEO for the AI era. ChatGPT, Perplexity, Gemini, and Google's AI Overviews and AI Mode now answer many queries directly, so your online presence needs to be discoverable by machines — not just humans.
+**[Generative Engine Optimization](https://geo.deeflect.com/guides/what-is-generative-engine-optimization/)** is SEO for the AI era. ChatGPT, Perplexity, Gemini, and Google's AI Overviews and AI Mode now answer many queries directly, so your online presence needs to be discoverable by machines — not just humans.
 
 - An [IMC 2026 measurement of Google AI Overviews](https://arxiv.org/abs/2605.14021) found them on 13.7% of 55,393 queries, and on 64.7% of question-form queries
 - [Pew Research Center (2025)](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) found users clicked a traditional result in 8% of visits with an AI summary, against 15% without one
@@ -86,7 +86,7 @@ let md = `# Awesome GEO [![Awesome](https://awesome.re/badge.svg)](https://aweso
 - **Threshold effects matter** more than naive linear authority scoring
 - **Backlink context and surface type** matter more than raw link volume alone
 
-This list helps you build that foundation — for free.
+This list helps you build that foundation — for free. To see where your own site stands, [audit it for AI search for free](https://geo.deeflect.com/guides/audit-a-website-for-ai-search-for-free/) in five steps, then score it against the [41-item SEEN GEO checklist](https://geo.deeflect.com/guides/geo-framework-checklist/).
 
 ## Stats
 
@@ -303,7 +303,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 
 ### AI Crawler User-Agents
 
-Tokens and purposes as stated in each vendor's docs (linked). Tokens marked *robots.txt only* never appear in request headers.
+Tokens and purposes as stated in each vendor's docs (linked). Tokens marked *robots.txt only* never appear in request headers. To see what your own robots.txt and server tell each crawler, [check if your site blocks AI crawlers](https://geo.deeflect.com/guides/check-if-your-site-blocks-ai-crawlers/).
 
 | Company | robots.txt token | Purpose |
 |---------|------------------|---------|

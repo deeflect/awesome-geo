@@ -131,3 +131,15 @@
   maintained: true
   license: MIT
   pushedAt: 2026-12-10
+
+- name: OpenGEO
+  repo: cooleryu/opengeo
+  url: https://github.com/cooleryu/opengeo
+  category: geo-monitoring
+  description: Free MIT AI search visibility skill (Cursor, Claude Code, Codex) and local dashboard. Runs live ChatGPT and Google AI checks in an isolated browser, splits mentions from citations, drafts rival-backed page diffs, and tracks re-tests.
+  stars: 10
+  language: TypeScript
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-12

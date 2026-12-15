@@ -41,7 +41,7 @@
   url: https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool
   category: geo-monitoring
   description: Open-source AI search optimization tool for AIO, AEO, and GEO visibility workflows.
-  stars: 427
+  stars: 402
   language: TypeScript
   type: tool
   maintained: true
@@ -65,7 +65,7 @@
   url: https://github.com/limelit-co/open
   category: geo-monitoring
   description: Self-hosted AI visibility tracker for ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews and AI Mode. Single Go binary with SQLite and an MCP server.
-  stars: 470
+  stars: 448
   language: Go
   type: tool
   maintained: true
@@ -77,19 +77,19 @@
   url: https://github.com/elmohq/elmo
   category: geo-monitoring
   description: Self-hosted AI visibility platform. Tracks how ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews mention and cite a brand, with share of voice and citation analysis.
-  stars: 813
+  stars: 877
   language: TypeScript
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-07
+  pushedAt: 2026-12-14
 
 - name: GEOrank
   repo: yaojingang/GEORank
   url: https://github.com/yaojingang/GEORank
   category: geo-monitoring
   description: Self-hosted GEO workbench. Diagnoses site and brand visibility in AI search (schema, meta, readability, citation signals) and turns results into Q&A, action plans, and keyword lists. Chinese and English docs.
-  stars: 559
+  stars: 564
   language: Python
   type: tool
   maintained: true
@@ -101,7 +101,7 @@
   url: https://github.com/danishashko/geo-aeo-tracker
   category: geo-monitoring
   description: Self-hosted AI visibility tracker with a dashboard, MCP server, and CLI. Scores brand mentions, position, citations, and sentiment in ChatGPT, Perplexity, Gemini, and Google AI Mode; collects answers through paid Bright Data calls.
-  stars: 340
+  stars: 346
   language: TypeScript
   type: tool
   maintained: true
@@ -113,21 +113,21 @@
   url: https://github.com/AlexjComeau/marmalade
   category: geo-monitoring
   description: Local AI visibility tracker. Asks ChatGPT, Gemini, Perplexity, Copilot, Google AI Mode, AI Overviews and Claude your buyers' questions, scores who gets named and cited with a noise band, and ranks the pages to write. CLI, MCP server and a free AI crawler audit.
-  stars: 95
+  stars: 101
   language: Python
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-07
+  pushedAt: 2026-12-12
 
 - name: Canonry
   repo: Canonry/canonry
   url: https://github.com/Canonry/canonry
   category: geo-monitoring
   description: Self-hosted tracker for brand mentions and citations by location, with a CLI and MCP server for checking AI answers and crawler traffic.
-  stars: 226
+  stars: 230
   language: TypeScript
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-10
+  pushedAt: 2026-12-14

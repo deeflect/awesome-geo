@@ -5,7 +5,7 @@
   url: https://github.com/AnswerDotAI/llms-txt
   category: llms-txt
   description: The official llms.txt spec by Jeremy Howard. The standard for making your site AI-readable.
-  stars: 2720
+  stars: 2736
   language: Jupyter Notebook
   type: standard
   maintained: true
@@ -17,19 +17,19 @@
   url: https://github.com/thedaviddias/llms-txt-hub
   category: llms-txt
   description: Largest directory of sites implementing llms.txt — reference list and tooling.
-  stars: 934
+  stars: 936
   language: TypeScript
   type: reference
   maintained: true
   license: null
-  pushedAt: 2026-12-07
+  pushedAt: 2026-12-14
 
 - name: create-llmstxt-py
   repo: firecrawl/create-llmstxt-py
   url: https://github.com/firecrawl/create-llmstxt-py
   category: llms-txt
   description: Firecrawl Python generator for producing llms.txt files from websites.
-  stars: 328
+  stars: 327
   language: Python
   type: tool
   maintained: false
@@ -46,7 +46,7 @@
   type: library
   maintained: true
   license: MIT
-  pushedAt: 2026-12-07
+  pushedAt: 2026-12-14
 
 - name: llmstxt
   repo: dotenvx/llmstxt
@@ -65,7 +65,7 @@
   url: https://github.com/pawamoy/mkdocs-llmstxt
   category: llms-txt
   description: MkDocs plugin for generating /llms.txt and optional llms-full.txt from documentation sections.
-  stars: 133
+  stars: 131
   language: Python
   type: library
   maintained: true
@@ -77,12 +77,12 @@
   url: https://github.com/firecrawl/firecrawl
   category: llms-txt
   description: Web data API for AI — turn websites into LLM-ready markdown. llms.txt generation built in.
-  stars: 217910
+  stars: 220422
   language: TypeScript
   type: tool
   maintained: true
   license: AGPL-3.0
-  pushedAt: 2026-12-07
+  pushedAt: 2026-12-14
 
 - name: llms-generator
   repo: Francesco-Fera/llms-generator
@@ -101,7 +101,7 @@
   url: https://github.com/dodopayments/dualmark
   category: llms-txt
   description: Serves Markdown versions of pages to AI agents alongside HTML, chosen by HTTP content negotiation.
-  stars: 127
+  stars: 128
   language: TypeScript
   type: tool
   maintained: true
@@ -113,12 +113,12 @@
   url: https://github.com/okineadev/vitepress-plugin-llms
   category: llms-txt
   description: VitePress plugin that generates llms.txt, llms-full.txt, and Markdown versions of each docs page at build time.
-  stars: 422
+  stars: 423
   language: TypeScript
   type: library
   maintained: true
   license: MIT
-  pushedAt: 2026-12-05
+  pushedAt: 2026-12-10
 
 - name: sphinx-llms-txt
   repo: jdillard/sphinx-llms-txt

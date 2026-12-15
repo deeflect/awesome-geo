@@ -10,7 +10,7 @@
   effort: medium
   description: Article directory.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -49,7 +49,7 @@
     queryFitScore: 12
     authorityScore: 4
     linkValueScore: 4
-  trancoRank: 333649
+  trancoRank: 330219
 - name: Blogger
   url: https://www.blogger.com
   category: content-syndication
@@ -59,7 +59,7 @@
   effort: low
   description: Google blogging platform.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -98,7 +98,7 @@
     queryFitScore: 12
     authorityScore: 12
     linkValueScore: 5
-  trancoRank: 524
+  trancoRank: 530
 - name: CSS-Tricks
   url: https://css-tricks.com
   category: content-syndication
@@ -108,7 +108,7 @@
   effort: low
   description: Frontend dev resource.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -147,7 +147,7 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 10647
+  trancoRank: 10586
 - name: freeCodeCamp
   url: https://www.freecodecamp.org
   category: content-syndication
@@ -157,7 +157,7 @@
   effort: low
   description: Coding education with contributor profiles.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -196,7 +196,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 6540
+  trancoRank: 6595
 - name: Ghost
   url: https://ghost.org
   category: content-syndication
@@ -206,7 +206,7 @@
   effort: low
   description: Modern publishing platform.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -245,7 +245,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 4164
+  trancoRank: 4232
 - name: Hacker News
   url: https://news.ycombinator.com
   category: content-syndication
@@ -302,7 +302,7 @@
   effort: medium
   description: Tech blog platform with author profiles.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -341,7 +341,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 7245
+  trancoRank: 7252
 - name: Issuu
   url: https://issuu.com
   category: content-syndication
@@ -351,7 +351,7 @@
   effort: low
   description: Digital publication platform.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -390,7 +390,7 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 396
+  trancoRank: 405
 - name: LinkedIn Articles
   url: https://linkedin.com
   category: content-syndication
@@ -427,7 +427,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   geoScore: 98
   geoTier: high
   geoSignals:
@@ -437,7 +437,7 @@
     queryFitScore: 20
     authorityScore: 15
     linkValueScore: 3
-  trancoRank: 16
+  trancoRank: 17
   sampleProfile: ""
 - name: LogRocket Blog
   url: https://blog.logrocket.com
@@ -448,7 +448,7 @@
   effort: low
   description: Frontend monitoring blog accepting posts.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -533,7 +533,7 @@
     queryFitScore: 13
     authorityScore: 12
     linkValueScore: 3
-  trancoRank: 204
+  trancoRank: 210
   sampleProfile: https://medium.com/@OpenAI
 - name: Newsbreak
   url: https://www.newsbreak.com
@@ -544,7 +544,7 @@
   effort: low
   description: Local news content platform.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -583,7 +583,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 2729
+  trancoRank: 2738
 - name: Notion
   url: https://www.notion.com
   category: content-syndication
@@ -593,7 +593,7 @@
   effort: low
   description: Published Notion pages.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -681,7 +681,7 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 507
+  trancoRank: 509
 - name: Scribd
   url: https://www.scribd.com
   category: content-syndication
@@ -691,7 +691,7 @@
   effort: medium
   description: Document sharing platform.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -730,7 +730,7 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 491
+  trancoRank: 495
 - name: SitePoint
   url: https://www.sitepoint.com
   category: content-syndication
@@ -779,7 +779,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 12158
+  trancoRank: 11950
 - name: SlideShare
   url: https://www.slideshare.net
   category: content-syndication
@@ -789,7 +789,7 @@
   effort: medium
   description: Presentation sharing platform.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -828,7 +828,7 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 597
+  trancoRank: 602
 - name: Smashing Magazine
   url: https://www.smashingmagazine.com
   category: content-syndication
@@ -838,7 +838,7 @@
   effort: low
   description: Web dev publication accepting articles.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -877,7 +877,7 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 5851
+  trancoRank: 5879
 - name: Substack
   url: https://substack.com
   category: content-syndication
@@ -914,7 +914,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   geoScore: 88
   geoTier: high
   geoSignals:
@@ -924,7 +924,7 @@
     queryFitScore: 13
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 430
+  trancoRank: 431
   sampleProfile: https://www.oneusefulthing.org/
 - name: Telegraph
   url: https://telegra.ph
@@ -935,7 +935,7 @@
   effort: medium
   description: Instant publishing by Telegram.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -974,7 +974,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 2404
+  trancoRank: 2413
 - name: Thinkers360
   url: https://thinkers360.com
   category: content-syndication
@@ -1011,7 +1011,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   geoScore: 66
   geoTier: medium
   geoSignals:
@@ -1021,7 +1021,7 @@
     queryFitScore: 12
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 869037
+  trancoRank: 860676
   sampleProfile: ""
 - name: Tumblr
   url: https://www.tumblr.com
@@ -1032,7 +1032,7 @@
   effort: medium
   description: Microblogging platform.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1071,7 +1071,7 @@
     queryFitScore: 12
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 158
+  trancoRank: 159
 - name: Vocal.media
   url: https://vocal.media
   category: content-syndication
@@ -1081,7 +1081,7 @@
   effort: low
   description: General content platform with payouts.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1120,7 +1120,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 15262
+  trancoRank: 15471
 - name: WordPress.com
   url: https://wordpress.com
   category: content-syndication
@@ -1130,7 +1130,7 @@
   effort: low
   description: Hosted WordPress blogs.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1160,13 +1160,13 @@
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 87
+  geoScore: 86
   geoTier: high
   geoSignals:
     crawlAccessScore: 30
     indexabilityScore: 10
-    popularityScore: 20
+    popularityScore: 19
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 100
+  trancoRank: 103

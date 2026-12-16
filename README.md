@@ -31,8 +31,8 @@ This list helps you build that foundation — for free. To see where your own si
 | Representative public pages seeded | 111 |
 | Root-fallback checks | 59 |
 | AI-discoverable (at least 1 major crawler allowed) | 150 |
-| 🟢 High GEO value (75+) | 86 |
-| 🟡 Medium GEO value (50-74) | 71 |
+| 🟢 High GEO value (75+) | 85 |
+| 🟡 Medium GEO value (50-74) | 72 |
 | 🔴 Low GEO value (<50) | 13 |
 
 ## Contents
@@ -270,9 +270,8 @@ This list helps you build that foundation — for free. To see where your own si
 | Platform | Authority | Link Type | Effort | AI Access | GEO Score | Notes |
 |----------|-----------|-----------|--------|-----------|-----------|-------|
 | [YouTube](https://youtube.com) | 100 | dofollow | low | ✅ Open | 91/100 | Channel and video description links. |
-| [Vimeo](https://vimeo.com) | 83 | mixed | medium | ⚠️ 2/5 | 77/100 | Video hosting with profiles. |
 | [Flickr](https://flickr.com) | 79 | dofollow | low | ⚠️ 2/5 | 76/100 | Photo sharing with profile links. |
-| [Telegram](https://t.me) | 79 | dofollow | low | ✅ Open | 87/100 | Messaging with public channels. |
+| [Telegram](https://t.me) | 79 | dofollow | low | ✅ Open | 88/100 | Messaging with public channels. |
 | [Linktree](https://linktr.ee) | 76 | mixed | medium | ✅ Open | 76/100 | Link-in-bio platform. |
 | [Discord](https://discord.com) | 75 | dofollow | low | ✅ Open | 87/100 | Community platform with server listings. |
 | [Twitch](https://twitch.tv) | 75 | mixed | medium | ✅ Open | 86/100 | Streaming platform with bio links. |
@@ -284,13 +283,14 @@ This list helps you build that foundation — for free. To see where your own si
 | [Carrd](https://carrd.com) | 47 | dofollow | low | ✅ Open | 75/100 | One-page personal sites. |
 
 <details>
-<summary>🟡 Medium GEO Value (14 platforms)</summary>
+<summary>🟡 Medium GEO Value (15 platforms)</summary>
 
 | Platform | Authority | Link Type | Effort | AI Access | GEO Score | Notes |
 |----------|-----------|-----------|--------|-----------|-----------|-------|
 | [Instagram](https://instagram.com) | 100 | mixed | medium | ❌ Blocked | 60/100 | Photo/video with bio link. |
 | [Pinterest](https://pinterest.com) | 85 | mixed | medium | ❌ Blocked | 58/100 | Visual bookmarking with profile links. |
 | [TikTok](https://tiktok.com) | 85 | mixed | medium | ❌ Blocked | 58/100 | Short video with bio link. |
+| [Vimeo](https://vimeo.com) | 83 | mixed | medium | ⚠️ 2/5 | 67/100 | Video hosting with profiles. |
 | [WhatsApp Channels](https://whatsapp.com/channel) | 68 | dofollow | low | ⚠️ 1/5 | 58/100 | Meta messaging channels. |
 | [Behance](https://behance.net) | 67 | nofollow | low | ⚠️ 2/5 | 72/100 | Adobe design portfolio platform. |
 | [Threads](https://www.threads.com) | 65 | mixed | medium | ❌ Blocked | 54/100 | Meta microblogging platform. |

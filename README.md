@@ -622,6 +622,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [SagBot](https://sagbot.app/): free AI-readiness scan of one domain: robots.txt rules for 24 AI crawlers, Content-Signal, llms.txt, Markdown for agents, JSON-LD entity and sameAs, with a fix for each failed check; 3 scans a day without an account. AI visibility checks are paid
 - [Vanny Rosso llms.txt Generator](https://www.vannyrosso.it/generatore-llms-txt/): reads the home page, the sitemap and up to ten main pages and writes an llms.txt draft in the llmstxt.org format; rule-based, no LLM, no signup; companion [llms.txt checker](https://www.vannyrosso.it/llms-txt/) (Italian interface)
 - [NMOS.NET robots.txt checker](https://nmos.net/robots-txt-checker): checks which AI and search crawlers a site's robots.txt allows or blocks, including GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and Google-Extended, and shows the rule that decides each result, following RFC 9309; no signup. Companion [bot IP checker](https://nmos.net/bot-ip-checker) tests whether an IP really belongs to a crawler, using the operators' IP lists and reverse DNS
+- [Sitewalk](https://sitewalkseo.com/): technical SEO audit inside ChatGPT with AI search readiness checks: whether robots.txt and page headers let ChatGPT search and other AI bots in, whether llms.txt is present and well formed, and whether content shows without JavaScript; free for 5 audits a month, higher limits are paid
 
 ### AI Crawler User-Agents
 
@@ -715,6 +716,7 @@ Tokens and purposes as stated in each vendor's docs (linked). Tokens marked *rob
 - [Superlines: State of GEO Q1 2026](https://www.superlines.io/articles/the-state-of-geo-in-q1-2026) — Quarterly benchmarks and market data
 - [Mimetic: Most llms.txt files on online stores were written by the platform](https://trymimetic.com/research/llms-txt-online-stores): vendor study of 22,684 online stores, September to November 2026; 63% serve an llms.txt, but 51% have the default file from their platform, such as Shopify or Wix, and 12% published their own
 - [NMOS.NET: Which crawlers do the top 10,000 sites block?](https://nmos.net/robots-txt-study): vendor study of the robots.txt files of the Tranco top 10,000, December 2026, with CSV; of 7,833 reachable sites, 14.7% block CCBot, 13.7% GPTBot and 13.1% ClaudeBot, and AI training crawlers are blocked by 9.2% on average against 5.2% for AI search crawlers
+- [MaxGrowth: How China's Three Major AI Engines Recommend Consumer Brands (90 Runs)](https://maxgrowth.ai/en/research/cn-ai-engines-brand-recommendation-benchmark-2026-07.html): vendor benchmark of 90 official API runs across Qwen, Doubao and DeepSeek on 30 Chinese consumer questions, July 2026, with downloadable stats; 84 of 90 answers named explicit brands, top-3 pairwise overlap averaged 0.25–0.39 Jaccard, and citation ecosystems diverged sharply (Zhihu appeared in Qwen and DeepSeek retrieval but zero of Doubao's 113 citations)
 
 ### Practitioner Tests
 

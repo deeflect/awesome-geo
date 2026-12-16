@@ -49,7 +49,7 @@
     queryFitScore: 11
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 12674
+  trancoRank: 12616
 - name: Carbonmade
   url: https://carbonmade.com
   category: design-portfolios
@@ -59,7 +59,7 @@
   effort: low
   description: Online portfolio builder.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-16
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -98,7 +98,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 21379
+  trancoRank: 21395
 - name: Cargo
   url: https://cargo.site
   category: design-portfolios
@@ -108,7 +108,7 @@
   effort: medium
   description: Designer portfolio platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-16
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -147,7 +147,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 17024
+  trancoRank: 17080
 - name: Coroflot
   url: https://www.coroflot.com
   category: design-portfolios
@@ -196,7 +196,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 37455
+  trancoRank: 37428
 - name: CSS Design Awards
   url: https://www.cssdesignawards.com
   category: design-portfolios
@@ -206,7 +206,7 @@
   effort: medium
   description: CSS/web design awards.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-16
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -245,7 +245,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 110022
+  trancoRank: 108888
 - name: Dunked
   url: https://dunked.com
   category: design-portfolios
@@ -255,7 +255,7 @@
   effort: low
   description: Portfolio hosting for creatives.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-16
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -294,7 +294,7 @@
     queryFitScore: 11
     authorityScore: 4
     linkValueScore: 5
-  trancoRank: 321375
+  trancoRank: 324348
 - name: Figma Community
   url: https://figma.com/community
   category: design-portfolios
@@ -343,7 +343,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 866
+  trancoRank: 867
 - name: Muzli
   url: https://muz.li
   category: design-portfolios
@@ -353,7 +353,7 @@
   effort: low
   description: Design inspiration platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-16
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -392,7 +392,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 47053
+  trancoRank: 47184
 - name: SiteInspire
   url: https://www.siteinspire.com
   category: design-portfolios
@@ -441,4 +441,4 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 140627
+  trancoRank: 140217

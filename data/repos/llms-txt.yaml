@@ -5,7 +5,7 @@
   url: https://github.com/AnswerDotAI/llms-txt
   category: llms-txt
   description: The official llms.txt spec by Jeremy Howard. The standard for making your site AI-readable.
-  stars: 2736
+  stars: 2737
   language: Jupyter Notebook
   type: standard
   maintained: true
@@ -17,12 +17,12 @@
   url: https://github.com/thedaviddias/llms-txt-hub
   category: llms-txt
   description: Largest directory of sites implementing llms.txt — reference list and tooling.
-  stars: 936
+  stars: 937
   language: TypeScript
   type: reference
   maintained: true
   license: null
-  pushedAt: 2026-12-14
+  pushedAt: 2026-12-16
 
 - name: create-llmstxt-py
   repo: firecrawl/create-llmstxt-py
@@ -46,7 +46,7 @@
   type: library
   maintained: true
   license: MIT
-  pushedAt: 2026-12-14
+  pushedAt: 2026-12-16
 
 - name: llmstxt
   repo: dotenvx/llmstxt
@@ -77,12 +77,12 @@
   url: https://github.com/firecrawl/firecrawl
   category: llms-txt
   description: Web data API for AI — turn websites into LLM-ready markdown. llms.txt generation built in.
-  stars: 220422
+  stars: 220811
   language: TypeScript
   type: tool
   maintained: true
   license: AGPL-3.0
-  pushedAt: 2026-12-14
+  pushedAt: 2026-12-16
 
 - name: llms-generator
   repo: Francesco-Fera/llms-generator
@@ -128,7 +128,7 @@
   stars: 33
   language: Python
   type: library
-  maintained: true
+  maintained: false
   license: MIT
   pushedAt: 2026-10-24
 

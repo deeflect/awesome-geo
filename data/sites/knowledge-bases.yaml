@@ -147,6 +147,56 @@
     authorityScore: 8
     linkValueScore: 4
   trancoRank: 1890
+- name: OSF
+  url: https://osf.io
+  category: knowledge-bases
+  sampleProfile: https://osf.io/preprints
+  dr: null
+  trancoRank: 6134
+  linkType: mixed
+  effort: medium
+  description: Open Science Framework repository for public research projects,
+    preprints, and researcher profiles.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: blocked
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: blocked
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: blocked
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 19
+    indexabilityScore: 10
+    popularityScore: 17
+    queryFitScore: 16
+    authorityScore: 0
+    linkValueScore: 4
+  geoScore: 66
+  geoTier: medium
+  aiCrawled: true
 - name: ResearchGate
   url: https://www.researchgate.net
   category: knowledge-bases
@@ -388,3 +438,53 @@
     linkValueScore: 4
   trancoRank: 36
   sampleProfile: https://en.wikipedia.org/wiki/OpenAI
+- name: Zenodo
+  url: https://zenodo.org
+  category: knowledge-bases
+  sampleProfile: https://zenodo.org/records/25268574
+  dr: null
+  trancoRank: 3302
+  linkType: dofollow
+  effort: low
+  description: Open research repository by CERN issuing citable DOIs for papers,
+    datasets, and software.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 18
+    queryFitScore: 16
+    authorityScore: 0
+    linkValueScore: 5
+  geoScore: 79
+  geoTier: high
+  aiCrawled: true

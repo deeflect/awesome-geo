@@ -29,7 +29,7 @@
   url: https://github.com/gbessoni/seobuild-onpage
   category: geo-toolkits
   description: AI agent that writes pages for Google ranking and LLM citation, formerly SEO AGI. Built on DeerFlow with competitive analysis and entity consensus.
-  stars: 268
+  stars: 269
   language: Python
   type: tool
   maintained: true
@@ -41,19 +41,19 @@
   url: https://github.com/every-app/open-seo
   category: geo-toolkits
   description: Self-hosted open-source SEO tool — keyword research, competitor analysis, backlink tracking, technical audits. AI-native.
-  stars: 30648
+  stars: 30739
   language: TypeScript
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-09
+  pushedAt: 2026-12-15
 
 - name: SEOnaut
   repo: StJudeWasHere/seonaut
   url: https://github.com/StJudeWasHere/seonaut
   category: geo-toolkits
   description: Open-source SEO audit tool — crawls sites for broken links, redirects, missing meta tags, heading issues. Self-hostable.
-  stars: 891
+  stars: 890
   language: Go
   type: tool
   maintained: true
@@ -94,7 +94,7 @@
   type: reference
   maintained: true
   license: null
-  pushedAt: 2026-12-14
+  pushedAt: 2026-12-16
 
 - name: GeoLook
   repo: aigclink/geolook
@@ -107,3 +107,51 @@
   maintained: true
   license: MIT
   pushedAt: 2026-08-10
+
+- name: geo-doctor
+  repo: Fangx-AI/geo-doctor
+  url: https://github.com/Fangx-AI/geo-doctor
+  category: geo-toolkits
+  description: Zero-dependency GEO audit CLI checking whether ChatGPT, Perplexity, DeepSeek, and Doubao can fetch and parse a website.
+  stars: 587
+  language: JavaScript
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-14
+
+- name: aeo.js
+  repo: rubenmarcus/aeo.js
+  url: https://github.com/rubenmarcus/aeo.js
+  category: geo-toolkits
+  description: Answer Engine Optimization toolkit for modern web frameworks to make sites discoverable by ChatGPT, Claude, and Perplexity.
+  stars: 152
+  language: TypeScript
+  type: library
+  maintained: true
+  license: null
+  pushedAt: 2026-12-09
+
+- name: jev-seo
+  repo: AkashPriyadarshii/jev-seo
+  url: https://github.com/AkashPriyadarshii/jev-seo
+  category: geo-toolkits
+  description: Rust SEO and GEO toolkit with 58-rule site audits, crawling, and AI citation readiness checks.
+  stars: 110
+  language: Rust
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-11-27
+
+- name: Sitewalk
+  repo: adityaarsharma/sitewalk
+  url: https://github.com/adityaarsharma/sitewalk
+  category: geo-toolkits
+  description: Open-source technical SEO and AI-readiness site crawler that runs inside ChatGPT or self-hosted, with broken links, redirect chains, and prioritized fixes.
+  stars: 49
+  language: Python
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-10

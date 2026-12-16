@@ -1032,6 +1032,56 @@
     linkValueScore: 3
   trancoRank: 4347
   sampleProfile: https://www.producthunt.com/@dkargaev
+- name: SaaSHub
+  url: https://www.saashub.com
+  category: business-directories
+  sampleProfile: https://www.saashub.com/notion-alternatives
+  dr: null
+  trancoRank: 20480
+  linkType: mixed
+  effort: medium
+  description: Independent software alternatives directory with product profiles
+    and category comparisons.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 15
+    queryFitScore: 18
+    authorityScore: 0
+    linkValueScore: 4
+  geoScore: 77
+  geoTier: high
+  aiCrawled: true
 - name: Sortlist
   url: https://www.sortlist.com
   category: business-directories

@@ -585,6 +585,56 @@
     authorityScore: 15
     linkValueScore: 4
   trancoRank: 14
+- name: Keybase
+  url: https://keybase.io
+  category: social-profiles
+  sampleProfile: https://keybase.io/chris
+  dr: null
+  trancoRank: 10937
+  linkType: dofollow
+  effort: low
+  description: Cryptographic identity directory linking verified domains, GitHub,
+    and social accounts for sameAs disambiguation.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 15
+    queryFitScore: 11
+    authorityScore: 0
+    linkValueScore: 5
+  geoScore: 71
+  geoTier: medium
+  aiCrawled: true
 - name: Letterboxd
   url: https://letterboxd.com
   category: social-profiles
@@ -1123,6 +1173,56 @@
     authorityScore: 12
     linkValueScore: 4
   trancoRank: 239
+- name: Unsplash
+  url: https://unsplash.com
+  category: social-profiles
+  sampleProfile: https://unsplash.com/@unsplash
+  dr: null
+  trancoRank: 425
+  linkType: mixed
+  effort: medium
+  description: High-authority photography platform with public contributor
+    profiles and website links.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: blocked
+    claudeSearchBot: blocked
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: blocked
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 26
+    indexabilityScore: 10
+    popularityScore: 19
+    queryFitScore: 11
+    authorityScore: 0
+    linkValueScore: 4
+  geoScore: 70
+  geoTier: medium
+  aiCrawled: true
 - name: Vimeo
   url: https://vimeo.com
   category: social-profiles

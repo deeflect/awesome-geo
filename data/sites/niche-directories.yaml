@@ -100,6 +100,55 @@
     authorityScore: 0
     linkValueScore: 4
   trancoRank: 2901085
+- name: BetaList
+  url: https://betalist.com
+  category: niche-directories
+  sampleProfile: https://betalist.com/startups
+  dr: null
+  trancoRank: 139541
+  linkType: dofollow
+  effort: low
+  description: Startup launch directory with public product listings and founder profiles.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 8
+    queryFitScore: 15
+    authorityScore: 0
+    linkValueScore: 5
+  geoScore: 68
+  geoTier: medium
+  aiCrawled: true
 - name: Clarity.fm
   url: https://clarity.fm
   category: niche-directories
@@ -247,6 +296,56 @@
     authorityScore: 6
     linkValueScore: 4
   trancoRank: 344184
+- name: Glama
+  url: https://glama.ai
+  category: niche-directories
+  sampleProfile: https://glama.ai/mcp/servers
+  dr: null
+  trancoRank: 58868
+  linkType: dofollow
+  effort: low
+  description: Public directory of Model Context Protocol (MCP) servers with
+    publisher and repository links.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 11
+    queryFitScore: 15
+    authorityScore: 0
+    linkValueScore: 5
+  geoScore: 71
+  geoTier: medium
+  aiCrawled: true
 - name: Gun.io
   url: https://gun.io
   category: niche-directories

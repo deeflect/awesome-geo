@@ -22,4 +22,40 @@
   type: tool
   maintained: true
   license: BSD-2-Clause
-  pushedAt: 2026-12-14
+  pushedAt: 2026-12-15
+
+- name: WebMCP Tools (GoogleChromeLabs)
+  repo: GoogleChromeLabs/webmcp-tools
+  url: https://github.com/GoogleChromeLabs/webmcp-tools
+  category: agent-readable-content
+  description: Official Chrome Labs developer utilities and demos for exposing page tools to in-browser AI agents with WebMCP.
+  stars: 834
+  language: TypeScript
+  type: tool
+  maintained: true
+  license: Apache-2.0
+  pushedAt: 2026-12-15
+
+- name: Awesome WebMCP Sites
+  repo: LF3551/awesome-webmcp-sites
+  url: https://github.com/LF3551/awesome-webmcp-sites
+  category: agent-readable-content
+  description: Directory of live websites exposing tools to AI agents with WebMCP, verified in a real browser and re-checked automatically.
+  stars: 513
+  language: CSS
+  type: reference
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-16
+
+- name: Awesome WebMCP
+  repo: webfuse-com/awesome-webmcp
+  url: https://github.com/webfuse-com/awesome-webmcp
+  category: agent-readable-content
+  description: Curated list of specifications, libraries, and demos for the W3C WebMCP standard.
+  stars: 152
+  language: null
+  type: reference
+  maintained: true
+  license: null
+  pushedAt: 2026-11-27

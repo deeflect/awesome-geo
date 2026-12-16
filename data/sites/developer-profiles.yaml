@@ -710,6 +710,56 @@
     linkValueScore: 4
   trancoRank: 930
   sampleProfile: https://huggingface.co/openai
+- name: itch.io
+  url: https://itch.io
+  category: developer-profiles
+  sampleProfile: https://itch.io/profile/leafo
+  dr: null
+  trancoRank: 698
+  linkType: mixed
+  effort: medium
+  description: Indie games and developer tools storefront with public creator
+    profiles and project pages.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 19
+    queryFitScore: 18
+    authorityScore: 0
+    linkValueScore: 4
+  geoScore: 81
+  geoTier: high
+  aiCrawled: true
 - name: JSFiddle
   url: https://jsfiddle.net
   category: developer-profiles
@@ -906,6 +956,56 @@
     authorityScore: 8
     linkValueScore: 4
   trancoRank: 4627
+- name: Mozilla Add-ons
+  url: https://addons.mozilla.org
+  category: developer-profiles
+  sampleProfile: https://addons.mozilla.org/en-US/firefox/user/4757633/
+  dr: null
+  trancoRank: null
+  linkType: mixed
+  effort: medium
+  description: Firefox extension directory with public developer profiles and
+    product listings.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 1
+    queryFitScore: 18
+    authorityScore: 0
+    linkValueScore: 4
+  geoScore: 63
+  geoTier: medium
+  aiCrawled: true
 - name: npm
   url: https://www.npmjs.com
   category: developer-profiles
@@ -1065,6 +1165,105 @@
     authorityScore: 8
     linkValueScore: 4
   trancoRank: 4402
+- name: pkg.go.dev
+  url: https://pkg.go.dev
+  category: developer-profiles
+  sampleProfile: https://pkg.go.dev/net/http
+  dr: null
+  trancoRank: null
+  linkType: dofollow
+  effort: low
+  description: Official Go package documentation registry indexing public modules
+    and repository links.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 1
+    queryFitScore: 18
+    authorityScore: 0
+    linkValueScore: 5
+  geoScore: 64
+  geoTier: medium
+  aiCrawled: true
+- name: pub.dev
+  url: https://pub.dev
+  category: developer-profiles
+  sampleProfile: https://pub.dev/publishers/dart.dev/packages
+  dr: null
+  trancoRank: 15665
+  linkType: dofollow
+  effort: low
+  description: Official Dart and Flutter package registry with verified publisher pages.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 15
+    queryFitScore: 18
+    authorityScore: 0
+    linkValueScore: 5
+  geoScore: 78
+  geoTier: high
+  aiCrawled: true
 - name: PyPI
   url: https://pypi.org
   category: developer-profiles
@@ -1338,3 +1537,52 @@
     linkValueScore: 4
   trancoRank: 582
   sampleProfile: https://stackoverflow.com/users/22656/jon-skeet
+- name: StackBlitz
+  url: https://stackblitz.com
+  category: developer-profiles
+  sampleProfile: https://stackblitz.com/@stackblitz
+  dr: null
+  trancoRank: 41850
+  linkType: mixed
+  effort: medium
+  description: Browser-based IDE with public developer profiles and runnable project demos.
+  verified: true
+  lastVerified: 2026-12-16
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    duckAssistBot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 13
+    queryFitScore: 18
+    authorityScore: 0
+    linkValueScore: 4
+  geoScore: 75
+  geoTier: high
+  aiCrawled: true

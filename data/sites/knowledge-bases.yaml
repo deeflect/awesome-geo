@@ -49,17 +49,17 @@
     queryFitScore: 16
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 885
+  trancoRank: 888
 - name: Google Scholar
   url: https://scholar.google.com
   category: knowledge-bases
   sampleProfile: ""
   dr: 62
-  linkType: mixed
-  effort: medium
+  linkType: dofollow
+  effort: low
   description: Academic profile with citations.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -89,7 +89,7 @@
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 71
+  geoScore: 72
   geoTier: medium
   geoSignals:
     crawlAccessScore: 30
@@ -97,7 +97,7 @@
     popularityScore: 1
     queryFitScore: 16
     authorityScore: 10
-    linkValueScore: 4
+    linkValueScore: 5
 - name: ORCID
   url: https://orcid.org
   category: knowledge-bases
@@ -107,7 +107,7 @@
   effort: medium
   description: Researcher identifier system.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -146,7 +146,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1912
+  trancoRank: 1890
 - name: ResearchGate
   url: https://www.researchgate.net
   category: knowledge-bases
@@ -195,7 +195,7 @@
     queryFitScore: 16
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 246
+  trancoRank: 252
 - name: Semantic Scholar
   url: https://www.semanticscholar.org
   category: knowledge-bases
@@ -244,7 +244,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 2061
+  trancoRank: 1964
 - name: Wikidata
   url: https://wikidata.org
   category: knowledge-bases
@@ -281,7 +281,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   geoScore: 86
   geoTier: high
   geoSignals:
@@ -291,7 +291,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 3829
+  trancoRank: 3758
   sampleProfile: https://www.wikidata.org/wiki/Q42
 - name: Wikimedia Commons
   url: https://commons.wikimedia.org
@@ -329,7 +329,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   geoScore: 71
   geoTier: medium
   geoSignals:
@@ -376,7 +376,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-15
   geoScore: 94
   geoTier: high
   geoSignals:
@@ -386,5 +386,5 @@
     queryFitScore: 20
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 39
+  trancoRank: 36
   sampleProfile: https://en.wikipedia.org/wiki/OpenAI

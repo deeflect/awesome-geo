@@ -5,12 +5,12 @@
   url: https://github.com/schemaorg/schemaorg
   category: structured-data
   description: Official Schema.org schemas and supporting software — the foundational vocabulary for JSON-LD structured data.
-  stars: 6340
+  stars: 6347
   language: HTML
   type: standard
   maintained: true
   license: Apache-2.0
-  pushedAt: 2026-12-15
+  pushedAt: 2026-12-21
 
 - name: schema-org (Spatie)
   repo: spatie/schema-org
@@ -22,14 +22,14 @@
   type: library
   maintained: true
   license: MIT
-  pushedAt: 2026-11-05
+  pushedAt: 2026-12-18
 
 - name: schema-dts
   repo: google/schema-dts
   url: https://github.com/google/schema-dts
   category: structured-data
   description: TypeScript types for Schema.org JSON-LD vocabulary, useful for type-safe structured data generation.
-  stars: 1273
+  stars: 1277
   language: TypeScript
   type: library
   maintained: true
@@ -41,7 +41,7 @@
   url: https://github.com/google/react-schemaorg
   category: structured-data
   description: Type-checked Schema.org JSON-LD components for React applications.
-  stars: 526
+  stars: 527
   language: TypeScript
   type: library
   maintained: true

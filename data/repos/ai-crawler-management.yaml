@@ -5,12 +5,12 @@
   url: https://github.com/ai-robots-txt/ai.robots.txt
   category: ai-crawler-management
   description: Community-maintained list of AI bots to block. Generates robots.txt, .htaccess, nginx, HAProxy configs.
-  stars: 4313
+  stars: 4319
   language: Python
   type: reference
   maintained: true
   license: MIT
-  pushedAt: 2026-12-10
+  pushedAt: 2026-12-19
 
 - name: AI Training Opt-Out
   repo: healsdata/ai-training-opt-out
@@ -29,7 +29,7 @@
   url: https://github.com/yaojingang/GEOInflow
   category: ai-crawler-management
   description: Self-hosted analytics for AI crawler visits, AI search referrals, server crawl logs and content coverage.
-  stars: 902
+  stars: 906
   language: TypeScript
   type: tool
   maintained: true
@@ -41,7 +41,7 @@
   url: https://github.com/tianpengg/geo-monitor
   category: ai-crawler-management
   description: Self-hosted AI crawler monitor that reads Nginx or OpenResty access logs and verifies crawler sources. README mostly in Chinese.
-  stars: 90
+  stars: 83
   language: HTML
   type: tool
   maintained: true

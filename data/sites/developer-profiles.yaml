@@ -10,7 +10,7 @@
   effort: low
   description: Atlassian git hosting with public profiles.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -49,7 +49,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 2062
+  trancoRank: 2037
 - name: Codeberg
   url: https://codeberg.org
   category: developer-profiles
@@ -59,7 +59,7 @@
   effort: medium
   description: Non-profit git hosting.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -98,7 +98,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 3251
+  trancoRank: 3275
 - name: CodePen
   url: https://codepen.io
   category: developer-profiles
@@ -145,7 +145,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 4308
+  trancoRank: 4349
   sampleProfile: https://codepen.io/chriscoyier
 - name: CodeSandbox
   url: https://codesandbox.io
@@ -177,7 +177,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 25253
+  trancoRank: 25441
 - name: crates.io
   url: https://crates.io
   category: developer-profiles
@@ -224,7 +224,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 3
-  trancoRank: 6548
+  trancoRank: 6499
   sampleProfile: ""
 - name: DEV.to
   url: https://dev.to
@@ -262,7 +262,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 91
   geoTier: high
   geoSignals:
@@ -272,7 +272,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 3623
+  trancoRank: 3689
   sampleProfile: https://dev.to/deeflect
 - name: Docker Hub
   url: https://hub.docker.com
@@ -283,7 +283,7 @@
   effort: low
   description: Container image registry with profiles.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -331,7 +331,7 @@
   effort: low
   description: Coding exercises with public profiles.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -370,7 +370,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 57020
+  trancoRank: 57189
 - name: Gitea
   url: https://gitea.com
   category: developer-profiles
@@ -380,7 +380,7 @@
   effort: low
   description: Self-hosted git with public instances.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -419,7 +419,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 3873
+  trancoRank: 3917
 - name: GitHub
   url: https://github.com
   category: developer-profiles
@@ -456,7 +456,7 @@
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 97
   geoTier: high
   geoSignals:
@@ -514,7 +514,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 418
+  trancoRank: 423
   sampleProfile: https://gitlab.com/deeflect
 - name: Google Developers
   url: https://developers.google.com/program
@@ -552,7 +552,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 72
   geoTier: medium
   geoSignals:
@@ -574,7 +574,7 @@
   effort: low
   description: Developer skills platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -613,7 +613,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 11974
+  trancoRank: 11796
 - name: Hashnode
   url: https://hashnode.com
   category: developer-profiles
@@ -650,7 +650,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 83
   geoTier: high
   geoSignals:
@@ -660,7 +660,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 22244
+  trancoRank: 22094
   sampleProfile: https://hashnode.com/@deeflect
 - name: HuggingFace
   url: https://huggingface.co
@@ -698,7 +698,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 91
   geoTier: high
   geoSignals:
@@ -708,14 +708,14 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 930
+  trancoRank: 909
   sampleProfile: https://huggingface.co/openai
 - name: itch.io
   url: https://itch.io
   category: developer-profiles
   sampleProfile: https://itch.io/profile/leafo
   dr: null
-  trancoRank: 698
+  trancoRank: 699
   linkType: mixed
   effort: medium
   description: Indie games and developer tools storefront with public creator
@@ -808,7 +808,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 12783
+  trancoRank: 12645
 - name: Kaggle
   url: https://www.kaggle.com
   category: developer-profiles
@@ -818,7 +818,7 @@
   effort: medium
   description: Data science competition platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -857,7 +857,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 4473
+  trancoRank: 4492
 - name: Launchpad
   url: https://launchpad.net
   category: developer-profiles
@@ -867,7 +867,7 @@
   effort: medium
   description: Ubuntu/Canonical project hosting.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -906,7 +906,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 322
+  trancoRank: 328
 - name: LeetCode
   url: https://leetcode.com
   category: developer-profiles
@@ -955,7 +955,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 4627
+  trancoRank: 4736
 - name: Mozilla Add-ons
   url: https://addons.mozilla.org
   category: developer-profiles
@@ -967,7 +967,7 @@
   description: Firefox extension directory with public developer profiles and
     product listings.
   verified: true
-  lastVerified: 2026-12-16
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1034,7 +1034,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 1979
+  trancoRank: 1943
   sampleProfile: https://www.npmjs.com/~sindresorhus
 - name: NuGet
   url: https://www.nuget.org
@@ -1045,7 +1045,7 @@
   effort: low
   description: .NET package registry.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1084,7 +1084,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 6787
+  trancoRank: 6754
 - name: Observable
   url: https://observablehq.com
   category: developer-profiles
@@ -1115,7 +1115,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 40897
+  trancoRank: 41384
 - name: Packagist
   url: https://packagist.org
   category: developer-profiles
@@ -1125,7 +1125,7 @@
   effort: medium
   description: PHP/Composer package registry.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1164,7 +1164,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 4402
+  trancoRank: 4430
 - name: pkg.go.dev
   url: https://pkg.go.dev
   category: developer-profiles
@@ -1176,7 +1176,7 @@
   description: Official Go package documentation registry indexing public modules
     and repository links.
   verified: true
-  lastVerified: 2026-12-16
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1220,12 +1220,12 @@
   category: developer-profiles
   sampleProfile: https://pub.dev/publishers/dart.dev/packages
   dr: null
-  trancoRank: 15665
+  trancoRank: 14427
   linkType: dofollow
   effort: low
   description: Official Dart and Flutter package registry with verified publisher pages.
   verified: true
-  lastVerified: 2026-12-16
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1300,7 +1300,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 88
   geoTier: high
   geoSignals:
@@ -1310,7 +1310,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 2143
+  trancoRank: 2023
   sampleProfile: https://pypi.org/project/openai/
 - name: Read the Docs
   url: https://readthedocs.org
@@ -1321,7 +1321,7 @@
   effort: medium
   description: Documentation hosting platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1360,7 +1360,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 4418
+  trancoRank: 4487
 - name: Replit
   url: https://replit.com
   category: developer-profiles
@@ -1397,7 +1397,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 89
   geoTier: high
   geoSignals:
@@ -1407,7 +1407,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 4246
+  trancoRank: 4241
   sampleProfile: ""
 - name: RubyGems
   url: https://rubygems.org
@@ -1418,7 +1418,7 @@
   effort: low
   description: Ruby package registry with profile pages.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1457,7 +1457,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 12267
+  trancoRank: 12064
 - name: SourceForge
   url: https://sourceforge.net
   category: developer-profiles
@@ -1467,7 +1467,7 @@
   effort: hard
   description: Open source project hosting.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1506,7 +1506,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 253
+  trancoRank: 251
 - name: Stack Overflow
   url: https://stackoverflow.com
   category: developer-profiles
@@ -1525,7 +1525,7 @@
     bytespider: unknown
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 64
   geoTier: medium
   geoSignals:
@@ -1535,19 +1535,19 @@
     queryFitScore: 20
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 582
+  trancoRank: 594
   sampleProfile: https://stackoverflow.com/users/22656/jon-skeet
 - name: StackBlitz
   url: https://stackblitz.com
   category: developer-profiles
   sampleProfile: https://stackblitz.com/@stackblitz
   dr: null
-  trancoRank: 41850
+  trancoRank: 42499
   linkType: mixed
   effort: medium
   description: Browser-based IDE with public developer profiles and runnable project demos.
   verified: true
-  lastVerified: 2026-12-16
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed

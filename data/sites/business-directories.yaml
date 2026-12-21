@@ -10,11 +10,11 @@
   effort: low
   description: Small business networking.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
-    oaiSearchBot: blocked
+    oaiSearchBot: allowed
     gptBot: blocked
-    chatgptUser: blocked
+    chatgptUser: allowed
     oaiAdsBot: blocked
     claudeBot: blocked
     claudeSearchBot: allowed
@@ -23,8 +23,8 @@
     googleCloudVertexBot: blocked
     googleAgent: blocked
     bingbot: allowed
-    perplexityBot: blocked
-    perplexityUser: blocked
+    perplexityBot: allowed
+    perplexityUser: allowed
     applebot: allowed
     applebotExtended: blocked
     metaExternalAgent: blocked
@@ -39,17 +39,17 @@
     bytespider: blocked
   indexable: true
   profileLinkDofollow: null
-  aiCrawled: false
-  geoScore: 54
+  aiCrawled: true
+  geoScore: 73
   geoTier: medium
   geoSignals:
-    crawlAccessScore: 0
+    crawlAccessScore: 19
     indexabilityScore: 10
     popularityScore: 15
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 21187
+  trancoRank: 21478
 - name: AngelList / Wellfound
   url: https://wellfound.com
   category: business-directories
@@ -86,7 +86,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 88
   geoTier: high
   geoSignals:
@@ -96,7 +96,7 @@
     queryFitScore: 20
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 19824
+  trancoRank: 21324
   sampleProfile: ""
 - name: AppFutura
   url: https://www.appfutura.com
@@ -107,7 +107,7 @@
   effort: hard
   description: App development directory.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -146,7 +146,7 @@
     queryFitScore: 18
     authorityScore: 4
     linkValueScore: 3
-  trancoRank: 693168
+  trancoRank: 738639
 - name: Apple Business Connect
   url: https://business.apple.com
   category: business-directories
@@ -156,7 +156,7 @@
   effort: low
   description: Apple Maps business listings.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -204,7 +204,7 @@
   effort: low
   description: Business accreditation directory.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -243,7 +243,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 1417
+  trancoRank: 1432
 - name: Bing Places
   url: https://www.bing.com/forbusiness
   category: business-directories
@@ -253,7 +253,7 @@
   effort: medium
   description: Bing business listings.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -302,7 +302,7 @@
   effort: low
   description: Small business content sharing.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -341,7 +341,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 320173
+  trancoRank: 323591
 - name: Capterra
   url: https://www.capterra.com
   category: business-directories
@@ -390,7 +390,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 5648
+  trancoRank: 5666
 - name: Chamber of Commerce
   url: https://www.chamberofcommerce.com
   category: business-directories
@@ -400,7 +400,7 @@
   effort: low
   description: Business membership directory.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -421,7 +421,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 25030
+  trancoRank: 25171
 - name: Clutch
   url: https://clutch.co
   category: business-directories
@@ -450,7 +450,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 7206
+  trancoRank: 7209
   sampleProfile: https://clutch.co/profile/toptal
 - name: Crunchbase
   url: https://crunchbase.com
@@ -498,7 +498,7 @@
     queryFitScore: 20
     authorityScore: 8
     linkValueScore: 3
-  trancoRank: 3050
+  trancoRank: 3099
   sampleProfile: https://www.crunchbase.com/person/dmitry-kargaev
 - name: DesignRush
   url: https://www.designrush.com
@@ -548,7 +548,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 15534
+  trancoRank: 15121
 - name: F6S
   url: https://f6s.com
   category: business-directories
@@ -585,7 +585,7 @@
     bytespider: blocked
   indexable: false
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 63
   geoTier: medium
   geoSignals:
@@ -595,7 +595,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 22059
+  trancoRank: 22330
   sampleProfile: https://www.f6s.com/deeflectcom
 - name: Foursquare
   url: https://foursquare.com
@@ -606,7 +606,7 @@
   effort: low
   description: Location-based business listings.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -645,7 +645,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 3677
+  trancoRank: 3771
 - name: G2
   url: https://www.g2.com
   category: business-directories
@@ -694,7 +694,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 3668
+  trancoRank: 3718
 - name: Glassdoor
   url: https://www.glassdoor.com
   category: business-directories
@@ -743,7 +743,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 3204
+  trancoRank: 3305
 - name: GoodFirms
   url: https://goodfirms.co
   category: business-directories
@@ -790,7 +790,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 25763
+  trancoRank: 25876
   sampleProfile: https://www.goodfirms.co/company/toptal
 - name: Google Business
   url: https://business.google.com
@@ -828,7 +828,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 76
   geoTier: high
   geoSignals:
@@ -886,7 +886,7 @@
     queryFitScore: 18
     authorityScore: 4
     linkValueScore: 4
-  trancoRank: 30622
+  trancoRank: 30419
 - name: LinkedIn Company
   url: https://linkedin.com
   category: business-directories
@@ -923,7 +923,7 @@
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 81
   geoTier: high
   geoSignals:
@@ -983,7 +983,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 16315
+  trancoRank: 16322
 - name: Product Hunt
   url: https://producthunt.com
   category: business-directories
@@ -1030,20 +1030,20 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 4347
+  trancoRank: 4311
   sampleProfile: https://www.producthunt.com/@dkargaev
 - name: SaaSHub
   url: https://www.saashub.com
   category: business-directories
   sampleProfile: https://www.saashub.com/notion-alternatives
   dr: null
-  trancoRank: 20480
+  trancoRank: 18287
   linkType: mixed
   effort: medium
   description: Independent software alternatives directory with product profiles
     and category comparisons.
   verified: true
-  lastVerified: 2026-12-16
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1130,7 +1130,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 64840
+  trancoRank: 64459
 - name: TopDevelopers
   url: https://www.topdevelopers.co
   category: business-directories
@@ -1140,7 +1140,7 @@
   effort: medium
   description: Developer company directory.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1179,7 +1179,7 @@
     queryFitScore: 18
     authorityScore: 4
     linkValueScore: 4
-  trancoRank: 337945
+  trancoRank: 347656
 - name: TrustPilot
   url: https://www.trustpilot.com
   category: business-directories
@@ -1238,7 +1238,7 @@
   effort: medium
   description: Classic business directory.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1277,7 +1277,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 10534
+  trancoRank: 10560
 - name: Yelp
   url: https://www.yelp.com
   category: business-directories
@@ -1326,4 +1326,4 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 751
+  trancoRank: 763

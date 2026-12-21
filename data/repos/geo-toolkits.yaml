@@ -29,7 +29,7 @@
   url: https://github.com/gbessoni/seobuild-onpage
   category: geo-toolkits
   description: AI agent that writes pages for Google ranking and LLM citation, formerly SEO AGI. Built on DeerFlow with competitive analysis and entity consensus.
-  stars: 269
+  stars: 271
   language: Python
   type: tool
   maintained: true
@@ -41,7 +41,7 @@
   url: https://github.com/every-app/open-seo
   category: geo-toolkits
   description: Self-hosted open-source SEO tool — keyword research, competitor analysis, backlink tracking, technical audits. AI-native.
-  stars: 30739
+  stars: 31103
   language: TypeScript
   type: tool
   maintained: true
@@ -53,7 +53,7 @@
   url: https://github.com/StJudeWasHere/seonaut
   category: geo-toolkits
   description: Open-source SEO audit tool — crawls sites for broken links, redirects, missing meta tags, heading issues. Self-hostable.
-  stars: 890
+  stars: 891
   language: Go
   type: tool
   maintained: true
@@ -77,31 +77,31 @@
   url: https://github.com/houtini-ai/seo-audit
   category: geo-toolkits
   description: MCP server that gathers raw technical SEO audit data from Google Search Console, a first-party crawl, DataForSEO and Majestic. Replaces houtini SEO Crawler MCP and GEO Analyzer.
-  stars: 110
+  stars: 115
   language: TypeScript
   type: tool
   maintained: true
   license: null
-  pushedAt: 2026-12-13
+  pushedAt: 2026-12-21
 
 - name: The Website Specification
   repo: jdevalk/specification.website
   url: https://github.com/jdevalk/specification.website
   category: geo-toolkits
   description: Sourced, platform-agnostic website spec covering HTML, accessibility, security, SEO and agent-readiness, including llms.txt. Has an MCP server.
-  stars: 932
+  stars: 931
   language: TypeScript
   type: reference
   maintained: true
   license: null
-  pushedAt: 2026-12-16
+  pushedAt: 2026-12-21
 
 - name: GeoLook
   repo: aigclink/geolook
   url: https://github.com/aigclink/geolook
   category: geo-toolkits
   description: Self-hosted GEO platform that samples AI engine answers, audits a site, and turns gaps into tickets and verification runs.
-  stars: 851
+  stars: 854
   language: Python
   type: tool
   maintained: true
@@ -113,7 +113,7 @@
   url: https://github.com/Fangx-AI/geo-doctor
   category: geo-toolkits
   description: Zero-dependency GEO audit CLI checking whether ChatGPT, Perplexity, DeepSeek, and Doubao can fetch and parse a website.
-  stars: 587
+  stars: 606
   language: JavaScript
   type: tool
   maintained: true
@@ -125,12 +125,12 @@
   url: https://github.com/rubenmarcus/aeo.js
   category: geo-toolkits
   description: Answer Engine Optimization toolkit for modern web frameworks to make sites discoverable by ChatGPT, Claude, and Perplexity.
-  stars: 152
+  stars: 153
   language: TypeScript
   type: library
   maintained: true
   license: null
-  pushedAt: 2026-12-09
+  pushedAt: 2026-12-17
 
 - name: jev-seo
   repo: AkashPriyadarshii/jev-seo

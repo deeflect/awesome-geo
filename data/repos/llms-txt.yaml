@@ -5,24 +5,24 @@
   url: https://github.com/AnswerDotAI/llms-txt
   category: llms-txt
   description: The official llms.txt spec by Jeremy Howard. The standard for making your site AI-readable.
-  stars: 2737
+  stars: 2748
   language: Jupyter Notebook
   type: standard
   maintained: true
   license: Apache-2.0
-  pushedAt: 2026-12-03
+  pushedAt: 2026-12-21
 
 - name: llms-txt-hub
   repo: thedaviddias/llms-txt-hub
   url: https://github.com/thedaviddias/llms-txt-hub
   category: llms-txt
   description: Largest directory of sites implementing llms.txt — reference list and tooling.
-  stars: 937
+  stars: 939
   language: TypeScript
   type: reference
   maintained: true
   license: null
-  pushedAt: 2026-12-16
+  pushedAt: 2026-12-21
 
 - name: create-llmstxt-py
   repo: firecrawl/create-llmstxt-py
@@ -46,14 +46,14 @@
   type: library
   maintained: true
   license: MIT
-  pushedAt: 2026-12-16
+  pushedAt: 2026-12-21
 
 - name: llmstxt
   repo: dotenvx/llmstxt
   url: https://github.com/dotenvx/llmstxt
   category: llms-txt
   description: CLI that converts sitemap.xml entries into llms.txt markdown links.
-  stars: 149
+  stars: 148
   language: JavaScript
   type: tool
   maintained: true
@@ -70,19 +70,19 @@
   type: library
   maintained: true
   license: ISC
-  pushedAt: 2026-10-23
+  pushedAt: 2026-12-17
 
 - name: Firecrawl
   repo: firecrawl/firecrawl
   url: https://github.com/firecrawl/firecrawl
   category: llms-txt
   description: Web data API for AI — turn websites into LLM-ready markdown. llms.txt generation built in.
-  stars: 220811
+  stars: 222577
   language: TypeScript
   type: tool
   maintained: true
   license: AGPL-3.0
-  pushedAt: 2026-12-16
+  pushedAt: 2026-12-21
 
 - name: llms-generator
   repo: Francesco-Fera/llms-generator
@@ -118,7 +118,7 @@
   type: library
   maintained: true
   license: MIT
-  pushedAt: 2026-12-10
+  pushedAt: 2026-12-20
 
 - name: sphinx-llms-txt
   repo: jdillard/sphinx-llms-txt
@@ -142,4 +142,4 @@
   type: library
   maintained: true
   license: MIT
-  pushedAt: 2026-11-18
+  pushedAt: 2026-12-21

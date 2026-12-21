@@ -49,7 +49,7 @@
     queryFitScore: 16
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 888
+  trancoRank: 887
 - name: Google Scholar
   url: https://scholar.google.com
   category: knowledge-bases
@@ -59,7 +59,7 @@
   effort: low
   description: Academic profile with citations.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -146,19 +146,19 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1890
+  trancoRank: 1865
 - name: OSF
   url: https://osf.io
   category: knowledge-bases
   sampleProfile: https://osf.io/preprints
   dr: null
-  trancoRank: 6134
+  trancoRank: 6258
   linkType: mixed
   effort: medium
   description: Open Science Framework repository for public research projects,
     preprints, and researcher profiles.
   verified: true
-  lastVerified: 2026-12-16
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -294,7 +294,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1964
+  trancoRank: 1952
 - name: Wikidata
   url: https://wikidata.org
   category: knowledge-bases
@@ -331,7 +331,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 86
   geoTier: high
   geoSignals:
@@ -341,7 +341,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 3758
+  trancoRank: 3770
   sampleProfile: https://www.wikidata.org/wiki/Q42
 - name: Wikimedia Commons
   url: https://commons.wikimedia.org
@@ -379,7 +379,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 71
   geoTier: medium
   geoSignals:
@@ -426,7 +426,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   geoScore: 94
   geoTier: high
   geoSignals:
@@ -436,20 +436,20 @@
     queryFitScore: 20
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 36
+  trancoRank: 35
   sampleProfile: https://en.wikipedia.org/wiki/OpenAI
 - name: Zenodo
   url: https://zenodo.org
   category: knowledge-bases
   sampleProfile: https://zenodo.org/records/25268574
   dr: null
-  trancoRank: 3302
+  trancoRank: 3326
   linkType: dofollow
   effort: low
   description: Open research repository by CERN issuing citable DOIs for papers,
     datasets, and software.
   verified: true
-  lastVerified: 2026-12-16
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed

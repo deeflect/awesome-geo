@@ -10,7 +10,7 @@
   effort: medium
   description: Remote developer jobs.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -49,7 +49,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 134289
+  trancoRank: 134763
 - name: Awesome Tools
   url: https://awesome.tools
   category: niche-directories
@@ -60,7 +60,7 @@
   description: Software and AI tool directory. Free listings require a domain
     rating of 20+ and a visible backlink badge.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -76,7 +76,7 @@
     perplexityBot: allowed
     perplexityUser: allowed
     applebot: allowed
-    applebotExtended: blocked
+    applebotExtended: allowed
     metaExternalAgent: blocked
     metaWebindexer: allowed
     metaExternalFetcher: allowed
@@ -99,18 +99,18 @@
     queryFitScore: 15
     authorityScore: 0
     linkValueScore: 4
-  trancoRank: 2901085
+  trancoRank: 2737106
 - name: BetaList
   url: https://betalist.com
   category: niche-directories
   sampleProfile: https://betalist.com/startups
   dr: null
-  trancoRank: 139541
+  trancoRank: 138721
   linkType: dofollow
   effort: low
   description: Startup launch directory with public product listings and founder profiles.
   verified: true
-  lastVerified: 2026-12-16
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -158,7 +158,7 @@
   effort: medium
   description: Expert call marketplace.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -197,7 +197,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 173875
+  trancoRank: 177249
 - name: Contra
   url: https://contra.com
   category: niche-directories
@@ -207,7 +207,7 @@
   effort: low
   description: Freelance portfolio platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -246,7 +246,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 42085
+  trancoRank: 42168
 - name: Featured.com
   url: https://featured.com
   category: niche-directories
@@ -256,7 +256,7 @@
   effort: medium
   description: Expert source for journalists.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -295,19 +295,19 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 344184
+  trancoRank: 340314
 - name: Glama
   url: https://glama.ai
   category: niche-directories
   sampleProfile: https://glama.ai/mcp/servers
   dr: null
-  trancoRank: 58868
+  trancoRank: 57315
   linkType: dofollow
   effort: low
   description: Public directory of Model Context Protocol (MCP) servers with
     publisher and repository links.
   verified: true
-  lastVerified: 2026-12-16
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -355,7 +355,7 @@
   effort: low
   description: Developer freelance platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -394,7 +394,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 316754
+  trancoRank: 323543
 - name: HARO
   url: https://www.helpareporter.com
   category: niche-directories
@@ -404,7 +404,7 @@
   effort: low
   description: Free daily journalist source requests, now run by Featured.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -443,7 +443,7 @@
     queryFitScore: 15
     authorityScore: 4
     linkValueScore: 5
-  trancoRank: 110324
+  trancoRank: 109728
 - name: Maven
   url: https://maven.com
   category: niche-directories
@@ -453,7 +453,7 @@
   effort: low
   description: Expert teaching platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -492,7 +492,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 118254
+  trancoRank: 113487
 - name: MentionMatch
   url: https://mentionmatch.com
   category: niche-directories
@@ -502,7 +502,7 @@
   effort: hard
   description: B2B content expert matching, formerly Help a B2B Writer.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -541,7 +541,7 @@
     queryFitScore: 15
     authorityScore: 4
     linkValueScore: 3
-  trancoRank: 1885110
+  trancoRank: 1916959
 - name: MuckRack
   url: https://muckrack.com
   category: niche-directories
@@ -572,7 +572,7 @@
     queryFitScore: 15
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 11691
+  trancoRank: 11536
 - name: Qwoted
   url: https://app.qwoted.com
   category: niche-directories
@@ -582,7 +582,7 @@
   effort: low
   description: Expert quote platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -630,7 +630,7 @@
   effort: low
   description: Journalist query platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-21
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -669,7 +669,7 @@
     queryFitScore: 15
     authorityScore: 4
     linkValueScore: 5
-  trancoRank: 660777
+  trancoRank: 688873
 - name: Toptal
   url: https://www.toptal.com
   category: niche-directories
@@ -718,4 +718,4 @@
     queryFitScore: 15
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 7543
+  trancoRank: 7577

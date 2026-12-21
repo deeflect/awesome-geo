@@ -304,6 +304,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [AI Crawler Diagnostic Tool](https://tools.thecitedbrand.com/ai-crawler-diagnostic-tool/): free, no-signup diagnostic that checks whether 20 AI crawlers, including GPTBot, ClaudeBot and PerplexityBot, can reach a page, visiting it live as each bot to catch firewall blocks, plus robots.txt, llms.txt, sitemap, schema and noindex checks, with a fix for each problem
 - [Tokino free AI visibility scan](https://tokino.ai/free-scan): checks whether ChatGPT, Gemini, Claude and Perplexity name a US local business, who they name instead and the pages they cite; no account or card required
 - [HubSpot AI Search Grader](https://www.hubspot.com/ai-search-grader): free one-time AEO brand check showing how ChatGPT, Perplexity and Gemini perceive and cite a company; no account required
+- [A7s Analytics (A7s.ai)](https://a7s.ai/): web and AI crawler analytics with server-side bot/agent collection, AEO & speed audits (robots.txt AI bots, /llms.txt, JSON-LD, Lighthouse, IndexNow), and a read-only [SEO & AI demo](https://a7s.ai/share/demo/seo-ai); free tier covers 5 sites, 100K human pageviews/month, and up to 1M unbilled AI/bot visits/month with no card required, while higher quotas and payment connectors are paid
 
 ### AI Crawler User-Agents
 

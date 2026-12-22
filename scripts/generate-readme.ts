@@ -306,6 +306,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [Tokino free AI visibility scan](https://tokino.ai/free-scan): checks whether ChatGPT, Gemini, Claude and Perplexity name a US local business, who they name instead and the pages they cite; no account or card required
 - [HubSpot AI Search Grader](https://www.hubspot.com/ai-search-grader): free one-time AEO brand check showing how ChatGPT, Perplexity and Gemini perceive and cite a company; no account required
 - [Salience AI Crawler Impact Report](https://salience.com/tools/ai-crawler-impact-report/): reads an uploaded Apache, Nginx or CloudFront access log in the browser and reports the AI crawlers that read the site, with other bots reported separately; nothing is uploaded and no account is needed
+- [CiteReplay llms.txt Validator](https://citereplay.com/llms-txt-validator): tells you whether a site's llms.txt is there, loads within 2 seconds, follows the llmstxt.org format and has links that open; if there is no file, it drafts one from the site's own pages; no signup. Companion [AI crawler checker](https://citereplay.com/ai-crawler-checker) shows which of 11 crawlers robots.txt lets in, with the rule behind each answer, and checks whether an IP is on a crawler's official list
 
 ### AI Crawler User-Agents
 

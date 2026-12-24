@@ -137,7 +137,7 @@
   url: https://github.com/Albert-Weasker/awesome-geo-benchmarks
   category: geo-research
   description: Open JSON/CSV benchmark dataset covering 45 SaaS/AI brands, 1,256 ChatGPT and Perplexity answers, and 8,835 cited URLs (published by niubigeo.ai).
-  stars: 278
+  stars: 279
   language: null
   type: reference
   maintained: true

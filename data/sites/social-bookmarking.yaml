@@ -118,7 +118,7 @@
     queryFitScore: 7
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 6703
+  trancoRank: 7066
 - name: Flipboard
   url: https://flipboard.com
   category: social-bookmarking
@@ -177,7 +177,7 @@
     queryFitScore: 7
     authorityScore: 8
     linkValueScore: 3
-  trancoRank: 3383
+  trancoRank: 3453
 - name: Pearltrees
   url: https://www.pearltrees.com
   category: social-bookmarking
@@ -236,7 +236,7 @@
     queryFitScore: 7
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 13172
+  trancoRank: 13084
 - name: Raindrop.io
   url: https://raindrop.io
   category: social-bookmarking
@@ -295,7 +295,7 @@
     queryFitScore: 7
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 23313
+  trancoRank: 24422
 - name: Start.me
   url: https://start.me
   category: social-bookmarking
@@ -354,7 +354,7 @@
     queryFitScore: 7
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 18024
+  trancoRank: 18210
 - name: StumbleUpon / Mix
   url: https://mix.com
   category: social-bookmarking

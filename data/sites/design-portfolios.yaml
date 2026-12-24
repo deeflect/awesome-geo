@@ -59,7 +59,7 @@
     queryFitScore: 11
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 12674
+  trancoRank: 12477
 - name: Carbonmade
   url: https://carbonmade.com
   category: design-portfolios
@@ -177,7 +177,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 17024
+  trancoRank: 16991
 - name: Coroflot
   url: https://www.coroflot.com
   category: design-portfolios
@@ -236,7 +236,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 37455
+  trancoRank: 37757
 - name: CSS Design Awards
   url: https://www.cssdesignawards.com
   category: design-portfolios
@@ -413,7 +413,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 866
+  trancoRank: 857
 - name: LottieFiles
   url: https://lottiefiles.com
   category: design-portfolios
@@ -591,4 +591,4 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 140627
+  trancoRank: 135964

@@ -65,7 +65,7 @@
   url: https://github.com/webmachinelearning/webmcp
   category: agent-readable-content
   description: Official W3C Web Machine Learning Community Group specification for exposing browser page tools to AI agents via WebMCP.
-  stars: 5194
+  stars: 5195
   language: Bikeshed
   type: standard
   maintained: true

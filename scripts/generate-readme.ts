@@ -309,6 +309,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [Tokino free AI visibility scan](https://tokino.ai/free-scan): checks whether ChatGPT, Gemini, Claude and Perplexity name a US local business, who they name instead and the pages they cite; no account or card required
 - [HubSpot AI Search Grader](https://www.hubspot.com/ai-search-grader): free one-time AEO brand check showing how ChatGPT, Perplexity and Gemini perceive and cite a company; no account required
 - [Salience AI Crawler Impact Report](https://salience.com/tools/ai-crawler-impact-report/): reads an uploaded Apache, Nginx or CloudFront access log in the browser and reports the AI crawlers that read the site, with other bots reported separately; nothing is uploaded and no account is needed
+- [A7s AI Crawler Checker](https://a7s.ai/tools/ai-crawler-checker): checks pasted robots.txt rules for a path and optional query across 8 AI crawler tokens (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended, and Bytespider), showing the matching Allow/Disallow rule; runs in the browser with nothing uploaded or stored and no account needed
 
 ### AI Crawler User-Agents
 

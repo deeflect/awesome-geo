@@ -502,7 +502,7 @@ No attribution is required. If you do cite the list, use the "Cite this reposito
 
 ## Maintainer
 
-Curated by [Dmitry (Dee) Kargaev](https://deeflect.com), a design engineer and independent GEO researcher. He wrote [The SEO-to-GEO Gap](https://doi.org/10.2139/ssrn.6476021) and [SEEN: A Four-Layer Framework for Generative Engine Optimization](https://doi.org/10.2139/ssrn.6815500) (both SSRN, 2026) and runs [geo.deeflect.com](https://geo.deeflect.com), the browsable version of this list.
+Curated by [Dmitry (Dee) Kargaev](https://deeflect.com), a design engineer and independent GEO researcher. He wrote [The SEO-to-GEO Gap](https://doi.org/10.2139/ssrn.6476021) and [SEEN: A Four-Layer Framework for Generative Engine Optimization](https://doi.org/10.2139/ssrn.6815500) (both SSRN, 2026), builds [Narthex](https://narthex.sh) (open-source Cloudflare Worker for Markdown negotiation and edge agent search), and runs [geo.deeflect.com](https://geo.deeflect.com), the browsable version of this list.
 
 Submit a platform, fix an entry, or just star it if you found something useful. CC0 — take it, fork it, ship it.
 

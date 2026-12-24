@@ -1,6 +1,6 @@
 # Awesome GEO [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of **181 free platforms** and **110 open-source repos & tools** for **Generative Engine Optimization (GEO)** — SEO for the AI era.
+> A curated list of **181 free platforms** and **111 open-source repos & tools** for **Generative Engine Optimization (GEO)** — SEO for the AI era.
 >
 > Browse it with scores, search and free tools at **[geo.deeflect.com](https://geo.deeflect.com)**.
 
@@ -26,7 +26,7 @@ This list helps you build that foundation — for free. To see where your own si
 | Metric | Count |
 |--------|-------|
 | Total platforms | 181 |
-| Open-source repos & tools | 110 |
+| Open-source repos & tools | 111 |
 | Automated checks completed | 181 |
 | Representative public pages seeded | 152 |
 | Root-fallback checks | 29 |
@@ -53,7 +53,7 @@ This list helps you build that foundation — for free. To see where your own si
   - [GEO Monitoring & Tracking](#geo-monitoring--tracking) (20)
   - [Structured Data & Schema](#structured-data--schema) (9)
   - [GEO Toolkits](#geo-toolkits) (17)
-  - [Agent-Readable Content](#agent-readable-content) (10)
+  - [Agent-Readable Content](#agent-readable-content) (11)
   - [Agent Skills & MCP Servers](#agent-skills--mcp-servers) (18)
 - [AI Discoverability](#ai-discoverability)
 - [Research & Reading](#research--reading)
@@ -590,6 +590,7 @@ This list helps you build that foundation — for free. To see where your own si
 | [accept-md](https://github.com/slick-enterprises/accept-md) | ⭐ 44 | 📦 Library | TypeScript | Serves Markdown versions of Next.js and SvelteKit pages when clients send Accept: text/markdown, converted from the rendered HTML with meta tags as YAML frontmatter. |
 | [markdown-for-agents](https://github.com/KKonstantinov/markdown-for-agents) | ⭐ 37 | 📦 Library | TypeScript | Single-dependency HTML-to-Markdown converter with content extraction and Accept: text/markdown middleware for Express, Fastify, Hono, Next.js, SvelteKit, and Web Standard servers. |
 | [NGINX Markdown for Agents](https://github.com/cnkang/nginx-markdown-for-agents) | ⭐ 25 | 🔧 Tool | Python | NGINX module that converts HTML to Markdown at the edge for clients that send Accept: text/markdown or for chosen user agents. Rust converter. |
+| [Narthex](https://github.com/deeflect/narthex) | ⭐ 0 | 🔧 Tool | TypeScript | 126 KB zero-dependency Rust/WASM Cloudflare Worker for Accept: text/markdown negotiation, edge BM25 /.well-known/search, /mcp, /.well-known discovery, and agent 404 recovery ($0/zone). |
 
 ### Agent Skills & MCP Servers
 
@@ -934,7 +935,7 @@ No attribution is required. If you do cite the list, use the "Cite this reposito
 
 ## Maintainer
 
-Curated by [Dmitry (Dee) Kargaev](https://deeflect.com), a design engineer and independent GEO researcher. He wrote [The SEO-to-GEO Gap](https://doi.org/10.2139/ssrn.6476021) and [SEEN: A Four-Layer Framework for Generative Engine Optimization](https://doi.org/10.2139/ssrn.6815500) (both SSRN, 2026) and runs [geo.deeflect.com](https://geo.deeflect.com), the browsable version of this list.
+Curated by [Dmitry (Dee) Kargaev](https://deeflect.com), a design engineer and independent GEO researcher. He wrote [The SEO-to-GEO Gap](https://doi.org/10.2139/ssrn.6476021) and [SEEN: A Four-Layer Framework for Generative Engine Optimization](https://doi.org/10.2139/ssrn.6815500) (both SSRN, 2026), builds [Narthex](https://narthex.sh) (open-source Cloudflare Worker for Markdown negotiation and edge agent search), and runs [geo.deeflect.com](https://geo.deeflect.com), the browsable version of this list.
 
 Submit a platform, fix an entry, or just star it if you found something useful. CC0 — take it, fork it, ship it.
 

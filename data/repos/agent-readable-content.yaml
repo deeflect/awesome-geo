@@ -119,3 +119,15 @@
   maintained: true
   license: MIT
   pushedAt: 2026-12-22
+
+- name: Narthex
+  repo: deeflect/narthex
+  url: https://github.com/deeflect/narthex
+  category: agent-readable-content
+  description: "126 KB zero-dependency Rust/WASM Cloudflare Worker for Accept: text/markdown negotiation, edge BM25 /.well-known/search, /mcp, /.well-known discovery, and agent 404 recovery ($0/zone)."
+  stars: 0
+  language: TypeScript
+  type: tool
+  maintained: true
+  license: AGPL-3.0
+  pushedAt: 2026-12-23

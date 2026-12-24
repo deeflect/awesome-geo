@@ -313,6 +313,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [Findly.tools AEO Checker](https://findly.tools/free-tools/aeo-checker): free, no-signup check of one page for ChatGPT search, Claude, Perplexity, Google AI Overviews and AI Mode, Google's AI outside Search, and Bing and Copilot: reads the page without running JavaScript, then the site's robots.txt, and shows for each engine whether it can use the page and the published rule that decides (robots.txt, noindex, nosnippet, max-snippet, too little text without JavaScript); no score
 - [CiteReplay llms.txt Validator](https://citereplay.com/llms-txt-validator): tells you whether a site's llms.txt is there, loads within 2 seconds, follows the llmstxt.org format and has links that open; if there is no file, it drafts one from the site's own pages; no signup. Companion [AI crawler checker](https://citereplay.com/ai-crawler-checker) shows which of 11 crawlers robots.txt lets in, with the rule behind each answer, and checks whether an IP is on a crawler's official list
 - [Broadcastwell free check](https://app.broadcastwell.com/start): asks AI engines three questions your buyers ask and shows every answer in full, with the companies it names and the pages it cites; no card and no account needed
+- [Geordy](https://geordy.ai/): writes a clean copy of each page for AI tools, plus llms.txt, and shows which AI crawlers fetch those copies; the free plan covers one site with up to 5 pages and needs an account, higher limits are paid
 
 ### AI Crawler User-Agents
 

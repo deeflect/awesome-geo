@@ -119,7 +119,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 134289
+  trancoRank: 136375
 - name: Awesome Tools
   url: https://awesome.tools
   category: niche-directories
@@ -179,13 +179,13 @@
     queryFitScore: 15
     authorityScore: 0
     linkValueScore: 4
-  trancoRank: 2901085
+  trancoRank: 2579975
 - name: BetaList
   url: https://betalist.com
   category: niche-directories
   sampleProfile: https://betalist.com/startups
   dr: null
-  trancoRank: 139541
+  trancoRank: 138802
   linkType: dofollow
   effort: low
   description: Startup launch directory with public product listings and founder profiles.
@@ -297,7 +297,7 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 173875
+  trancoRank: 178099
 - name: Contra
   url: https://contra.com
   category: niche-directories
@@ -415,13 +415,13 @@
     queryFitScore: 15
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 344184
+  trancoRank: 336131
 - name: Glama
   url: https://glama.ai
   category: niche-directories
   sampleProfile: https://glama.ai/mcp/servers
   dr: null
-  trancoRank: 58868
+  trancoRank: 55872
   linkType: dofollow
   effort: low
   description: Public directory of Model Context Protocol (MCP) servers with
@@ -593,7 +593,7 @@
     queryFitScore: 15
     authorityScore: 4
     linkValueScore: 5
-  trancoRank: 110324
+  trancoRank: 110298
 - name: Maven
   url: https://maven.com
   category: niche-directories
@@ -711,7 +711,7 @@
     queryFitScore: 15
     authorityScore: 4
     linkValueScore: 3
-  trancoRank: 1885110
+  trancoRank: 1918859
 - name: MuckRack
   url: https://muckrack.com
   category: niche-directories
@@ -742,7 +742,7 @@
     queryFitScore: 15
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 11691
+  trancoRank: 11546
 - name: OpenAlternative
   url: https://openalternative.co
   category: niche-directories
@@ -919,7 +919,7 @@
     queryFitScore: 15
     authorityScore: 4
     linkValueScore: 5
-  trancoRank: 660777
+  trancoRank: 706019
 - name: Toptal
   url: https://www.toptal.com
   category: niche-directories
@@ -978,4 +978,4 @@
     queryFitScore: 15
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 7543
+  trancoRank: 7597

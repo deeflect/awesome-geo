@@ -59,7 +59,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 2062
+  trancoRank: 2042
 - name: Codeberg
   url: https://codeberg.org
   category: developer-profiles
@@ -118,7 +118,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 3251
+  trancoRank: 3267
 - name: CodePen
   url: https://codepen.io
   category: developer-profiles
@@ -175,7 +175,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 4308
+  trancoRank: 4339
   sampleProfile: https://codepen.io/chriscoyier
 - name: CodeSandbox
   url: https://codesandbox.io
@@ -207,7 +207,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 25253
+  trancoRank: 25440
 - name: crates.io
   url: https://crates.io
   category: developer-profiles
@@ -264,7 +264,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 3
-  trancoRank: 6548
+  trancoRank: 6626
   sampleProfile: ""
 - name: DEV.to
   url: https://dev.to
@@ -322,7 +322,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 3623
+  trancoRank: 3686
   sampleProfile: https://dev.to/deeflect
 - name: Docker Hub
   url: https://hub.docker.com
@@ -556,7 +556,7 @@
     queryFitScore: 20
     authorityScore: 13
     linkValueScore: 4
-  trancoRank: 30
+  trancoRank: 31
   sampleProfile: https://github.com/deeflect
 - name: GitLab
   url: https://gitlab.com
@@ -614,7 +614,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 418
+  trancoRank: 419
   sampleProfile: https://gitlab.com/deeflect
 - name: Google Developers
   url: https://developers.google.com/program
@@ -733,7 +733,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 11974
+  trancoRank: 11804
 - name: Hashnode
   url: https://hashnode.com
   category: developer-profiles
@@ -790,7 +790,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 22244
+  trancoRank: 21791
   sampleProfile: https://hashnode.com/@deeflect
 - name: HuggingFace
   url: https://huggingface.co
@@ -848,14 +848,14 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 930
+  trancoRank: 901
   sampleProfile: https://huggingface.co/openai
 - name: itch.io
   url: https://itch.io
   category: developer-profiles
   sampleProfile: https://itch.io/profile/leafo
   dr: null
-  trancoRank: 698
+  trancoRank: 703
   linkType: mixed
   effort: medium
   description: Indie games and developer tools storefront with public creator
@@ -1027,7 +1027,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 4473
+  trancoRank: 4480
 - name: Launchpad
   url: https://launchpad.net
   category: developer-profiles
@@ -1086,7 +1086,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 322
+  trancoRank: 339
 - name: LeetCode
   url: https://leetcode.com
   category: developer-profiles
@@ -1145,7 +1145,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 4627
+  trancoRank: 4769
 - name: Mozilla Add-ons
   url: https://addons.mozilla.org
   category: developer-profiles
@@ -1234,7 +1234,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 1979
+  trancoRank: 1940
   sampleProfile: https://www.npmjs.com/~sindresorhus
 - name: NuGet
   url: https://www.nuget.org
@@ -1294,7 +1294,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 6787
+  trancoRank: 6738
 - name: Observable
   url: https://observablehq.com
   category: developer-profiles
@@ -1325,7 +1325,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 40897
+  trancoRank: 41302
 - name: Packagist
   url: https://packagist.org
   category: developer-profiles
@@ -1384,7 +1384,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 4402
+  trancoRank: 4424
 - name: pkg.go.dev
   url: https://pkg.go.dev
   category: developer-profiles
@@ -1450,7 +1450,7 @@
   category: developer-profiles
   sampleProfile: https://pub.dev/publishers/dart.dev/packages
   dr: null
-  trancoRank: 15665
+  trancoRank: 13778
   linkType: dofollow
   effort: low
   description: Official Dart and Flutter package registry with verified publisher pages.
@@ -1560,7 +1560,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 2143
+  trancoRank: 2002
   sampleProfile: https://pypi.org/project/openai/
 - name: Read the Docs
   url: https://readthedocs.org
@@ -1620,7 +1620,7 @@
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 4418
+  trancoRank: 4494
 - name: Replit
   url: https://replit.com
   category: developer-profiles
@@ -1677,7 +1677,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 4246
+  trancoRank: 4299
   sampleProfile: ""
 - name: RubyGems
   url: https://rubygems.org
@@ -1737,7 +1737,7 @@
     queryFitScore: 18
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 12267
+  trancoRank: 12049
 - name: SourceForge
   url: https://sourceforge.net
   category: developer-profiles
@@ -1796,7 +1796,7 @@
     queryFitScore: 18
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 253
+  trancoRank: 254
 - name: Stack Overflow
   url: https://stackoverflow.com
   category: developer-profiles
@@ -1815,7 +1815,7 @@
     bytespider: unknown
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   geoScore: 64
   geoTier: medium
   geoSignals:
@@ -1825,14 +1825,14 @@
     queryFitScore: 20
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 582
+  trancoRank: 598
   sampleProfile: https://stackoverflow.com/users/22656/jon-skeet
 - name: StackBlitz
   url: https://stackblitz.com
   category: developer-profiles
   sampleProfile: https://stackblitz.com/@stackblitz
   dr: null
-  trancoRank: 41850
+  trancoRank: 42642
   linkType: mixed
   effort: medium
   description: Browser-based IDE with public developer profiles and runnable project demos.

@@ -118,7 +118,7 @@
     queryFitScore: 12
     authorityScore: 12
     linkValueScore: 5
-  trancoRank: 530
+  trancoRank: 538
 - name: CSS-Tricks
   url: https://css-tricks.com
   category: content-syndication
@@ -177,7 +177,7 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 10586
+  trancoRank: 10534
 - name: freeCodeCamp
   url: https://www.freecodecamp.org
   category: content-syndication
@@ -236,7 +236,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 6595
+  trancoRank: 6594
 - name: Ghost
   url: https://ghost.org
   category: content-syndication
@@ -295,7 +295,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 4232
+  trancoRank: 4301
 - name: Hacker News
   url: https://news.ycombinator.com
   category: content-syndication
@@ -358,8 +358,8 @@
   category: content-syndication
   sampleProfile: https://hackernoon.com/tagged/openai
   dr: 57
-  linkType: mixed
-  effort: medium
+  linkType: dofollow
+  effort: low
   description: Tech blog platform with author profiles.
   verified: true
   lastVerified: 2026-12-24
@@ -402,7 +402,7 @@
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 70
+  geoScore: 71
   geoTier: medium
   geoSignals:
     crawlAccessScore: 19
@@ -410,8 +410,8 @@
     popularityScore: 17
     queryFitScore: 12
     authorityScore: 8
-    linkValueScore: 4
-  trancoRank: 7252
+    linkValueScore: 5
+  trancoRank: 7239
 - name: Internet Archive
   url: https://archive.org
   category: content-syndication
@@ -822,7 +822,7 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 1305
+  trancoRank: 1280
 - name: Quora Spaces
   url: https://www.quora.com
   category: content-syndication
@@ -881,7 +881,7 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 509
+  trancoRank: 511
 - name: Scribd
   url: https://www.scribd.com
   category: content-syndication
@@ -897,7 +897,7 @@
     gptBot: allowed
     chatgptUser: allowed
     oaiAdsBot: allowed
-    claudeBot: blocked
+    claudeBot: allowed
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
@@ -923,24 +923,24 @@
     duckAssistBot: allowed
     youBot: allowed
     kagibot: allowed
-    diffbot: blocked
+    diffbot: allowed
     diffbotUser: allowed
-    ai2Bot: blocked
-    ccBot: blocked
-    bytespider: blocked
+    ai2Bot: allowed
+    ccBot: allowed
+    bytespider: allowed
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 81
+  geoScore: 85
   geoTier: high
   geoSignals:
-    crawlAccessScore: 26
+    crawlAccessScore: 30
     indexabilityScore: 10
     popularityScore: 19
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 495
+  trancoRank: 491
 - name: SitePoint
   url: https://www.sitepoint.com
   category: content-syndication
@@ -999,7 +999,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 11950
+  trancoRank: 11689
 - name: SlideShare
   url: https://www.slideshare.net
   category: content-syndication
@@ -1015,7 +1015,7 @@
     gptBot: allowed
     chatgptUser: allowed
     oaiAdsBot: allowed
-    claudeBot: blocked
+    claudeBot: allowed
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
@@ -1041,18 +1041,18 @@
     duckAssistBot: allowed
     youBot: allowed
     kagibot: allowed
-    diffbot: blocked
+    diffbot: allowed
     diffbotUser: allowed
-    ai2Bot: blocked
-    ccBot: blocked
-    bytespider: blocked
+    ai2Bot: allowed
+    ccBot: allowed
+    bytespider: allowed
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 82
+  geoScore: 86
   geoTier: high
   geoSignals:
-    crawlAccessScore: 26
+    crawlAccessScore: 30
     indexabilityScore: 10
     popularityScore: 19
     queryFitScore: 12
@@ -1233,7 +1233,7 @@
     queryFitScore: 13
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 431
+  trancoRank: 432
   sampleProfile: https://www.oneusefulthing.org/
 - name: Telegraph
   url: https://telegra.ph
@@ -1293,7 +1293,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 2413
+  trancoRank: 2339
 - name: Thinkers360
   url: https://thinkers360.com
   category: content-syndication
@@ -1350,7 +1350,7 @@
     queryFitScore: 12
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 860676
+  trancoRank: 731999
   sampleProfile: ""
 - name: Tumblr
   url: https://www.tumblr.com
@@ -1361,7 +1361,7 @@
   effort: medium
   description: Microblogging platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1371,8 +1371,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -1381,11 +1383,19 @@
     metaExternalAgent: blocked
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: blocked
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: allowed
   indexable: true
@@ -1400,7 +1410,7 @@
     queryFitScore: 12
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 159
+  trancoRank: 162
 - name: Vocal.media
   url: https://vocal.media
   category: content-syndication
@@ -1518,4 +1528,4 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 103
+  trancoRank: 106

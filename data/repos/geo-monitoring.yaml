@@ -197,7 +197,7 @@
   url: https://github.com/crawlseo/crawlseo
   category: geo-monitoring
   description: Self-hosted SEO and AI visibility monitor combining Google Search Console, site crawling, Core Web Vitals, Google AI Overviews/AI Mode checks, and GEO readiness checks.
-  stars: 755
+  stars: 756
   language: TypeScript
   type: tool
   maintained: true

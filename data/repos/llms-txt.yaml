@@ -77,7 +77,7 @@
   url: https://github.com/firecrawl/firecrawl
   category: llms-txt
   description: Web data API for AI — turn websites into LLM-ready markdown. llms.txt generation built in.
-  stars: 223706
+  stars: 223708
   language: TypeScript
   type: tool
   maintained: true

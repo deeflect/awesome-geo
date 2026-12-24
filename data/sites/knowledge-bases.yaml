@@ -59,7 +59,7 @@
     queryFitScore: 16
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 888
+  trancoRank: 882
 - name: arXiv
   url: https://arxiv.org
   category: knowledge-bases
@@ -296,13 +296,13 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1890
+  trancoRank: 1856
 - name: OSF
   url: https://osf.io
   category: knowledge-bases
   sampleProfile: https://osf.io/preprints
   dr: null
-  trancoRank: 6134
+  trancoRank: 6358
   linkType: mixed
   effort: medium
   description: Open Science Framework repository for public research projects,
@@ -415,7 +415,7 @@
     queryFitScore: 16
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 252
+  trancoRank: 256
 - name: Semantic Scholar
   url: https://www.semanticscholar.org
   category: knowledge-bases
@@ -474,7 +474,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1964
+  trancoRank: 1952
 - name: Wikidata
   url: https://wikidata.org
   category: knowledge-bases
@@ -646,14 +646,14 @@
     queryFitScore: 20
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 36
+  trancoRank: 34
   sampleProfile: https://en.wikipedia.org/wiki/OpenAI
 - name: Zenodo
   url: https://zenodo.org
   category: knowledge-bases
   sampleProfile: https://zenodo.org/records/25268574
   dr: null
-  trancoRank: 3302
+  trancoRank: 3333
   linkType: dofollow
   effort: low
   description: Open research repository by CERN issuing citable DOIs for papers,

@@ -31,8 +31,8 @@ This list helps you build that foundation — for free. To see where your own si
 | Representative public pages seeded | 152 |
 | Root-fallback checks | 29 |
 | AI-discoverable (at least 1 major crawler allowed) | 159 |
-| 🟢 High GEO value (75+) | 88 |
-| 🟡 Medium GEO value (50-74) | 78 |
+| 🟢 High GEO value (75+) | 87 |
+| 🟡 Medium GEO value (50-74) | 79 |
 | 🔴 Low GEO value (<50) | 15 |
 
 ## Contents
@@ -192,10 +192,10 @@ This list helps you build that foundation — for free. To see where your own si
 | [Blogger](https://www.blogger.com) | 70 | dofollow | low | ✅ Open | 88/100 | Google blogging platform. |
 | [Tumblr](https://www.tumblr.com) | 70 | mixed | medium | ⚠️ 3/5 | 80/100 | Microblogging platform. |
 | [Issuu](https://issuu.com) | 69 | dofollow | low | ✅ Open | 86/100 | Digital publication platform. |
-| [SlideShare](https://www.slideshare.net) | 68 | dofollow | low | ⚠️ 4/5 | 82/100 | Presentation sharing platform. |
+| [SlideShare](https://www.slideshare.net) | 68 | dofollow | low | ✅ Open | 86/100 | Presentation sharing platform. |
 | [WordPress.com](https://wordpress.com) | 66 | dofollow | low | ✅ Open | 86/100 | Hosted WordPress blogs. |
 | [Notion](https://www.notion.com) | 65 | dofollow | low | ✅ Open | 85/100 | Published Notion pages. |
-| [Scribd](https://www.scribd.com) | 65 | mixed | medium | ⚠️ 4/5 | 81/100 | Document sharing platform. |
+| [Scribd](https://www.scribd.com) | 65 | mixed | medium | ✅ Open | 85/100 | Document sharing platform. |
 | [CSS-Tricks](https://css-tricks.com) | 60 | dofollow | low | ✅ Open | 82/100 | Frontend dev resource. |
 | [Smashing Magazine](https://www.smashingmagazine.com) | 60 | dofollow | low | ✅ Open | 78/100 | Web dev publication accepting articles. |
 | [Substack](https://substack.com) | 60 | dofollow | low | ✅ Open | 88/100 | Newsletter platform with web presence. |
@@ -212,7 +212,7 @@ This list helps you build that foundation — for free. To see where your own si
 | Platform | Authority | Link Type | Effort | AI Access | GEO Score | Notes |
 |----------|-----------|-----------|--------|-----------|-----------|-------|
 | [Medium](https://medium.com) | 76 | nofollow | low | ⚠️ 3/5 | 70/100 | Set canonical URL to your original post. |
-| [Hacker Noon](https://hackernoon.com) | 57 | mixed | medium | ⚠️ 2/5 | 70/100 | Tech blog platform with author profiles. |
+| [Hacker Noon](https://hackernoon.com) | 57 | dofollow | low | ⚠️ 2/5 | 71/100 | Tech blog platform with author profiles. |
 | [SitePoint](https://www.sitepoint.com) | 57 | mixed | medium | ⚠️ 3/5 | 62/100 | Web dev articles platform. |
 | [Newsbreak](https://www.newsbreak.com) | 51 | dofollow | low | ❌ Blocked | 53/100 | Local news content platform. |
 | [LogRocket Blog](https://blog.logrocket.com) | 48 | dofollow | low | ✅ Open | 64/100 | Frontend monitoring blog accepting posts. |
@@ -275,7 +275,6 @@ This list helps you build that foundation — for free. To see where your own si
 | Platform | Authority | Link Type | Effort | AI Access | GEO Score | Notes |
 |----------|-----------|-----------|--------|-----------|-----------|-------|
 | [YouTube](https://youtube.com) | 100 | dofollow | low | ✅ Open | 91/100 | Channel and video description links. |
-| [Vimeo](https://vimeo.com) | 83 | mixed | medium | ⚠️ 2/5 | 77/100 | Video hosting with profiles. |
 | [Flickr](https://flickr.com) | 79 | dofollow | low | ⚠️ 2/5 | 76/100 | Photo sharing with profile links. |
 | [Telegram](https://t.me) | 79 | dofollow | low | ✅ Open | 88/100 | Messaging with public channels. |
 | [Linktree](https://linktr.ee) | 76 | mixed | medium | ✅ Open | 76/100 | Link-in-bio platform. |
@@ -289,13 +288,14 @@ This list helps you build that foundation — for free. To see where your own si
 | [Carrd](https://carrd.com) | 47 | dofollow | low | ✅ Open | 75/100 | One-page personal sites. |
 
 <details>
-<summary>🟡 Medium GEO Value (15 platforms)</summary>
+<summary>🟡 Medium GEO Value (16 platforms)</summary>
 
 | Platform | Authority | Link Type | Effort | AI Access | GEO Score | Notes |
 |----------|-----------|-----------|--------|-----------|-----------|-------|
 | [Instagram](https://instagram.com) | 100 | mixed | medium | ❌ Blocked | 60/100 | Photo/video with bio link. |
 | [Pinterest](https://pinterest.com) | 85 | mixed | medium | ❌ Blocked | 58/100 | Visual bookmarking with profile links. |
 | [TikTok](https://tiktok.com) | 85 | mixed | medium | ❌ Blocked | 58/100 | Short video with bio link. |
+| [Vimeo](https://vimeo.com) | 83 | mixed | medium | ⚠️ 2/5 | 67/100 | Video hosting with profiles. |
 | [WhatsApp Channels](https://whatsapp.com/channel) | 68 | dofollow | low | ⚠️ 1/5 | 68/100 | Meta messaging channels. |
 | [Behance](https://behance.net) | 67 | nofollow | low | ⚠️ 2/5 | 72/100 | Adobe design portfolio platform. |
 | [Threads](https://www.threads.com) | 65 | mixed | medium | ❌ Blocked | 54/100 | Meta microblogging platform. |
@@ -458,7 +458,7 @@ This list helps you build that foundation — for free. To see where your own si
 |------------|-------|------|----------|-------------|
 | [Awesome Generative Engine Optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization) | ⭐ 555 | 📚 Reference | — | Curated guide to GEO resources — guides, tools, and research for AI search visibility. |
 | [GEO (Princeton)](https://github.com/GEO-optim/GEO) | ⭐ 363 | 🔬 Research | Python | Original GEO research from Princeton — KDD '24 paper with GEO-BENCH benchmark. Proves 40% visibility boost. |
-| [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) | ⭐ 278 | 📚 Reference | — | Open JSON/CSV benchmark dataset covering 45 SaaS/AI brands, 1,256 ChatGPT and Perplexity answers, and 8,835 cited URLs (published by niubigeo.ai). |
+| [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) | ⭐ 279 | 📚 Reference | — | Open JSON/CSV benchmark dataset covering 45 SaaS/AI brands, 1,256 ChatGPT and Perplexity answers, and 8,835 cited URLs (published by niubigeo.ai). |
 | [AutoGEO](https://github.com/cxcscmu/AutoGEO) | ⭐ 243 | 🔬 Research | Python | ICLR '26 framework that learns generative-engine preferences and rewrites web content for higher visibility while preserving utility. |
 | [Awesome GEO (luka2chat)](https://github.com/luka2chat/awesome-geo) | ⭐ 146 | 📚 Reference | — | Broad curated GEO resource list covering research papers, tools, AI search engines, analytics, communities, and checklists. |
 | [Awesome GEO (Research)](https://github.com/DavidHuji/Awesome-GEO) | ⭐ 135 | 📚 Reference | — | Curated collection of GEO research papers and academic resources. |
@@ -515,7 +515,7 @@ This list helps you build that foundation — for free. To see where your own si
 |------------|-------|------|----------|-------------|
 | [Elmo](https://github.com/elmohq/elmo) | ⭐ 953 | 🔧 Tool | TypeScript | Self-hosted AI visibility platform. Tracks how ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews mention and cite a brand, with share of voice and citation analysis. |
 | [Caldrin Search (Open Edition)](https://github.com/ankurmans/caldrin-search-oss) | ⭐ 942 | 🔧 Tool | TypeScript | Self-hosted SEO and AI-visibility platform with an MCP server that runs on Cloudflare with your own provider keys. |
-| [CrawlSEO](https://github.com/crawlseo/crawlseo) | ⭐ 755 | 🔧 Tool | TypeScript | Self-hosted SEO and AI visibility monitor combining Google Search Console, site crawling, Core Web Vitals, Google AI Overviews/AI Mode checks, and GEO readiness checks. |
+| [CrawlSEO](https://github.com/crawlseo/crawlseo) | ⭐ 756 | 🔧 Tool | TypeScript | Self-hosted SEO and AI visibility monitor combining Google Search Console, site crawling, Core Web Vitals, Google AI Overviews/AI Mode checks, and GEO readiness checks. |
 | [GEOrank](https://github.com/yaojingang/GEORank) | ⭐ 568 | 🔧 Tool | Python | Self-hosted GEO workbench. Diagnoses site and brand visibility in AI search (schema, meta, readability, citation signals) and turns results into Q&A, action plans, and keyword lists. Chinese and English docs. |
 | [Limelit Open](https://github.com/limelit-co/open) | ⭐ 429 | 🔧 Tool | Go | Self-hosted AI visibility tracker for ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews and AI Mode. Single Go binary with SQLite and an MCP server. |
 | [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) | ⭐ 403 | 🔧 Tool | TypeScript | Open-source AI search optimization tool for AIO, AEO, and GEO visibility workflows. |

@@ -57,7 +57,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 3511
+  trancoRank: 3605
   sampleProfile: https://about.me/ev
 - name: Behance
   url: https://behance.net
@@ -115,7 +115,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 596
+  trancoRank: 605
   sampleProfile: https://behance.net/dkargaev
 - name: Bio.link
   url: https://bio.link
@@ -175,7 +175,7 @@
     queryFitScore: 11
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 28571
+  trancoRank: 28633
 - name: Bluesky
   url: https://bsky.app
   category: social-profiles
@@ -234,7 +234,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 377
+  trancoRank: 393
 - name: Carrd
   url: https://carrd.com
   category: social-profiles
@@ -293,7 +293,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 35390
+  trancoRank: 35341
 - name: Daily.dev
   url: https://daily.dev
   category: social-profiles
@@ -352,7 +352,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 28417
+  trancoRank: 30183
 - name: Discord
   url: https://discord.com
   category: social-profiles
@@ -468,7 +468,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 1827
+  trancoRank: 1842
   sampleProfile: https://dribbble.com/simplebits
 - name: Flickr
   url: https://flickr.com
@@ -528,7 +528,7 @@
     queryFitScore: 11
     authorityScore: 12
     linkValueScore: 5
-  trancoRank: 186
+  trancoRank: 189
 - name: Goodreads
   url: https://www.goodreads.com
   category: social-profiles
@@ -587,7 +587,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 498
+  trancoRank: 500
 - name: Gravatar
   url: https://gravatar.com
   category: social-profiles
@@ -644,7 +644,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 173
+  trancoRank: 183
   sampleProfile: https://gravatar.com/automattic
 - name: Gumroad
   url: https://gumroad.com
@@ -770,7 +770,7 @@
   category: social-profiles
   sampleProfile: https://keybase.io/chris
   dr: null
-  trancoRank: 10937
+  trancoRank: 10918
   linkType: dofollow
   effort: low
   description: Cryptographic identity directory linking verified domains, GitHub,
@@ -883,7 +883,7 @@
     queryFitScore: 11
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1058
+  trancoRank: 1062
 - name: Linktree
   url: https://linktr.ee
   category: social-profiles
@@ -942,7 +942,7 @@
     queryFitScore: 11
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 274
+  trancoRank: 273
 - name: Mastodon
   url: https://mastodon.social
   category: social-profiles
@@ -1001,7 +1001,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 2683
+  trancoRank: 2658
 - name: Mesh
   url: https://me.sh
   category: social-profiles
@@ -1060,7 +1060,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 109745
+  trancoRank: 106871
 - name: Peerlist
   url: https://peerlist.io
   category: social-profiles
@@ -1119,7 +1119,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 177258
+  trancoRank: 167963
 - name: Pinterest
   url: https://pinterest.com
   category: social-profiles
@@ -1354,7 +1354,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 548
+  trancoRank: 534
 - name: TikTok
   url: https://tiktok.com
   category: social-profiles
@@ -1413,7 +1413,7 @@
     queryFitScore: 11
     authorityScore: 13
     linkValueScore: 4
-  trancoRank: 61
+  trancoRank: 64
 - name: Twitch
   url: https://twitch.tv
   category: social-profiles
@@ -1472,13 +1472,13 @@
     queryFitScore: 11
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 239
+  trancoRank: 244
 - name: Unsplash
   url: https://unsplash.com
   category: social-profiles
   sampleProfile: https://unsplash.com/@unsplash
   dr: null
-  trancoRank: 425
+  trancoRank: 428
   linkType: mixed
   effort: medium
   description: High-authority photography platform with public contributor
@@ -1579,19 +1579,19 @@
     ai2Bot: allowed
     ccBot: blocked
     bytespider: blocked
-  indexable: true
+  indexable: false
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 77
-  geoTier: high
+  geoScore: 67
+  geoTier: medium
   geoSignals:
     crawlAccessScore: 19
-    indexabilityScore: 10
+    indexabilityScore: 0
     popularityScore: 20
     queryFitScore: 11
     authorityScore: 13
     linkValueScore: 4
-  trancoRank: 83
+  trancoRank: 84
 - name: WhatsApp Channels
   url: https://whatsapp.com/channel
   category: social-profiles
@@ -1707,7 +1707,7 @@
     queryFitScore: 11
     authorityScore: 13
     linkValueScore: 3
-  trancoRank: 46
+  trancoRank: 47
   sampleProfile: https://x.com/deeflectcom
 - name: YouTube
   url: https://youtube.com

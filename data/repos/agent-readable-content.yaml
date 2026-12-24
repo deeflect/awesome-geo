@@ -124,7 +124,7 @@
   repo: deeflect/narthex
   url: https://github.com/deeflect/narthex
   category: agent-readable-content
-  description: "126 KB zero-dependency Rust/WASM Cloudflare Worker for Accept: text/markdown negotiation, edge BM25 /.well-known/search, /mcp, /.well-known discovery, and agent 404 recovery ($0/zone)."
+  description: "126 KB zero-dependency Rust/WASM Cloudflare Worker for Accept: text/markdown negotiation, edge BM25 /.well-known/search, /.well-known/mcp, /.well-known discovery, and agent 404 recovery ($0/zone)."
   stars: 0
   language: TypeScript
   type: tool

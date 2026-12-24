@@ -590,7 +590,7 @@ This list helps you build that foundation — for free. To see where your own si
 | [accept-md](https://github.com/slick-enterprises/accept-md) | ⭐ 44 | 📦 Library | TypeScript | Serves Markdown versions of Next.js and SvelteKit pages when clients send Accept: text/markdown, converted from the rendered HTML with meta tags as YAML frontmatter. |
 | [markdown-for-agents](https://github.com/KKonstantinov/markdown-for-agents) | ⭐ 37 | 📦 Library | TypeScript | Single-dependency HTML-to-Markdown converter with content extraction and Accept: text/markdown middleware for Express, Fastify, Hono, Next.js, SvelteKit, and Web Standard servers. |
 | [NGINX Markdown for Agents](https://github.com/cnkang/nginx-markdown-for-agents) | ⭐ 25 | 🔧 Tool | Python | NGINX module that converts HTML to Markdown at the edge for clients that send Accept: text/markdown or for chosen user agents. Rust converter. |
-| [Narthex](https://github.com/deeflect/narthex) | ⭐ 0 | 🔧 Tool | TypeScript | 126 KB zero-dependency Rust/WASM Cloudflare Worker for Accept: text/markdown negotiation, edge BM25 /.well-known/search, /mcp, /.well-known discovery, and agent 404 recovery ($0/zone). |
+| [Narthex](https://github.com/deeflect/narthex) | ⭐ 0 | 🔧 Tool | TypeScript | 126 KB zero-dependency Rust/WASM Cloudflare Worker for Accept: text/markdown negotiation, edge BM25 /.well-known/search, /.well-known/mcp, /.well-known discovery, and agent 404 recovery ($0/zone). |
 
 ### Agent Skills & MCP Servers
 

@@ -10,7 +10,7 @@
   effort: medium
   description: Webmaster forum.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -20,8 +20,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -30,11 +32,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -59,7 +69,7 @@
   effort: medium
   description: Developer content zone.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -69,8 +79,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -79,11 +91,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: false
@@ -102,13 +122,13 @@
 - name: GrowthHackers
   url: https://growthhackers.com
   category: community-platforms
-  sampleProfile: ""
+  sampleProfile: https://growthhackers.com/growth-hacking/llm-rankings-the-new-battleground/
   dr: 47
   linkType: dofollow
   effort: low
   description: Growth marketing community.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -118,8 +138,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -128,11 +150,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -147,7 +177,7 @@
     queryFitScore: 14
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 128428
+  trancoRank: 131009
 - name: IndieHackers
   url: https://www.indiehackers.com
   category: community-platforms
@@ -157,7 +187,7 @@
   effort: medium
   description: Builder community with product listings.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -167,8 +197,10 @@
     claudeSearchBot: blocked
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: blocked
     perplexityUser: allowed
@@ -177,11 +209,19 @@
     metaExternalAgent: blocked
     metaWebindexer: blocked
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: blocked
   indexable: true
@@ -206,7 +246,7 @@
   effort: low
   description: Invite-only tech link aggregator.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -216,8 +256,10 @@
     claudeSearchBot: blocked
     claudeUser: blocked
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: allowed
     perplexityBot: blocked
     perplexityUser: blocked
@@ -226,11 +268,19 @@
     metaExternalAgent: blocked
     metaWebindexer: blocked
     metaExternalFetcher: blocked
+    metaExternalAds: blocked
     amazonbot: blocked
     amznSearchBot: blocked
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: blocked
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: true
@@ -263,8 +313,10 @@
     claudeSearchBot: blocked
     claudeUser: blocked
     googleExtended: allowed
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: blocked
     perplexityBot: blocked
     perplexityUser: blocked
@@ -273,16 +325,24 @@
     metaExternalAgent: blocked
     metaWebindexer: blocked
     metaExternalFetcher: blocked
+    metaExternalAds: blocked
     amazonbot: allowed
     amznSearchBot: blocked
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: blocked
+    diffbot: blocked
+    diffbotUser: blocked
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: false
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   geoScore: 49
   geoTier: low
   geoSignals:
@@ -311,8 +371,10 @@
     claudeSearchBot: blocked
     claudeUser: blocked
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: blocked
     perplexityBot: blocked
     perplexityUser: blocked
@@ -321,16 +383,24 @@
     metaExternalAgent: blocked
     metaWebindexer: blocked
     metaExternalFetcher: blocked
+    metaExternalAds: blocked
     amazonbot: blocked
     amznSearchBot: blocked
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: blocked
+    diffbot: blocked
+    diffbotUser: blocked
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   geoScore: 59
   geoTier: medium
   geoSignals:
@@ -351,7 +421,7 @@
   effort: medium
   description: Web dev community forums.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -361,8 +431,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -371,11 +443,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: false
@@ -399,7 +479,7 @@
   effort: medium
   description: Tech news discussion.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -409,8 +489,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -419,11 +501,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: false
@@ -448,7 +538,7 @@
   effort: low
   description: IT professional community.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -458,8 +548,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -468,11 +560,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: blocked
   indexable: true
@@ -487,16 +587,76 @@
     queryFitScore: 14
     authorityScore: 6
     linkValueScore: 5
+- name: Stack Exchange
+  url: https://stackexchange.com
+  category: community-platforms
+  sampleProfile: https://stackexchange.com/users/1/jeff-atwood
+  dr: null
+  trancoRank: 1347
+  linkType: dofollow
+  effort: low
+  description: Cross-network profile aggregating reputation and answers across
+    180+ Q&A communities.
+  verified: true
+  lastVerified: 2026-12-24
+  aiAccess:
+    oaiSearchBot: unknown
+    gptBot: unknown
+    chatgptUser: unknown
+    oaiAdsBot: unknown
+    claudeBot: unknown
+    claudeSearchBot: unknown
+    claudeUser: unknown
+    googleExtended: unknown
+    googleOther: unknown
+    googleCloudVertexBot: unknown
+    googleAgent: unknown
+    googleGeminiNotebook: unknown
+    bingbot: unknown
+    perplexityBot: unknown
+    perplexityUser: unknown
+    applebot: unknown
+    applebotExtended: unknown
+    metaExternalAgent: unknown
+    metaWebindexer: unknown
+    metaExternalFetcher: unknown
+    metaExternalAds: unknown
+    amazonbot: unknown
+    amznSearchBot: unknown
+    amznUser: unknown
+    mistralaiUser: unknown
+    mistralaiIndex: unknown
+    mistralaiTraining: unknown
+    duckAssistBot: unknown
+    youBot: unknown
+    kagibot: unknown
+    diffbot: unknown
+    diffbotUser: unknown
+    ai2Bot: unknown
+    ccBot: unknown
+    bytespider: unknown
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 0
+    indexabilityScore: 10
+    popularityScore: 18
+    queryFitScore: 14
+    authorityScore: 0
+    linkValueScore: 5
+  geoScore: 47
+  geoTier: low
+  aiCrawled: false
 - name: Warrior Forum
   url: https://www.warriorforum.com
   category: community-platforms
-  sampleProfile: ""
+  sampleProfile: https://www.warriorforum.com/members/marry-larkson.html
   dr: 47
   linkType: mixed
   effort: medium
   description: Digital marketing forum.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -506,8 +666,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -516,11 +678,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -535,17 +705,17 @@
     queryFitScore: 14
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 35841
+  trancoRank: 35119
 - name: WebmasterWorld
   url: https://www.webmasterworld.com
   category: community-platforms
-  sampleProfile: ""
+  sampleProfile: https://www.webmasterworld.com/google/5134728.htm
   dr: 46
-  linkType: mixed
-  effort: medium
+  linkType: dofollow
+  effort: low
   description: SEO and webmaster forum.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -555,8 +725,10 @@
     claudeSearchBot: blocked
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -565,17 +737,25 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: blocked
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 72
+  geoScore: 73
   geoTier: medium
   geoSignals:
     crawlAccessScore: 27
@@ -583,8 +763,8 @@
     popularityScore: 11
     queryFitScore: 14
     authorityScore: 6
-    linkValueScore: 4
-  trancoRank: 51994
+    linkValueScore: 5
+  trancoRank: 54011
 - name: XenForo Community
   url: https://xenforo.com/community
   category: community-platforms

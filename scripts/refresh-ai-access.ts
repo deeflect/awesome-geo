@@ -2,8 +2,8 @@
 import { applyGeoScore, readSitesFile, toDateString, writeSitesFile } from './lib.js';
 import { fetchAiAccess } from './check-site.js';
 
-const BATCH_SIZE = Number(process.env.AI_ACCESS_CONCURRENCY || 8);
-const CHECKPOINT_INTERVAL = Number(process.env.AI_ACCESS_CHECKPOINT_INTERVAL || 16);
+const BATCH_SIZE = Math.max(1, Math.floor(Number(process.env.AI_ACCESS_CONCURRENCY)) || 8);
+const CHECKPOINT_INTERVAL = Math.max(1, Math.floor(Number(process.env.AI_ACCESS_CHECKPOINT_INTERVAL)) || 16);
 
 type ChangeRecord = { name: string; fields: string[] };
 

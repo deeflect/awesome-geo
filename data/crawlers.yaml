@@ -53,9 +53,16 @@
   key: googleExtended
   company: Google
   group: training
-  purpose: Gemini training and grounding; no effect on Google Search
-  docsUrl: https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
+  purpose: Gemini training and non-Search grounding; no effect on Google Search
+  docsUrl: https://developers.google.com/crawling/docs/google-extended
   robotsOnly: true
+- ua: GoogleOther
+  key: googleOther
+  company: Google
+  group: other
+  purpose: Generic non-Search crawler for Google product teams and R&D
+  docsUrl: https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
+  robotsOnly: false
 - ua: Google-CloudVertexBot
   key: googleCloudVertexBot
   company: Google
@@ -69,6 +76,13 @@
   group: user
   purpose: Agents on Google infrastructure acting on a user's request
   docsUrl: https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers
+  robotsOnly: false
+- ua: Google-GeminiNotebook
+  key: googleGeminiNotebook
+  company: Google
+  group: user
+  purpose: Fetches URLs supplied by Gemini Notebook users (formerly Google-NotebookLM)
+  docsUrl: https://developers.google.com/crawling/docs/crawlers-fetchers/google-gemininotebook
   robotsOnly: false
 - ua: Bingbot
   key: bingbot
@@ -95,14 +109,15 @@
   key: applebot
   company: Apple
   group: search
-  purpose: Search in Spotlight, Siri, and Safari; may also ground Apple AI answers
+  purpose: Search in Spotlight, Siri, and Safari; may also ground answers and
+    train models
   docsUrl: https://support.apple.com/en-us/119829
   robotsOnly: false
 - ua: Applebot-Extended
   key: applebotExtended
   company: Apple
   group: training
-  purpose: opts content out of Apple's AI training
+  purpose: Opts content out of Apple's AI training
   docsUrl: null
   robotsOnly: true
 - ua: Meta-ExternalAgent
@@ -126,12 +141,19 @@
   purpose: Fetches pages on user request
   docsUrl: null
   robotsOnly: false
+- ua: Meta-ExternalAds
+  key: metaExternalAds
+  company: Meta
+  group: other
+  purpose: Crawls for Meta advertising and business products
+  docsUrl: null
+  robotsOnly: false
 - ua: Amazonbot
   key: amazonbot
   company: Amazon
   group: training
   purpose: General crawling; content may be used for training
-  docsUrl: https://developer.amazon.com/docs/amazonbot/amazonbot.html
+  docsUrl: https://developer.amazon.com/docs/amazonbot/amazonbot
   robotsOnly: false
 - ua: Amzn-SearchBot
   key: amznSearchBot
@@ -151,8 +173,22 @@
   key: mistralaiUser
   company: Mistral
   group: user
-  purpose: User-requested fetches; no automatic crawling or training
+  purpose: User-requested fetches in Vibe; not used for training
   docsUrl: https://docs.mistral.ai/robots
+  robotsOnly: false
+- ua: MistralAI-Index
+  key: mistralaiIndex
+  company: Mistral
+  group: search
+  purpose: Search indexing for Mistral/Vibe; not used for training
+  docsUrl: null
+  robotsOnly: false
+- ua: MistralAI-Training
+  key: mistralaiTraining
+  company: Mistral
+  group: training
+  purpose: Collects content to train Mistral generative AI models
+  docsUrl: null
   robotsOnly: false
 - ua: DuckAssistBot
   key: duckAssistBot
@@ -160,6 +196,41 @@
   group: search
   purpose: Fetches sources for AI-assisted answers
   docsUrl: https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot
+  robotsOnly: false
+- ua: YouBot
+  key: youBot
+  company: You.com
+  group: search
+  purpose: Indexes web pages for You.com search results
+  docsUrl: https://you.com/docs/youbot
+  robotsOnly: false
+- ua: Kagibot
+  key: kagibot
+  company: Kagi
+  group: search
+  purpose: Web crawler for Kagi search results
+  docsUrl: https://kagi.com/bot
+  robotsOnly: false
+- ua: Diffbot
+  key: diffbot
+  company: Diffbot
+  group: search
+  purpose: Knowledge Graph and web search; not used for AI training
+  docsUrl: https://www.diffbot.com/docs/crawl/faq/robots-txt
+  robotsOnly: false
+- ua: Diffbot-User
+  key: diffbotUser
+  company: Diffbot
+  group: user
+  purpose: Fetches URLs on behalf of a human user in Diffbot software
+  docsUrl: null
+  robotsOnly: false
+- ua: AI2Bot
+  key: ai2Bot
+  company: AllenAI
+  group: training
+  purpose: Collects web content to train open language models
+  docsUrl: https://allenai.org/crawler
   robotsOnly: false
 - ua: CCBot
   key: ccBot

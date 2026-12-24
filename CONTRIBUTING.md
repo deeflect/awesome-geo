@@ -46,7 +46,7 @@ You don't need to fill these — CI calculates them automatically.
 
 | Check | What happens |
 |-------|-------------|
-| Robots.txt | AI bot access detected for 7 crawlers |
+| Robots.txt | AI bot access detected for all crawlers in `data/crawlers.yaml` (5 weighted in scoring) |
 | Authority | Normalized authority via OpenPageRank, plus Tranco rank |
 | Link type | Dofollow/nofollow analysis on sample page |
 | Indexability | HTTP status, noindex tags, meta robots |

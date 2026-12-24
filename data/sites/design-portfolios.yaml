@@ -10,7 +10,7 @@
   effort: medium
   description: Web design awards directory.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -20,8 +20,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -30,11 +32,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -53,24 +63,26 @@
 - name: Carbonmade
   url: https://carbonmade.com
   category: design-portfolios
-  sampleProfile: ""
+  sampleProfile: https://kristimaria.carbonmade.com/
   dr: 41
   linkType: dofollow
   effort: low
   description: Online portfolio builder.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
-    gptBot: allowed
+    gptBot: blocked
     chatgptUser: allowed
     oaiAdsBot: allowed
     claudeBot: allowed
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -79,26 +91,34 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
-    ccBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
+    ccBot: blocked
     bytespider: allowed
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 77
-  geoTier: high
+  geoScore: 73
+  geoTier: medium
   geoSignals:
-    crawlAccessScore: 30
+    crawlAccessScore: 26
     indexabilityScore: 10
     popularityScore: 15
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 21379
+  trancoRank: 21462
 - name: Cargo
   url: https://cargo.site
   category: design-portfolios
@@ -108,7 +128,7 @@
   effort: medium
   description: Designer portfolio platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -118,8 +138,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -128,11 +150,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -157,7 +187,7 @@
   effort: medium
   description: Design portfolio and jobs.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -167,8 +197,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: blocked
     perplexityUser: allowed
@@ -177,11 +209,19 @@
     metaExternalAgent: blocked
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: blocked
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: blocked
   indexable: true
@@ -200,13 +240,13 @@
 - name: CSS Design Awards
   url: https://www.cssdesignawards.com
   category: design-portfolios
-  sampleProfile: ""
+  sampleProfile: https://www.cssdesignawards.com/sites/starta-agency/39663
   dr: 43
   linkType: mixed
   effort: medium
   description: CSS/web design awards.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -216,8 +256,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -226,11 +268,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -245,17 +295,17 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 110022
+  trancoRank: 107939
 - name: Dunked
   url: https://dunked.com
   category: design-portfolios
-  sampleProfile: ""
+  sampleProfile: https://benchdemo.dunked.com
   dr: 39
   linkType: dofollow
   effort: low
   description: Portfolio hosting for creatives.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -265,8 +315,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -275,11 +327,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -294,7 +354,7 @@
     queryFitScore: 11
     authorityScore: 4
     linkValueScore: 5
-  trancoRank: 321375
+  trancoRank: 321925
 - name: Figma Community
   url: https://figma.com/community
   category: design-portfolios
@@ -304,7 +364,7 @@
   effort: medium
   description: Design file sharing.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -314,8 +374,10 @@
     claudeSearchBot: blocked
     claudeUser: blocked
     googleExtended: blocked
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: blocked
     perplexityUser: allowed
@@ -324,11 +386,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: blocked
   indexable: false
@@ -344,16 +414,18 @@
     authorityScore: 10
     linkValueScore: 4
   trancoRank: 866
-- name: Muzli
-  url: https://muz.li
+- name: LottieFiles
+  url: https://lottiefiles.com
   category: design-portfolios
-  sampleProfile: ""
-  dr: 45
+  sampleProfile: https://lottiefiles.com/lottiefiles
+  dr: null
+  trancoRank: 21502
   linkType: dofollow
   effort: low
-  description: Design inspiration platform.
+  description: Free public profiles and portfolios for motion designers publishing
+    Lottie animations.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -363,8 +435,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -373,11 +447,77 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 15
+    queryFitScore: 11
+    authorityScore: 0
+    linkValueScore: 5
+  geoScore: 71
+  geoTier: medium
+  aiCrawled: true
+- name: Muzli
+  url: https://muz.li
+  category: design-portfolios
+  sampleProfile: https://muz.li/blog/
+  dr: 45
+  linkType: dofollow
+  effort: low
+  description: Design inspiration platform.
+  verified: true
+  lastVerified: 2026-12-24
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleOther: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    googleGeminiNotebook: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    metaExternalAds: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
+    duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -392,7 +532,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 47053
+  trancoRank: 47808
 - name: SiteInspire
   url: https://www.siteinspire.com
   category: design-portfolios
@@ -402,7 +542,7 @@
   effort: medium
   description: Web design showcase.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -412,8 +552,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -422,11 +564,19 @@
     metaExternalAgent: blocked
     metaWebindexer: allowed
     metaExternalFetcher: blocked
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: blocked
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: false

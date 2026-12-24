@@ -52,7 +52,7 @@ const opts = program.opts();
     linkType: checks.links.linkType === 'unknown' ? 'mixed' : checks.links.linkType,
     effort: inferEffort(checks.links.linkType === 'unknown' ? 'mixed' : checks.links.linkType),
     description: opts.description,
-    verified: true,
+    verified: Boolean(checks.indexability.statusOk && checks.indexability.indexable != null),
     lastVerified: toDateString(),
     aiAccess,
     indexable: checks.indexability.indexable,

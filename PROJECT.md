@@ -29,14 +29,14 @@ Data lives in `data/`; `README.md` is generated, never hand-edited. The website 
 ## Current State
 
 Working:
-- `npm run validate` passes; README regenerated from data (2026-11-10).
-- CI: Update README on push to main, Verify PR on data PRs.
+- `npm run validate` passes (typecheck, unit tests, data check, README + `data/crawlers.yaml` regeneration, anchor check).
+- CI: Update README on push to main, Verify PR + PR comment on data PRs, and Weekly Re-verification (`auto/weekly-verify` PRs).
 
 Broken:
-- Weekly Re-verification failed every run (read-only token at the create-pull-request push). Write permissions added to the workflow 2026-11-10, not yet confirmed by a CI run; may also need the repo setting "Allow GitHub Actions to create and approve pull requests".
+- none known.
 
 Next:
-- Trigger Weekly Re-verification by hand and confirm it opens a PR.
+- Keep catalog entries, sample profiles, crawler definitions, and PR triage current.
 
 ## Notes For Agents
 

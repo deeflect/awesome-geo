@@ -39,22 +39,32 @@ export const AI_BOTS = [
   { key: 'claudeBot', ua: 'ClaudeBot', company: 'Anthropic', docsUrl: 'https://support.claude.com/en/articles/8896518', purpose: 'Collects content for model training', robotsOnly: false, group: 'training' },
   { key: 'claudeSearchBot', ua: 'Claude-SearchBot', company: 'Anthropic', docsUrl: null, purpose: 'Improves search result quality for Claude', robotsOnly: false, group: 'search' },
   { key: 'claudeUser', ua: 'Claude-User', company: 'Anthropic', docsUrl: null, purpose: 'Fetches pages when a Claude user asks', robotsOnly: false, group: 'user' },
-  { key: 'googleExtended', ua: 'Google-Extended', company: 'Google', docsUrl: 'https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers', purpose: 'Gemini training and grounding; no effect on Google Search', robotsOnly: true, group: 'training' },
+  { key: 'googleExtended', ua: 'Google-Extended', company: 'Google', docsUrl: 'https://developers.google.com/crawling/docs/google-extended', purpose: 'Gemini training and non-Search grounding; no effect on Google Search', robotsOnly: true, group: 'training' },
+  { key: 'googleOther', ua: 'GoogleOther', company: 'Google', docsUrl: 'https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers', purpose: 'Generic non-Search crawler for Google product teams and R&D', robotsOnly: false, group: 'other' },
   { key: 'googleCloudVertexBot', ua: 'Google-CloudVertexBot', company: 'Google', docsUrl: null, purpose: 'Crawls requested by site owners for Vertex AI Agents', robotsOnly: false, group: 'other' },
   { key: 'googleAgent', ua: 'Google-Agent', company: 'Google', docsUrl: 'https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers', purpose: "Agents on Google infrastructure acting on a user's request", robotsOnly: false, group: 'user' },
+  { key: 'googleGeminiNotebook', ua: 'Google-GeminiNotebook', company: 'Google', docsUrl: 'https://developers.google.com/crawling/docs/crawlers-fetchers/google-gemininotebook', purpose: 'Fetches URLs supplied by Gemini Notebook users (formerly Google-NotebookLM)', robotsOnly: false, group: 'user' },
   { key: 'bingbot', ua: 'Bingbot', company: 'Microsoft', docsUrl: 'https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0', purpose: "Bing's standard crawler; handles most of Bing's crawling", robotsOnly: false, group: 'search' },
   { key: 'perplexityBot', ua: 'PerplexityBot', company: 'Perplexity', docsUrl: 'https://docs.perplexity.ai/docs/resources/perplexity-crawlers', purpose: 'Surfaces sites in Perplexity search results; not used for training', robotsOnly: false, group: 'search' },
   { key: 'perplexityUser', ua: 'Perplexity-User', company: 'Perplexity', docsUrl: null, purpose: 'Fetches pages when a Perplexity user asks', robotsOnly: false, group: 'user' },
-  { key: 'applebot', ua: 'Applebot', company: 'Apple', docsUrl: 'https://support.apple.com/en-us/119829', purpose: 'Search in Spotlight, Siri, and Safari; may also ground Apple AI answers', robotsOnly: false, group: 'search' },
-  { key: 'applebotExtended', ua: 'Applebot-Extended', company: 'Apple', docsUrl: null, purpose: "opts content out of Apple's AI training", robotsOnly: true, group: 'training' },
+  { key: 'applebot', ua: 'Applebot', company: 'Apple', docsUrl: 'https://support.apple.com/en-us/119829', purpose: 'Search in Spotlight, Siri, and Safari; may also ground answers and train models', robotsOnly: false, group: 'search' },
+  { key: 'applebotExtended', ua: 'Applebot-Extended', company: 'Apple', docsUrl: null, purpose: "Opts content out of Apple's AI training", robotsOnly: true, group: 'training' },
   { key: 'metaExternalAgent', ua: 'Meta-ExternalAgent', company: 'Meta', docsUrl: 'https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers', purpose: 'Training and indexing for Meta AI products', robotsOnly: false, group: 'training' },
   { key: 'metaWebindexer', ua: 'meta-webindexer', company: 'Meta', docsUrl: null, purpose: 'Indexing for Meta AI search citations', robotsOnly: false, group: 'search' },
   { key: 'metaExternalFetcher', ua: 'Meta-ExternalFetcher', company: 'Meta', docsUrl: null, purpose: 'Fetches pages on user request', robotsOnly: false, group: 'user' },
-  { key: 'amazonbot', ua: 'Amazonbot', company: 'Amazon', docsUrl: 'https://developer.amazon.com/docs/amazonbot/amazonbot.html', purpose: 'General crawling; content may be used for training', robotsOnly: false, group: 'training' },
+  { key: 'metaExternalAds', ua: 'Meta-ExternalAds', company: 'Meta', docsUrl: null, purpose: 'Crawls for Meta advertising and business products', robotsOnly: false, group: 'other' },
+  { key: 'amazonbot', ua: 'Amazonbot', company: 'Amazon', docsUrl: 'https://developer.amazon.com/docs/amazonbot/amazonbot', purpose: 'General crawling; content may be used for training', robotsOnly: false, group: 'training' },
   { key: 'amznSearchBot', ua: 'Amzn-SearchBot', company: 'Amazon', docsUrl: null, purpose: 'Search experiences such as Alexa', robotsOnly: false, group: 'search' },
   { key: 'amznUser', ua: 'Amzn-User', company: 'Amazon', docsUrl: null, purpose: 'Live fetches on behalf of users', robotsOnly: false, group: 'user' },
-  { key: 'mistralaiUser', ua: 'MistralAI-User', company: 'Mistral', docsUrl: 'https://docs.mistral.ai/robots', purpose: 'User-requested fetches; no automatic crawling or training', robotsOnly: false, group: 'user' },
+  { key: 'mistralaiUser', ua: 'MistralAI-User', company: 'Mistral', docsUrl: 'https://docs.mistral.ai/robots', purpose: 'User-requested fetches in Vibe; not used for training', robotsOnly: false, group: 'user' },
+  { key: 'mistralaiIndex', ua: 'MistralAI-Index', company: 'Mistral', docsUrl: null, purpose: 'Search indexing for Mistral/Vibe; not used for training', robotsOnly: false, group: 'search' },
+  { key: 'mistralaiTraining', ua: 'MistralAI-Training', company: 'Mistral', docsUrl: null, purpose: 'Collects content to train Mistral generative AI models', robotsOnly: false, group: 'training' },
   { key: 'duckAssistBot', ua: 'DuckAssistBot', company: 'DuckDuckGo', docsUrl: 'https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot', purpose: 'Fetches sources for AI-assisted answers', robotsOnly: false, group: 'search' },
+  { key: 'youBot', ua: 'YouBot', company: 'You.com', docsUrl: 'https://you.com/docs/youbot', purpose: 'Indexes web pages for You.com search results', robotsOnly: false, group: 'search' },
+  { key: 'kagibot', ua: 'Kagibot', company: 'Kagi', docsUrl: 'https://kagi.com/bot', purpose: 'Web crawler for Kagi search results', robotsOnly: false, group: 'search' },
+  { key: 'diffbot', ua: 'Diffbot', company: 'Diffbot', docsUrl: 'https://www.diffbot.com/docs/crawl/faq/robots-txt', purpose: 'Knowledge Graph and web search; not used for AI training', robotsOnly: false, group: 'search' },
+  { key: 'diffbotUser', ua: 'Diffbot-User', company: 'Diffbot', docsUrl: null, purpose: 'Fetches URLs on behalf of a human user in Diffbot software', robotsOnly: false, group: 'user' },
+  { key: 'ai2Bot', ua: 'AI2Bot', company: 'AllenAI', docsUrl: 'https://allenai.org/crawler', purpose: 'Collects web content to train open language models', robotsOnly: false, group: 'training' },
   { key: 'ccBot', ua: 'CCBot', company: 'Common Crawl', docsUrl: 'https://commoncrawl.org/ccbot', purpose: "Builds Common Crawl's open web archive", robotsOnly: false, group: 'training' },
   { key: 'bytespider', ua: 'Bytespider', company: 'ByteDance', docsUrl: null, purpose: 'Widely reported AI crawler; no official vendor doc found', robotsOnly: false, group: 'training' },
 ] as const satisfies readonly { key: string; ua: string; company: string; docsUrl: string | null; purpose: string; robotsOnly: boolean; group: AiBotGroup }[];
@@ -109,23 +119,72 @@ const SITES_DIR = path.join(DATA_DIR, 'sites');
 const REPO_CATEGORIES_FILE = path.join(DATA_DIR, 'repo-categories.yaml');
 const REPOS_DIR = path.join(DATA_DIR, 'repos');
 
-let lastRequestAt = 0;
-export async function rateLimitedFetch(input: string | URL, init?: RequestInit): Promise<Response> {
-  const now = Date.now();
-  const elapsed = now - lastRequestAt;
-  const minDelay = 1000;
-  if (elapsed < minDelay) {
-    await sleep(minDelay - elapsed);
+function isPrivateIpv4(host: string): boolean {
+  const parts = host.split('.').map(Number);
+  if (parts.length !== 4 || parts.some((n) => !Number.isInteger(n) || n < 0 || n > 255)) return false;
+  const [a, b] = parts;
+  return (
+    a === 0 ||
+    a === 10 ||
+    a === 127 ||
+    (a === 100 && b >= 64 && b <= 127) ||
+    (a === 169 && b === 254) ||
+    (a === 172 && b >= 16 && b <= 31) ||
+    (a === 192 && b === 168)
+  );
+}
+
+function isBlockedIpv6(rawHost: string): boolean {
+  const ip = rawHost.slice(1, -1).toLowerCase();
+  if (ip === '::' || ip === '::1') return true;
+  if (/^f[cd][0-9a-f]{2}:/.test(ip) || /^fe[89ab][0-9a-f]:/.test(ip)) return true;
+  const mappedHex = ip.match(/^::ffff:([0-9a-f]{1,4}):([0-9a-f]{1,4})$/);
+  if (mappedHex) {
+    const hi = parseInt(mappedHex[1], 16);
+    const lo = parseInt(mappedHex[2], 16);
+    return isPrivateIpv4(`${hi >> 8}.${hi & 0xff}.${lo >> 8}.${lo & 0xff}`);
   }
-  const response = await fetch(input, {
+  const mappedDotted = ip.match(/^::ffff:(\d+\.\d+\.\d+\.\d+)$/);
+  if (mappedDotted) return isPrivateIpv4(mappedDotted[1]);
+  return false;
+}
+
+export function assertPublicHttpUrl(input: string | URL): URL {
+  const parsed = input instanceof URL ? input : new URL(input);
+  if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+    throw new Error(`Unsupported URL protocol: ${parsed.protocol}`);
+  }
+  const host = parsed.hostname.toLowerCase().replace(/\.+$/, '');
+  if (
+    !host ||
+    host === 'localhost' ||
+    host.endsWith('.local') ||
+    host.endsWith('.internal') ||
+    isPrivateIpv4(host) ||
+    (host.startsWith('[') && host.endsWith(']') && isBlockedIpv6(host))
+  ) {
+    throw new Error(`Blocked non-public host: ${host}`);
+  }
+  return parsed;
+}
+
+let nextRequestAt = 0;
+export async function rateLimitedFetch(input: string | URL, init?: RequestInit): Promise<Response> {
+  const minDelay = 1000;
+  const now = Date.now();
+  const wait = Math.max(0, nextRequestAt - now);
+  nextRequestAt = Math.max(now, nextRequestAt) + minDelay;
+  if (wait > 0) {
+    await sleep(wait);
+  }
+  return fetch(input, {
     ...init,
+    signal: init?.signal ?? AbortSignal.timeout(10_000),
     headers: {
       'user-agent': 'awesome-geo-verifier/1.0 (+https://github.com/deeflect/awesome-geo)',
       ...(init?.headers || {})
     }
   });
-  lastRequestAt = Date.now();
-  return response;
 }
 
 export async function fetchGitHubRepo(repoSlug: string): Promise<any | null> {
@@ -137,6 +196,10 @@ export async function fetchGitHubRepo(repoSlug: string): Promise<any | null> {
 
   try {
     const res = await rateLimitedFetch(`https://api.github.com/repos/${repoSlug}`, { headers });
+    if (res.status === 403 || res.status === 429) {
+      console.error(`GitHub API rate-limited (${res.status}) for ${repoSlug}`);
+      return null;
+    }
     if (!res.ok) return null;
     return await res.json();
   } catch {

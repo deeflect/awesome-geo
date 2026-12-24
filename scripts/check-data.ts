@@ -45,9 +45,19 @@ function makeLocation(filePath: string, index: number): string {
   return `${path.relative(process.cwd(), filePath)}[${index + 1}]`;
 }
 
-function readYamlArray<T>(raw: string): T[] {
+function readYamlArray<T>(raw: string, issues: Issue[], location: string): T[] {
   const parsed = YAML.parse(raw);
-  return Array.isArray(parsed) ? (parsed as T[]) : [];
+  if (!Array.isArray(parsed)) {
+    issueAt(issues, location, 'Expected top-level YAML array');
+    return [];
+  }
+  return parsed as T[];
+}
+
+function isValidIsoDate(value: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(`${value}T00:00:00Z`);
+  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
 }
 
 function safeNormalizedUrl(url: string): string {
@@ -67,14 +77,14 @@ function validateUrl(url: string): boolean {
   }
 }
 
-async function loadCategoryIds(filePath: string): Promise<Set<string>> {
+async function loadCategoryIds(filePath: string, issues: Issue[]): Promise<Set<string>> {
   const raw = await readFile(filePath, 'utf8');
-  const parsed = readYamlArray<Array<{ id?: string }>[number]>(raw);
-  return new Set(parsed.map((entry) => entry.id).filter((value): value is string => Boolean(value)));
+  const parsed = readYamlArray<Array<{ id?: string }>[number]>(raw, issues, path.relative(process.cwd(), filePath));
+  return new Set(parsed.map((entry) => entry?.id).filter((value): value is string => Boolean(value)));
 }
 
 async function validateSites(issues: Issue[]): Promise<void> {
-  const categoryIds = await loadCategoryIds(path.join(DATA_DIR, 'categories.yaml'));
+  const categoryIds = await loadCategoryIds(path.join(DATA_DIR, 'categories.yaml'), issues);
   const files = (await readdir(SITE_DIR))
     .filter((file) => file.endsWith('.yaml'))
     .sort();
@@ -85,7 +95,7 @@ async function validateSites(issues: Issue[]): Promise<void> {
     const filePath = path.join(SITE_DIR, filename);
     const expectedCategory = filename.replace(/\.ya?ml$/i, '');
     const raw = await readFile(filePath, 'utf8');
-    const entries = readYamlArray<SiteRecord>(raw);
+    const entries = readYamlArray<SiteRecord>(raw, issues, path.relative(process.cwd(), filePath));
 
     if (!categoryIds.has(expectedCategory)) {
       issueAt(issues, path.relative(process.cwd(), filePath), `Unknown site category file "${expectedCategory}"`);
@@ -93,6 +103,10 @@ async function validateSites(issues: Issue[]): Promise<void> {
 
     for (const [index, site] of entries.entries()) {
       const location = makeLocation(filePath, index);
+      if (!site || typeof site !== 'object' || Array.isArray(site)) {
+        issueAt(issues, location, 'Entry must be a YAML mapping');
+        continue;
+      }
 
       for (const field of SITE_REQUIRED_FIELDS) {
         const value = site[field];
@@ -141,7 +155,7 @@ async function validateSites(issues: Issue[]): Promise<void> {
 }
 
 async function validateRepos(issues: Issue[]): Promise<void> {
-  const categoryIds = await loadCategoryIds(path.join(DATA_DIR, 'repo-categories.yaml'));
+  const categoryIds = await loadCategoryIds(path.join(DATA_DIR, 'repo-categories.yaml'), issues);
   const files = (await readdir(REPO_DIR))
     .filter((file) => file.endsWith('.yaml'))
     .sort();
@@ -152,7 +166,7 @@ async function validateRepos(issues: Issue[]): Promise<void> {
     const filePath = path.join(REPO_DIR, filename);
     const expectedCategory = filename.replace(/\.ya?ml$/i, '');
     const raw = await readFile(filePath, 'utf8');
-    const entries = readYamlArray<RepoRecord>(raw);
+    const entries = readYamlArray<RepoRecord>(raw, issues, path.relative(process.cwd(), filePath));
 
     if (!categoryIds.has(expectedCategory)) {
       issueAt(issues, path.relative(process.cwd(), filePath), `Unknown repo category file "${expectedCategory}"`);
@@ -160,6 +174,10 @@ async function validateRepos(issues: Issue[]): Promise<void> {
 
     for (const [index, repo] of entries.entries()) {
       const location = makeLocation(filePath, index);
+      if (!repo || typeof repo !== 'object' || Array.isArray(repo)) {
+        issueAt(issues, location, 'Entry must be a YAML mapping');
+        continue;
+      }
 
       for (const field of REPO_REQUIRED_FIELDS) {
         const value = repo[field];
@@ -180,11 +198,15 @@ async function validateRepos(issues: Issue[]): Promise<void> {
         issueAt(issues, location, `Invalid url "${repo.url}"`);
       }
 
+      if (repo.repo && repo.url && repo.url !== `https://github.com/${repo.repo}`) {
+        issueAt(issues, location, `Repo url "${repo.url}" does not match slug "${repo.repo}"`);
+      }
+
       if (repo.type && !VALID_REPO_TYPES.has(repo.type)) {
         issueAt(issues, location, `Invalid repo type "${repo.type}"`);
       }
 
-      if (repo.stars != null && !Number.isFinite(repo.stars)) {
+      if (repo.stars != null && (!Number.isInteger(repo.stars) || repo.stars < 0)) {
         issueAt(issues, location, `Invalid stars value "${String(repo.stars)}"`);
       }
 
@@ -196,8 +218,8 @@ async function validateRepos(issues: Issue[]): Promise<void> {
         issueAt(issues, location, 'Field "license" must be an SPDX id or null');
       }
 
-      if (typeof repo.pushedAt !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(repo.pushedAt)) {
-        issueAt(issues, location, 'Field "pushedAt" must be a YYYY-MM-DD date');
+      if (typeof repo.pushedAt !== 'string' || !isValidIsoDate(repo.pushedAt)) {
+        issueAt(issues, location, 'Field "pushedAt" must be a valid YYYY-MM-DD date');
       }
 
       if (repo.name) {

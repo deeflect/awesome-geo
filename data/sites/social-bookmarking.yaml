@@ -4,13 +4,13 @@
 - name: Digg
   url: https://digg.com
   category: social-bookmarking
-  sampleProfile: ""
+  sampleProfile: https://digg.com/tech/aepmc2a5
   dr: 61
-  linkType: mixed
-  effort: medium
+  linkType: dofollow
+  effort: low
   description: News aggregator.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -20,8 +20,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -30,17 +32,25 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 79
+  geoScore: 80
   geoTier: high
   geoSignals:
     crawlAccessScore: 30
@@ -48,8 +58,8 @@
     popularityScore: 18
     queryFitScore: 7
     authorityScore: 10
-    linkValueScore: 4
-  trancoRank: 2635
+    linkValueScore: 5
+  trancoRank: 2600
 - name: Diigo
   url: https://www.diigo.com
   category: social-bookmarking
@@ -59,7 +69,7 @@
   effort: medium
   description: Social bookmarking and annotation.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -69,8 +79,10 @@
     claudeSearchBot: blocked
     claudeUser: blocked
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: allowed
     perplexityBot: blocked
     perplexityUser: blocked
@@ -79,11 +91,19 @@
     metaExternalAgent: blocked
     metaWebindexer: allowed
     metaExternalFetcher: blocked
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: blocked
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: allowed
+    youBot: blocked
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: blocked
   indexable: true
@@ -108,7 +128,7 @@
   effort: hard
   description: Content curation magazines.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -118,8 +138,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -128,11 +150,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: true
@@ -157,7 +187,7 @@
   effort: medium
   description: Visual bookmarking platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -167,8 +197,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -177,11 +209,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -206,7 +246,7 @@
   effort: low
   description: Bookmark manager with public collections.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -216,8 +256,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -226,11 +268,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -255,7 +305,7 @@
   effort: medium
   description: Start page with public bookmarks.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -265,8 +315,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -275,11 +327,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: false
@@ -298,13 +358,13 @@
 - name: StumbleUpon / Mix
   url: https://mix.com
   category: social-bookmarking
-  sampleProfile: ""
+  sampleProfile: https://mix.com/topic/technology
   dr: 47
-  linkType: mixed
-  effort: medium
+  linkType: dofollow
+  effort: low
   description: Content discovery platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -314,8 +374,10 @@
     claudeSearchBot: blocked
     claudeUser: blocked
     googleExtended: blocked
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: blocked
     perplexityUser: blocked
@@ -324,17 +386,25 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
-  profileLinkDofollow: null
+  profileLinkDofollow: true
   aiCrawled: true
-  geoScore: 42
+  geoScore: 43
   geoTier: low
   geoSignals:
     crawlAccessScore: 0
@@ -342,18 +412,18 @@
     popularityScore: 15
     queryFitScore: 7
     authorityScore: 6
-    linkValueScore: 4
-  trancoRank: 13455
+    linkValueScore: 5
+  trancoRank: 13680
 - name: Wakelet
   url: https://wakelet.com
   category: social-bookmarking
-  sampleProfile: ""
+  sampleProfile: https://wakelet.com/@wakelet
   dr: 52
   linkType: dofollow
   effort: low
   description: Content curation platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -363,8 +433,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -373,11 +445,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -392,4 +472,4 @@
     queryFitScore: 7
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 11254
+  trancoRank: 11293

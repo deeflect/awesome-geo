@@ -48,8 +48,16 @@ const opts = program.opts();
       continue;
     }
 
-    let normalized = row.url;
-    try { normalized = normalizeUrl(row.url); } catch {}
+    let normalized: string;
+    try {
+      const parsed = new URL(row.url);
+      if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') throw new Error('unsupported protocol');
+      normalized = normalizeUrl(row.url);
+    } catch {
+      skipped++;
+      console.log(`[${i + 1}/${rows.length}] SKIP invalid url: ${row.name} (${row.url})`);
+      continue;
+    }
 
     if (existing.has(normalized)) {
       skipped++;
@@ -72,7 +80,7 @@ const opts = program.opts();
       linkType,
       effort: inferEffort(linkType),
       description: row.description,
-      verified: true,
+      verified: Boolean(checks.indexability.statusOk && checks.indexability.indexable != null),
       lastVerified: toDateString(),
       aiAccess,
       indexable: checks.indexability.indexable,

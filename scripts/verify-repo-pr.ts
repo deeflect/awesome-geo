@@ -1,11 +1,25 @@
 #!/usr/bin/env tsx
+import { existsSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
-import { execSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import YAML from 'yaml';
 import { fetchGitHubRepo, RepoEntry } from './lib.js';
 
 type Repo = RepoEntry & Record<string, any>;
+
+const REPOS_DIR = path.resolve(process.cwd(), 'data', 'repos');
+
+function escapeCell(value: unknown): string {
+  return String(value ?? '—').replace(/\|/g, '\\|').replace(/[\r\n]+/g, ' ').trim();
+}
+
+function isSafeRepoYamlPath(filePath: string): boolean {
+  if (!filePath.startsWith('data/repos/') || !filePath.endsWith('.yaml')) return false;
+  if (filePath.includes('..') || filePath.includes('\0')) return false;
+  const resolved = path.resolve(process.cwd(), filePath);
+  return resolved.startsWith(`${REPOS_DIR}${path.sep}`);
+}
 
 const REQUIRED_FIELDS = ['name', 'repo', 'url', 'category', 'description'] as const;
 const VALID_TYPES = ['tool', 'library', 'research', 'reference', 'standard', 'skill', 'framework'];
@@ -31,8 +45,9 @@ type CheckResult = {
 
 function safeGitShow(filePath: string): Repo[] {
   try {
-    const content = execSync(`git show origin/main:${filePath}`, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
-    return (YAML.parse(content) || []) as Repo[];
+    const content = execFileSync('git', ['show', `origin/main:${filePath}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    const parsed = YAML.parse(content);
+    return Array.isArray(parsed) ? (parsed as Repo[]) : [];
   } catch {
     return [];
   }
@@ -128,13 +143,15 @@ async function checkRepo(repo: Repo): Promise<CheckResult> {
   }
 
   // 12. README check — description shouldn't be empty on GitHub
-  if (!liveData.description && !ghData.description) {
+  if (!liveData.description) {
     issues.push('Repo has no description on GitHub — likely low effort');
   }
 
   // Determine status
   const hardFails = issues.filter((i) =>
     i.includes('Missing required') ||
+    i.includes('Invalid type') ||
+    i.includes("doesn't match url") ||
     i.includes('not exist') ||
     i.includes('archived') ||
     i.includes('is a fork') ||
@@ -161,23 +178,27 @@ let changedFiles: string[] = [];
 
 try {
   const changedRaw = await readFile(changedFilePath, 'utf8');
-  changedFiles = changedRaw.split('\n').map((s) => s.trim()).filter((s) => s.includes('data/repos/') && s.endsWith('.yaml'));
+  changedFiles = changedRaw.split('\n').map((s) => s.trim()).filter(isSafeRepoYamlPath);
 } catch {
-  const fromGit = execSync(`git diff --name-only origin/main...HEAD -- 'data/repos/*.yaml'`, { encoding: 'utf8' });
-  changedFiles = fromGit.split('\n').map((s) => s.trim()).filter((s) => s.endsWith('.yaml'));
+  const fromGit = execFileSync('git', ['diff', '--name-only', '--diff-filter=ACMR', 'origin/main...HEAD', '--', 'data/repos/*.yaml'], { encoding: 'utf8' });
+  changedFiles = fromGit.split('\n').map((s) => s.trim()).filter(isSafeRepoYamlPath);
 }
 
 const newEntries: Array<{ file: string; repo: Repo }> = [];
 
 for (const file of changedFiles) {
-  const current = (YAML.parse(await readFile(path.resolve(process.cwd(), file), 'utf8')) || []) as Repo[];
+  const resolved = path.resolve(process.cwd(), file);
+  if (!existsSync(resolved)) continue;
+  const parsed = YAML.parse(await readFile(resolved, 'utf8'));
+  const current = Array.isArray(parsed) ? (parsed as Repo[]) : [];
   const base = safeGitShow(file);
 
-  const baseRepos = new Set(base.map((r) => r.repo));
-  const baseNames = new Set(base.map((r) => r.name));
+  const baseByRepo = new Map(base.map((r) => [r.repo, r]));
+  const baseByName = new Map(base.map((r) => [r.name, r]));
 
   for (const repo of current) {
-    if (!baseRepos.has(repo.repo) && !baseNames.has(repo.name)) {
+    const prev = baseByRepo.get(repo.repo) ?? baseByName.get(repo.name);
+    if (!prev || prev.repo !== repo.repo || prev.url !== repo.url) {
       newEntries.push({ file, repo });
     }
   }
@@ -201,8 +222,10 @@ for (const entry of newEntries) {
     failCount += 1;
   }
 
-  const issueList = result.issues.length > 0 ? result.issues.join('; ') : '—';
-  rows.push(`| [${entry.repo.name}](${entry.repo.url}) | ${stars} | ${entry.repo.type ?? '—'} | ${statusIcon} | ${issueList}${flags ? ` ${flags}` : ''} |`);
+  const issueList = result.issues.length > 0 ? escapeCell(result.issues.join('; ')) : '—';
+  const safeUrl = /^https:\/\/github\.com\/[^\s)]+$/.test(entry.repo.url || '') ? entry.repo.url : '';
+  const nameCell = safeUrl ? `[${escapeCell(entry.repo.name)}](${safeUrl})` : escapeCell(entry.repo.name);
+  rows.push(`| ${nameCell} | ${stars} | ${escapeCell(entry.repo.type)} | ${statusIcon} | ${issueList}${flags ? ` ${flags}` : ''} |`);
 }
 
 const report = [

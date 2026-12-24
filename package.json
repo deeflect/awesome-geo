@@ -43,12 +43,13 @@
     "generate-readme": "tsx scripts/generate-readme.ts",
     "split-data": "tsx scripts/split-data.ts",
     "typecheck": "tsc --noEmit",
-    "validate": "npm run typecheck && npm run check-data && npm run generate-readme && npm run check-readme-anchors"
+    "test": "node --import tsx --test scripts/*.test.ts",
+    "validate": "npm run typecheck && npm test && npm run check-data && npm run generate-readme && npm run check-readme-anchors"
   },
   "dependencies": {
     "cheerio": "^1.1.2",
     "commander": "^14.0.1",
-    "csv-parse": "^6.1.0",
+    "csv-parse": "^7.0.3",
     "robots-parser": "^3.0.1",
     "yaml": "^2.8.1"
   },

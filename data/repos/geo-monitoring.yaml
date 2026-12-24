@@ -5,7 +5,7 @@
   url: https://github.com/AICMO/ai-cmo
   category: geo-monitoring
   description: Open-source AI SEO platform. Monitor brand visibility across ChatGPT, Claude, Perplexity, Gemini. Self-hostable.
-  stars: 60
+  stars: 61
   language: Vue
   type: tool
   maintained: false
@@ -17,7 +17,7 @@
   url: https://github.com/alexpospekhov/searchstack-aeo
   category: geo-monitoring
   description: CLI stack for monitoring visibility across Google, AI Overviews, ChatGPT, Perplexity, Claude, and Grok with markdown reports.
-  stars: 115
+  stars: 116
   language: Python
   type: tool
   maintained: true
@@ -29,7 +29,7 @@
   url: https://github.com/AI2HU/gego
   category: geo-monitoring
   description: Open-source GEO tracker — schedules prompts across LLMs, extracts keywords, tracks visibility over time.
-  stars: 113
+  stars: 112
   language: Go
   type: tool
   maintained: true
@@ -41,7 +41,7 @@
   url: https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool
   category: geo-monitoring
   description: Open-source AI search optimization tool for AIO, AEO, and GEO visibility workflows.
-  stars: 402
+  stars: 403
   language: TypeScript
   type: tool
   maintained: true
@@ -77,19 +77,19 @@
   url: https://github.com/elmohq/elmo
   category: geo-monitoring
   description: Self-hosted AI visibility platform. Tracks how ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews mention and cite a brand, with share of voice and citation analysis.
-  stars: 890
+  stars: 953
   language: TypeScript
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-15
+  pushedAt: 2026-12-24
 
 - name: GEOrank
   repo: yaojingang/GEORank
   url: https://github.com/yaojingang/GEORank
   category: geo-monitoring
   description: Self-hosted GEO workbench. Diagnoses site and brand visibility in AI search (schema, meta, readability, citation signals) and turns results into Q&A, action plans, and keyword lists. Chinese and English docs.
-  stars: 565
+  stars: 568
   language: Python
   type: tool
   maintained: true
@@ -101,55 +101,55 @@
   url: https://github.com/danishashko/geo-aeo-tracker
   category: geo-monitoring
   description: Self-hosted AI visibility tracker with a dashboard, MCP server, and CLI. Scores brand mentions, position, citations, and sentiment in ChatGPT, Perplexity, Gemini, and Google AI Mode; collects answers through paid Bright Data calls.
-  stars: 349
+  stars: 361
   language: TypeScript
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-11-11
+  pushedAt: 2026-12-17
 
 - name: Marmalade
   repo: AlexjComeau/marmalade
   url: https://github.com/AlexjComeau/marmalade
   category: geo-monitoring
   description: Local AI visibility tracker. Asks ChatGPT, Gemini, Perplexity, Copilot, Google AI Mode, AI Overviews and Claude your buyers' questions, scores who gets named and cited with a noise band, and ranks the pages to write. CLI, MCP server and a free AI crawler audit.
-  stars: 198
+  stars: 212
   language: Python
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-12
+  pushedAt: 2026-12-22
 
 - name: Canonry
   repo: Canonry/canonry
   url: https://github.com/Canonry/canonry
   category: geo-monitoring
   description: Self-hosted tracker for brand mentions and citations by location, with a CLI and MCP server for checking AI answers and crawler traffic.
-  stars: 230
+  stars: 236
   language: TypeScript
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-15
+  pushedAt: 2026-12-24
 
 - name: OpenGEO
   repo: cooleryu/opengeo
   url: https://github.com/cooleryu/opengeo
   category: geo-monitoring
   description: Free MIT AI search visibility skill (Cursor, Claude Code, Codex) and local dashboard. Runs live ChatGPT and Google AI checks in an isolated browser, splits mentions from citations, drafts rival-backed page diffs, and tracks re-tests.
-  stars: 19
+  stars: 25
   language: TypeScript
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-15
+  pushedAt: 2026-12-23
 
 - name: Oneglanse
   repo: oneglanse/oneglanse
   url: https://github.com/oneglanse/oneglanse
   category: geo-monitoring
   description: Open-source AI visibility, AEO, and GEO tracker monitoring how ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews mention and cite brands.
-  stars: 280
+  stars: 283
   language: TypeScript
   type: tool
   maintained: true
@@ -161,21 +161,81 @@
   url: https://github.com/ansvisor/ansvisor
   category: geo-monitoring
   description: Open-source AI search visibility platform tracking brand presence and citations across ChatGPT, Gemini, Google AI Overviews, and Perplexity.
-  stars: 276
+  stars: 284
   language: TypeScript
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-16
+  pushedAt: 2026-12-24
 
 - name: AWS LLM Search Citation Analysis
   repo: aws-samples/sample-llm-search-citation-analysis-with-amazon-bedrock
   url: https://github.com/aws-samples/sample-llm-search-citation-analysis-with-amazon-bedrock
   category: geo-monitoring
   description: Official AWS sample for tracking brand visibility and analyzing citations in AI search using Amazon Bedrock.
-  stars: 27
+  stars: 28
   language: Python
   type: tool
   maintained: true
   license: MIT-0
-  pushedAt: 2026-12-14
+  pushedAt: 2026-12-24
+
+- name: Caldrin Search (Open Edition)
+  repo: ankurmans/caldrin-search-oss
+  url: https://github.com/ankurmans/caldrin-search-oss
+  category: geo-monitoring
+  description: Self-hosted SEO and AI-visibility platform with an MCP server that runs on Cloudflare with your own provider keys.
+  stars: 942
+  language: TypeScript
+  type: tool
+  maintained: true
+  license: AGPL-3.0
+  pushedAt: 2026-12-03
+
+- name: CrawlSEO
+  repo: crawlseo/crawlseo
+  url: https://github.com/crawlseo/crawlseo
+  category: geo-monitoring
+  description: Self-hosted SEO and AI visibility monitor combining Google Search Console, site crawling, Core Web Vitals, Google AI Overviews/AI Mode checks, and GEO readiness checks.
+  stars: 755
+  language: TypeScript
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-24
+
+- name: Potato
+  repo: onism1767-creator/potato
+  url: https://github.com/onism1767-creator/potato
+  category: geo-monitoring
+  description: Local, deterministic CLI to measure brand mentions and citations in Claude web-search answers with mock mode and bring-your-own API keys.
+  stars: 150
+  language: Python
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-11-24
+
+- name: BeatGEO
+  repo: BeatAPI/BeatGEO
+  url: https://github.com/BeatAPI/BeatGEO
+  category: geo-monitoring
+  description: Open-source GEO/AEO workspace to track brand mentions and citations in AI answers, turn gaps into actions, and rerun questions to compare changes.
+  stars: 70
+  language: TypeScript
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-24
+
+- name: ZZ Geo
+  repo: honestTai/geo-console
+  url: https://github.com/honestTai/geo-console
+  category: geo-monitoring
+  description: Self-hosted, MCP-first GEO evidence workspace with 46 stdio MCP tools for browser sampling, verbatim citation verification, site audits, and read-only approval dashboard.
+  stars: 44
+  language: TypeScript
+  type: tool
+  maintained: true
+  license: AGPL-3.0
+  pushedAt: 2026-12-04

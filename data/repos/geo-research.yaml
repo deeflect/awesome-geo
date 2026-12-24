@@ -5,7 +5,7 @@
   url: https://github.com/GEO-optim/GEO
   category: geo-research
   description: Original GEO research from Princeton — KDD '24 paper with GEO-BENCH benchmark. Proves 40% visibility boost.
-  stars: 362
+  stars: 363
   language: Python
   type: research
   maintained: false
@@ -17,19 +17,19 @@
   url: https://github.com/cxcscmu/AutoGEO
   category: geo-research
   description: ICLR '26 framework that learns generative-engine preferences and rewrites web content for higher visibility while preserving utility.
-  stars: 242
+  stars: 243
   language: Python
   type: research
   maintained: true
-  license: MIT
-  pushedAt: 2026-06-14
+  license: null
+  pushedAt: 2026-12-21
 
 - name: MAGEO
   repo: Wu-beining/MAGEO
   url: https://github.com/Wu-beining/MAGEO
   category: geo-research
   description: ACL '26 multi-agent GEO framework that learns reusable, engine-specific optimization strategies with fidelity-aware evaluation.
-  stars: 38
+  stars: 39
   language: Python
   type: research
   maintained: true
@@ -41,19 +41,19 @@
   url: https://github.com/DavidHuji/Awesome-GEO
   category: geo-research
   description: Curated collection of GEO research papers and academic resources.
-  stars: 134
+  stars: 135
   language: null
   type: reference
   maintained: true
   license: null
-  pushedAt: 2026-11-21
+  pushedAt: 2026-12-23
 
 - name: Awesome Generative Engine Optimization
   repo: amplifying-ai/awesome-generative-engine-optimization
   url: https://github.com/amplifying-ai/awesome-generative-engine-optimization
   category: geo-research
   description: Curated guide to GEO resources — guides, tools, and research for AI search visibility.
-  stars: 553
+  stars: 555
   language: null
   type: reference
   maintained: true
@@ -65,7 +65,7 @@
   url: https://github.com/luka2chat/awesome-geo
   category: geo-research
   description: Broad curated GEO resource list covering research papers, tools, AI search engines, analytics, communities, and checklists.
-  stars: 143
+  stars: 146
   language: null
   type: reference
   maintained: true
@@ -101,7 +101,7 @@
   url: https://github.com/psbagga17/E-GEO
   category: geo-research
   description: E-commerce GEO benchmark with 7,000+ product queries and experiments on rewriting heuristics for generative shopping engines.
-  stars: 55
+  stars: 56
   language: Python
   type: research
   maintained: true
@@ -131,3 +131,27 @@
   maintained: true
   license: MIT
   pushedAt: 2026-06-30
+
+- name: Awesome GEO Benchmarks
+  repo: Albert-Weasker/awesome-geo-benchmarks
+  url: https://github.com/Albert-Weasker/awesome-geo-benchmarks
+  category: geo-research
+  description: Open JSON/CSV benchmark dataset covering 45 SaaS/AI brands, 1,256 ChatGPT and Perplexity answers, and 8,835 cited URLs (published by niubigeo.ai).
+  stars: 278
+  language: null
+  type: reference
+  maintained: true
+  license: null
+  pushedAt: 2026-12-24
+
+- name: SafeGEO
+  repo: QianfengWen/SafeGEO
+  url: https://github.com/QianfengWen/SafeGEO
+  category: geo-research
+  description: EMNLP 2026 Oral benchmark and mitigation code evaluating GEO adversarial manipulation attacks on LLM recommendation agents.
+  stars: 16
+  language: Python
+  type: research
+  maintained: true
+  license: Apache-2.0
+  pushedAt: 2026-09-01

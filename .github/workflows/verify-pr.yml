@@ -21,10 +21,11 @@ jobs:
           node-version: '22'
       - run: npm ci
       - run: npm run typecheck
+      - run: npm test
       - run: npm run check-data
       - name: Find changed sites
         run: |
-          git diff --name-only origin/main...HEAD -- 'data/sites/' > changed_files.txt
+          git diff --name-only --diff-filter=ACMR origin/main...HEAD -- 'data/sites/' > changed_files.txt
           cat changed_files.txt
       - name: Verify new/changed site entries
         run: npx tsx scripts/verify-pr.ts
@@ -32,10 +33,12 @@ jobs:
           OPENPAGERANK_API_KEY: ${{ secrets.OPENPAGERANK_API_KEY }}
       - name: Summarize site results
         if: always()
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           if [ -f verify-report.md ]; then
             cat verify-report.md >> "$GITHUB_STEP_SUMMARY"
-            printf '%s' "${{ github.event.pull_request.number }}" > pr-number.txt
+            printf '%s' "$PR_NUMBER" > pr-number.txt
           fi
       - name: Upload site verification artifact
         if: always()
@@ -59,10 +62,11 @@ jobs:
           node-version: '22'
       - run: npm ci
       - run: npm run typecheck
+      - run: npm test
       - run: npm run check-data
       - name: Find changed repos
         run: |
-          git diff --name-only origin/main...HEAD -- 'data/repos/' > changed_files.txt
+          git diff --name-only --diff-filter=ACMR origin/main...HEAD -- 'data/repos/' > changed_files.txt
           cat changed_files.txt
       - name: Verify new/changed repo entries
         run: npx tsx scripts/verify-repo-pr.ts
@@ -70,10 +74,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Summarize repo results
         if: always()
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           if [ -f verify-repo-report.md ]; then
             cat verify-repo-report.md >> "$GITHUB_STEP_SUMMARY"
-            printf '%s' "${{ github.event.pull_request.number }}" > pr-number.txt
+            printf '%s' "$PR_NUMBER" > pr-number.txt
           fi
       - name: Upload repo verification artifact
         if: always()

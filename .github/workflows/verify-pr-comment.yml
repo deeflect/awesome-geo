@@ -40,13 +40,16 @@ jobs:
             }
 
             const issue_number = Number(rawPr);
+            const runPulls = context.payload.workflow_run.pull_requests || [];
             const { data: pr } = await github.rest.pulls.get({
               owner: context.repo.owner,
               repo: context.repo.repo,
               pull_number: issue_number,
             });
-            if (pr.state !== 'open') {
-              core.info(`PR #${issue_number} is not open; skipping comment.`);
+            const matchesRunPr = runPulls.some((p) => p.number === issue_number);
+            const matchesHeadSha = pr.head && pr.head.sha === context.payload.workflow_run.head_sha;
+            if (pr.state !== 'open' || (!matchesRunPr && !matchesHeadSha)) {
+              core.info(`PR #${issue_number} is not open or does not match workflow run head SHA; skipping comment.`);
               return;
             }
 

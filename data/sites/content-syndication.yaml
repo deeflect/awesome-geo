@@ -4,13 +4,13 @@
 - name: ArticleBiz
   url: https://www.articlebiz.com
   category: content-syndication
-  sampleProfile: ""
+  sampleProfile: https://articlebiz.com/article/1051540762-strategic-planning-blueprint/
   dr: 38
-  linkType: mixed
-  effort: medium
+  linkType: dofollow
+  effort: low
   description: Article directory.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -20,8 +20,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -30,17 +32,25 @@
     metaExternalAgent: blocked
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: blocked
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: blocked
   indexable: true
-  profileLinkDofollow: null
+  profileLinkDofollow: true
   aiCrawled: true
-  geoScore: 54
+  geoScore: 55
   geoTier: medium
   geoSignals:
     crawlAccessScore: 19
@@ -48,8 +58,8 @@
     popularityScore: 5
     queryFitScore: 12
     authorityScore: 4
-    linkValueScore: 4
-  trancoRank: 330219
+    linkValueScore: 5
+  trancoRank: 331189
 - name: Blogger
   url: https://www.blogger.com
   category: content-syndication
@@ -59,7 +69,7 @@
   effort: low
   description: Google blogging platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -69,8 +79,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -79,11 +91,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -108,7 +128,7 @@
   effort: low
   description: Frontend dev resource.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -118,8 +138,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -128,11 +150,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -157,7 +187,7 @@
   effort: low
   description: Coding education with contributor profiles.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -167,8 +197,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -177,11 +209,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -206,7 +246,7 @@
   effort: low
   description: Modern publishing platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -216,8 +256,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -226,11 +268,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -263,8 +313,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -273,16 +325,24 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   geoScore: 83
   geoTier: high
   geoSignals:
@@ -302,7 +362,7 @@
   effort: medium
   description: Tech blog platform with author profiles.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -312,8 +372,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: blocked
@@ -322,11 +384,19 @@
     metaExternalAgent: blocked
     metaWebindexer: blocked
     metaExternalFetcher: blocked
+    metaExternalAds: blocked
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: allowed
+    youBot: blocked
+    kagibot: blocked
+    diffbot: blocked
+    diffbotUser: blocked
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: true
@@ -342,16 +412,18 @@
     authorityScore: 8
     linkValueScore: 4
   trancoRank: 7252
-- name: Issuu
-  url: https://issuu.com
+- name: Internet Archive
+  url: https://archive.org
   category: content-syndication
-  sampleProfile: ""
-  dr: 69
-  linkType: dofollow
-  effort: low
-  description: Digital publication platform.
+  sampleProfile: https://archive.org/details/@internet_archive
+  dr: null
+  trancoRank: 151
+  linkType: mixed
+  effort: medium
+  description: Non-profit digital library offering free permanent hosting for
+    docs, media, and uploader profiles.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -361,8 +433,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -371,11 +445,77 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: true
+  profileLinkDofollow: null
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 10
+    popularityScore: 19
+    queryFitScore: 12
+    authorityScore: 0
+    linkValueScore: 4
+  geoScore: 75
+  geoTier: high
+  aiCrawled: true
+- name: Issuu
+  url: https://issuu.com
+  category: content-syndication
+  sampleProfile: https://issuu.com/issuu
+  dr: 69
+  linkType: dofollow
+  effort: low
+  description: Digital publication platform.
+  verified: true
+  lastVerified: 2026-12-24
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleOther: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    googleGeminiNotebook: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    metaExternalAds: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
+    duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -390,7 +530,7 @@
     queryFitScore: 12
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 405
+  trancoRank: 424
 - name: LinkedIn Articles
   url: https://linkedin.com
   category: content-syndication
@@ -408,8 +548,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -418,16 +560,24 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   geoScore: 98
   geoTier: high
   geoSignals:
@@ -442,13 +592,13 @@
 - name: LogRocket Blog
   url: https://blog.logrocket.com
   category: content-syndication
-  sampleProfile: ""
+  sampleProfile: https://blog.logrocket.com/author/idorenyinudoh/
   dr: 48
   linkType: dofollow
   effort: low
   description: Frontend monitoring blog accepting posts.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -458,8 +608,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -468,11 +620,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -504,8 +664,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: blocked
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -514,16 +676,24 @@
     metaExternalAgent: blocked
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: blocked
   indexable: false
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   geoScore: 70
   geoTier: medium
   geoSignals:
@@ -538,52 +708,62 @@
 - name: Newsbreak
   url: https://www.newsbreak.com
   category: content-syndication
-  sampleProfile: ""
+  sampleProfile: https://www.newsbreak.com/m/the-us-sun-513995
   dr: 51
   linkType: dofollow
   effort: low
   description: Local news content platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
-    oaiSearchBot: allowed
-    gptBot: allowed
-    chatgptUser: allowed
+    oaiSearchBot: blocked
+    gptBot: blocked
+    chatgptUser: blocked
     oaiAdsBot: allowed
-    claudeBot: allowed
-    claudeSearchBot: allowed
-    claudeUser: allowed
-    googleExtended: allowed
-    googleCloudVertexBot: allowed
+    claudeBot: blocked
+    claudeSearchBot: blocked
+    claudeUser: blocked
+    googleExtended: blocked
+    googleOther: allowed
+    googleCloudVertexBot: blocked
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
-    perplexityBot: allowed
-    perplexityUser: allowed
+    perplexityBot: blocked
+    perplexityUser: blocked
     applebot: allowed
-    applebotExtended: allowed
-    metaExternalAgent: allowed
+    applebotExtended: blocked
+    metaExternalAgent: blocked
     metaWebindexer: allowed
     metaExternalFetcher: allowed
-    amazonbot: allowed
+    metaExternalAds: allowed
+    amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
-    mistralaiUser: allowed
-    duckAssistBot: allowed
-    ccBot: allowed
+    mistralaiUser: blocked
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
+    duckAssistBot: blocked
+    youBot: blocked
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: allowed
+    ccBot: blocked
     bytespider: blocked
   indexable: true
   profileLinkDofollow: null
-  aiCrawled: true
-  geoScore: 83
-  geoTier: high
+  aiCrawled: false
+  geoScore: 53
+  geoTier: medium
   geoSignals:
-    crawlAccessScore: 30
+    crawlAccessScore: 0
     indexabilityScore: 10
     popularityScore: 18
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 2738
+  trancoRank: 2744
 - name: Notion
   url: https://www.notion.com
   category: content-syndication
@@ -593,7 +773,7 @@
   effort: low
   description: Published Notion pages.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -603,8 +783,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -613,11 +795,19 @@
     metaExternalAgent: blocked
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: blocked
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -642,7 +832,7 @@
   effort: medium
   description: Q&A platform with content spaces.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -652,8 +842,10 @@
     claudeSearchBot: blocked
     claudeUser: blocked
     googleExtended: allowed
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: blocked
     perplexityBot: blocked
     perplexityUser: blocked
@@ -662,11 +854,19 @@
     metaExternalAgent: blocked
     metaWebindexer: blocked
     metaExternalFetcher: blocked
+    metaExternalAds: blocked
     amazonbot: allowed
     amznSearchBot: blocked
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: blocked
+    diffbot: blocked
+    diffbotUser: blocked
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: false
@@ -691,18 +891,20 @@
   effort: medium
   description: Document sharing platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
     chatgptUser: allowed
     oaiAdsBot: allowed
-    claudeBot: allowed
+    claudeBot: blocked
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -711,20 +913,28 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
-    ccBot: allowed
-    bytespider: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: blocked
+    ccBot: blocked
+    bytespider: blocked
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 85
+  geoScore: 81
   geoTier: high
   geoSignals:
-    crawlAccessScore: 30
+    crawlAccessScore: 26
     indexabilityScore: 10
     popularityScore: 19
     queryFitScore: 12
@@ -740,7 +950,7 @@
   effort: medium
   description: Web dev articles platform.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -750,8 +960,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -760,11 +972,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: allowed
   indexable: false
@@ -783,24 +1003,26 @@
 - name: SlideShare
   url: https://www.slideshare.net
   category: content-syndication
-  sampleProfile: ""
+  sampleProfile: https://www.slideshare.net/slideshow/lecture-7-fastapi_file_uploads-pptx-pdf/289669564
   dr: 68
-  linkType: mixed
-  effort: medium
+  linkType: dofollow
+  effort: low
   description: Presentation sharing platform.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
     chatgptUser: allowed
     oaiAdsBot: allowed
-    claudeBot: allowed
+    claudeBot: blocked
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -809,36 +1031,44 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
-    ccBot: allowed
-    bytespider: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: blocked
+    ccBot: blocked
+    bytespider: blocked
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 85
+  geoScore: 82
   geoTier: high
   geoSignals:
-    crawlAccessScore: 30
+    crawlAccessScore: 26
     indexabilityScore: 10
     popularityScore: 19
     queryFitScore: 12
     authorityScore: 10
-    linkValueScore: 4
-  trancoRank: 602
+    linkValueScore: 5
+  trancoRank: 609
 - name: Smashing Magazine
   url: https://www.smashingmagazine.com
   category: content-syndication
-  sampleProfile: ""
+  sampleProfile: https://www.smashingmagazine.com/author/vitaly-friedman/
   dr: 60
   linkType: dofollow
   effort: low
   description: Web dev publication accepting articles.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -848,8 +1078,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -858,26 +1090,93 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
+    ccBot: allowed
+    bytespider: allowed
+  indexable: null
+  profileLinkDofollow: null
+  aiCrawled: true
+  geoScore: 78
+  geoTier: high
+  geoSignals:
+    crawlAccessScore: 30
+    indexabilityScore: 4
+    popularityScore: 17
+    queryFitScore: 12
+    authorityScore: 10
+    linkValueScore: 5
+  trancoRank: 5981
+- name: Speaker Deck
+  url: https://speakerdeck.com
+  category: content-syndication
+  sampleProfile: https://speakerdeck.com/chriscoyier
+  dr: null
+  trancoRank: 9260
+  linkType: dofollow
+  effort: low
+  description: Free presentation and talk slide hosting with public speaker profile pages.
+  verified: true
+  lastVerified: 2026-12-24
+  aiAccess:
+    oaiSearchBot: allowed
+    gptBot: allowed
+    chatgptUser: allowed
+    oaiAdsBot: allowed
+    claudeBot: allowed
+    claudeSearchBot: allowed
+    claudeUser: allowed
+    googleExtended: allowed
+    googleOther: allowed
+    googleCloudVertexBot: allowed
+    googleAgent: allowed
+    googleGeminiNotebook: allowed
+    bingbot: allowed
+    perplexityBot: allowed
+    perplexityUser: allowed
+    applebot: allowed
+    applebotExtended: allowed
+    metaExternalAgent: allowed
+    metaWebindexer: allowed
+    metaExternalFetcher: allowed
+    metaExternalAds: allowed
+    amazonbot: allowed
+    amznSearchBot: allowed
+    amznUser: allowed
+    mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
+    duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
   profileLinkDofollow: null
-  aiCrawled: true
-  geoScore: 84
-  geoTier: high
   geoSignals:
     crawlAccessScore: 30
     indexabilityScore: 10
     popularityScore: 17
     queryFitScore: 12
-    authorityScore: 10
+    authorityScore: 0
     linkValueScore: 5
-  trancoRank: 5879
+  geoScore: 74
+  geoTier: medium
+  aiCrawled: true
 - name: Substack
   url: https://substack.com
   category: content-syndication
@@ -895,8 +1194,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -905,16 +1206,24 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   geoScore: 88
   geoTier: high
   geoSignals:
@@ -935,7 +1244,7 @@
   effort: medium
   description: Instant publishing by Telegram.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -945,8 +1254,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -955,11 +1266,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -992,8 +1311,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -1002,16 +1323,24 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   geoScore: 66
   geoTier: medium
   geoSignals:
@@ -1075,13 +1404,13 @@
 - name: Vocal.media
   url: https://vocal.media
   category: content-syndication
-  sampleProfile: ""
+  sampleProfile: https://vocal.media/authors/vocal-team
   dr: 54
   linkType: dofollow
   effort: low
   description: General content platform with payouts.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1091,8 +1420,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -1101,11 +1432,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -1120,7 +1459,7 @@
     queryFitScore: 12
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 15471
+  trancoRank: 15658
 - name: WordPress.com
   url: https://wordpress.com
   category: content-syndication
@@ -1130,7 +1469,7 @@
   effort: low
   description: Hosted WordPress blogs.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1140,8 +1479,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -1150,11 +1491,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true

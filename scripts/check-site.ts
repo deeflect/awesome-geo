@@ -1,8 +1,9 @@
 #!/usr/bin/env tsx
+import { pathToFileURL } from 'node:url';
 import { Command } from 'commander';
 import * as cheerio from 'cheerio';
 import robotsParser from 'robots-parser';
-import { AI_BOTS, AiBotKey, AccessState, LinkType, rateLimitedFetch } from './lib.js';
+import { AI_BOTS, AiBotKey, AccessState, LinkType, assertPublicHttpUrl, rateLimitedFetch } from './lib.js';
 
 type CheckResult = {
   siteUrl: string;
@@ -49,9 +50,65 @@ type CheckResult = {
 type Fetcher = (input: string | URL, init?: RequestInit) => Promise<Response>;
 type AiAccessMap = Record<AiBotKey, AccessState>;
 
+const MAX_RESPONSE_BYTES = 2 * 1024 * 1024;
+const MAX_REDIRECTS = 5;
+
+async function fetchPublicWithRedirects(
+  input: string | URL,
+  fetcher: Fetcher,
+  init?: RequestInit
+): Promise<{ response: Response; finalUrl: string }> {
+  let currentUrl = assertPublicHttpUrl(input).href;
+  for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
+    const response = await fetcher(currentUrl, { ...init, redirect: 'manual' });
+    if (response.status >= 300 && response.status < 400) {
+      const location = response.headers.get('location');
+      if (!location) return { response, finalUrl: currentUrl };
+      if (hop === MAX_REDIRECTS) throw new Error('too many redirects');
+      currentUrl = assertPublicHttpUrl(new URL(location, currentUrl)).href;
+      continue;
+    }
+    return { response, finalUrl: response.url ? assertPublicHttpUrl(response.url).href : currentUrl };
+  }
+  throw new Error('too many redirects');
+}
+
+export function parseRobotsAiAccess(robotsUrl: string, targetUrl: string, body: string): AiAccessMap {
+  const aiAccess = {} as AiAccessMap;
+  const parsed = (robotsParser as unknown as (url: string, robotstxt: string) => { isAllowed(url: string, ua?: string): boolean | undefined })(robotsUrl, body);
+  for (const bot of AI_BOTS) {
+    const allowed = parsed.isAllowed(targetUrl, bot.ua);
+    aiAccess[bot.key] = allowed == null ? 'unknown' : allowed ? 'allowed' : 'blocked';
+  }
+  return aiAccess;
+}
+
+async function readBoundedText(res: Response, maxBytes = MAX_RESPONSE_BYTES): Promise<string> {
+  const lengthHeader = Number(res.headers.get('content-length'));
+  if (Number.isFinite(lengthHeader) && lengthHeader > maxBytes) {
+    throw new Error(`response exceeds ${maxBytes} bytes`);
+  }
+  if (!res.body) return res.text();
+  const reader = res.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    total += value.byteLength;
+    if (total > maxBytes) {
+      await reader.cancel();
+      throw new Error(`response exceeds ${maxBytes} bytes`);
+    }
+    chunks.push(value);
+  }
+  return Buffer.concat(chunks).toString('utf8');
+}
+
 async function fetchWithUserAgent(input: string | URL, init?: RequestInit): Promise<Response> {
   return fetch(input, {
     ...init,
+    signal: init?.signal ?? AbortSignal.timeout(10_000),
     headers: {
       'user-agent': 'awesome-geo-verifier/1.0 (+https://github.com/deeflect/awesome-geo)',
       ...(init?.headers || {})
@@ -61,12 +118,13 @@ async function fetchWithUserAgent(input: string | URL, init?: RequestInit): Prom
 
 async function fetchRobotsCheckWithFetcher(siteUrl: string, targetUrl: string, fetcher: Fetcher) {
   const robotsTarget = targetUrl || siteUrl;
-  const url = new URL(robotsTarget);
-  const robotsUrl = `${url.origin}/robots.txt`;
   const aiAccess = {} as AiAccessMap;
+  let robotsUrl = '';
 
   try {
-    const res = await fetcher(robotsUrl, { signal: AbortSignal.timeout(10_000) });
+    const url = assertPublicHttpUrl(robotsTarget);
+    robotsUrl = `${url.origin}/robots.txt`;
+    const { response: res } = await fetchPublicWithRedirects(robotsUrl, fetcher, { signal: AbortSignal.timeout(10_000) });
     if (res.status === 404 || res.status === 410) {
       for (const bot of AI_BOTS) {
         aiAccess[bot.key] = 'allowed';
@@ -76,14 +134,8 @@ async function fetchRobotsCheckWithFetcher(siteUrl: string, targetUrl: string, f
 
     if (!res.ok) throw new Error(`robots.txt status ${res.status}`);
 
-    const body = await res.text();
-    const parsed = (robotsParser as unknown as (url: string, robotstxt: string) => { isAllowed(url: string, ua?: string): boolean | undefined })(robotsUrl, body);
-    for (const bot of AI_BOTS) {
-      const allowed = parsed.isAllowed(targetUrl, bot.ua);
-      aiAccess[bot.key] = allowed === null ? 'unknown' : allowed ? 'allowed' : 'blocked';
-    }
-
-    return { robotsUrl, fetched: true, aiAccess };
+    const body = await readBoundedText(res);
+    return { robotsUrl, fetched: true, aiAccess: parseRobotsAiAccess(robotsUrl, robotsTarget, body) };
   } catch (error: any) {
     for (const bot of AI_BOTS) aiAccess[bot.key] = 'unknown';
     return { robotsUrl, fetched: false, aiAccess, error: error?.message || 'Unknown robots.txt error' };
@@ -116,7 +168,9 @@ async function fetchProfileChecks(sampleProfile: string): Promise<Pick<CheckResu
   };
 
   try {
-    const res = await rateLimitedFetch(sampleProfile, { signal: AbortSignal.timeout(10_000) });
+    const { response: res, finalUrl } = await fetchPublicWithRedirects(sampleProfile, rateLimitedFetch, {
+      signal: AbortSignal.timeout(10_000)
+    });
     indexability.statusCode = res.status;
     indexability.statusOk = res.ok;
     indexability.xRobotsTag = res.headers.get('x-robots-tag');
@@ -131,10 +185,11 @@ async function fetchProfileChecks(sampleProfile: string): Promise<Pick<CheckResu
       throw new Error(`profile response is ${contentType}`);
     }
 
-    const html = await res.text();
+    const html = await readBoundedText(res);
     if (!html.trim()) throw new Error('empty profile response');
     const $ = cheerio.load(html);
-    const base = new URL(res.url || sampleProfile);
+    const base = new URL(finalUrl || sampleProfile);
+    const baseHost = base.hostname.replace(/^www\./i, '').toLowerCase();
 
     $('a[href]').each((_, el) => {
       const href = $(el).attr('href');
@@ -146,7 +201,7 @@ async function fetchProfileChecks(sampleProfile: string): Promise<Pick<CheckResu
         return;
       }
       if (!['http:', 'https:'].includes(absolute.protocol)) return;
-      if (absolute.hostname === base.hostname) return;
+      if (absolute.hostname.replace(/^www\./i, '').toLowerCase() === baseHost) return;
 
       links.outboundLinksFound++;
       const rel = ($(el).attr('rel') || '').toLowerCase();
@@ -160,9 +215,15 @@ async function fetchProfileChecks(sampleProfile: string): Promise<Pick<CheckResu
 
     if (links.outboundLinksFound === 1) links.profileLinkDofollow = links.dofollowLinks === 1;
 
-    indexability.metaRobots = $('meta[name="robots"]').attr('content') || null;
+    const metaRobotsValues = $('meta[name]')
+      .filter((_, el) => ($(el).attr('name') || '').trim().toLowerCase() === 'robots')
+      .map((_, el) => $(el).attr('content') || '')
+      .get()
+      .map((v) => v.trim())
+      .filter(Boolean);
+    indexability.metaRobots = metaRobotsValues.length ? metaRobotsValues.join(', ') : null;
     indexability.noindexDetected = [indexability.xRobotsTag, indexability.metaRobots]
-      .some((value) => value?.toLowerCase().includes('noindex'));
+      .some((value) => Boolean(value && /\b(noindex|none)\b/i.test(value)));
     indexability.indexable = !indexability.noindexDetected;
   } catch (error: any) {
     links.error = error?.message || 'Unknown profile check error';
@@ -173,7 +234,18 @@ async function fetchProfileChecks(sampleProfile: string): Promise<Pick<CheckResu
 }
 
 export async function fetchAuthority(siteUrl: string) {
-  const domain = new URL(siteUrl).hostname.replace(/^www\./, '');
+  let domain: string;
+  try {
+    domain = assertPublicHttpUrl(siteUrl).hostname.replace(/^www\./, '');
+  } catch (error: any) {
+    const msg = error?.message || 'Invalid URL';
+    return {
+      domain: '',
+      openPageRank: { score: null, rank: null, error: msg },
+      tranco: { rank: null, error: msg },
+      dr: null
+    };
+  }
 
   let openPageRankScore: number | null = null;
   let openPageRankRank: string | null = null;
@@ -244,7 +316,7 @@ program
   .requiredOption('--sample-profile <url>', 'Sample profile URL')
   .option('--pretty', 'Pretty-print JSON output', true);
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   program.parse(process.argv);
   const opts = program.opts();
   runSiteChecks(opts.url, opts.sampleProfile)

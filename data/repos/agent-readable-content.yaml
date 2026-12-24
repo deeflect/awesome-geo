@@ -22,31 +22,31 @@
   type: tool
   maintained: true
   license: BSD-2-Clause
-  pushedAt: 2026-12-15
+  pushedAt: 2026-12-24
 
 - name: WebMCP Tools (GoogleChromeLabs)
   repo: GoogleChromeLabs/webmcp-tools
   url: https://github.com/GoogleChromeLabs/webmcp-tools
   category: agent-readable-content
   description: Official Chrome Labs developer utilities and demos for exposing page tools to in-browser AI agents with WebMCP.
-  stars: 834
+  stars: 847
   language: TypeScript
   type: tool
   maintained: true
   license: Apache-2.0
-  pushedAt: 2026-12-15
+  pushedAt: 2026-12-21
 
 - name: Awesome WebMCP Sites
   repo: LF3551/awesome-webmcp-sites
   url: https://github.com/LF3551/awesome-webmcp-sites
   category: agent-readable-content
   description: Directory of live websites exposing tools to AI agents with WebMCP, verified in a real browser and re-checked automatically.
-  stars: 513
+  stars: 511
   language: CSS
   type: reference
   maintained: true
   license: MIT
-  pushedAt: 2026-12-16
+  pushedAt: 2026-12-23
 
 - name: Awesome WebMCP
   repo: webfuse-com/awesome-webmcp
@@ -59,3 +59,63 @@
   maintained: true
   license: null
   pushedAt: 2026-11-27
+
+- name: WebMCP Specification
+  repo: webmachinelearning/webmcp
+  url: https://github.com/webmachinelearning/webmcp
+  category: agent-readable-content
+  description: Official W3C Web Machine Learning Community Group specification for exposing browser page tools to AI agents via WebMCP.
+  stars: 5194
+  language: Bikeshed
+  type: standard
+  maintained: true
+  license: null
+  pushedAt: 2026-12-24
+
+- name: OpenGSO
+  repo: sherwinvishesh/OpenGSO
+  url: https://github.com/sherwinvishesh/OpenGSO
+  category: agent-readable-content
+  description: Framework-agnostic CLI that scores AI readability (0-100), generates Markdown twins plus robots.txt and llms.txt, and serves twins at the same URL.
+  stars: 365
+  language: JavaScript
+  type: tool
+  maintained: true
+  license: Apache-2.0
+  pushedAt: 2026-12-21
+
+- name: use-webmcp-tool
+  repo: GoogleChromeLabs/use-webmcp-tool
+  url: https://github.com/GoogleChromeLabs/use-webmcp-tool
+  category: agent-readable-content
+  description: Official Chrome Labs React hook that registers WebMCP tools on document.modelContext and ties their lifecycle to React components.
+  stars: 207
+  language: JavaScript
+  type: library
+  maintained: true
+  license: Apache-2.0
+  pushedAt: 2026-12-17
+
+- name: "@mcp-b Packages"
+  repo: WebMCP-org/npm-packages
+  url: https://github.com/WebMCP-org/npm-packages
+  category: agent-readable-content
+  description: TypeScript monorepo of MCP-B packages providing transport layers, React hooks, and browser bridge utilities for the WebMCP document.modelContext API.
+  stars: 112
+  language: TypeScript
+  type: library
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-23
+
+- name: markdown-for-agents
+  repo: KKonstantinov/markdown-for-agents
+  url: https://github.com/KKonstantinov/markdown-for-agents
+  category: agent-readable-content
+  description: "Single-dependency HTML-to-Markdown converter with content extraction and Accept: text/markdown middleware for Express, Fastify, Hono, Next.js, SvelteKit, and Web Standard servers."
+  stars: 37
+  language: TypeScript
+  type: library
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-22

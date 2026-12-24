@@ -4,58 +4,68 @@
 - name: Alignable
   url: https://www.alignable.com
   category: business-directories
-  sampleProfile: ""
+  sampleProfile: https://www.alignable.com/blog/authors/eric-groves
   dr: 47
   linkType: dofollow
   effort: low
   description: Small business networking.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
-    oaiSearchBot: blocked
+    oaiSearchBot: allowed
     gptBot: blocked
-    chatgptUser: blocked
+    chatgptUser: allowed
     oaiAdsBot: blocked
     claudeBot: blocked
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: allowed
-    perplexityBot: blocked
-    perplexityUser: blocked
+    perplexityBot: allowed
+    perplexityUser: allowed
     applebot: allowed
     applebotExtended: blocked
     metaExternalAgent: blocked
     metaWebindexer: blocked
     metaExternalFetcher: blocked
+    metaExternalAds: blocked
     amazonbot: blocked
     amznSearchBot: blocked
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: blocked
+    diffbot: blocked
+    diffbotUser: blocked
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: true
-  profileLinkDofollow: null
-  aiCrawled: false
-  geoScore: 54
+  profileLinkDofollow: true
+  aiCrawled: true
+  geoScore: 73
   geoTier: medium
   geoSignals:
-    crawlAccessScore: 0
+    crawlAccessScore: 19
     indexabilityScore: 10
     popularityScore: 15
     queryFitScore: 18
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 21187
+  trancoRank: 21620
 - name: AngelList / Wellfound
   url: https://wellfound.com
   category: business-directories
   dr: 50
-  linkType: dofollow
-  effort: low
+  linkType: mixed
+  effort: medium
   aiCrawled: true
   description: Startup ecosystem profiles.
   aiAccess:
@@ -67,8 +77,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -77,17 +89,25 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
-  geoScore: 88
+  lastVerified: 2026-12-24
+  geoScore: 87
   geoTier: high
   geoSignals:
     crawlAccessScore: 30
@@ -95,9 +115,9 @@
     popularityScore: 15
     queryFitScore: 20
     authorityScore: 8
-    linkValueScore: 5
-  trancoRank: 19824
-  sampleProfile: ""
+    linkValueScore: 4
+  trancoRank: 22174
+  sampleProfile: https://wellfound.com/company/openai
 - name: AppFutura
   url: https://www.appfutura.com
   category: business-directories
@@ -107,7 +127,7 @@
   effort: hard
   description: App development directory.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -117,8 +137,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -127,11 +149,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: false
@@ -156,7 +186,7 @@
   effort: low
   description: Apple Maps business listings.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -166,8 +196,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -176,11 +208,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -204,7 +244,7 @@
   effort: low
   description: Business accreditation directory.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -214,8 +254,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -224,11 +266,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -253,7 +303,7 @@
   effort: medium
   description: Bing business listings.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -263,8 +313,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -273,11 +325,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -296,13 +356,13 @@
 - name: BizSugar
   url: https://bizsugar.com
   category: business-directories
-  sampleProfile: ""
+  sampleProfile: https://bizsugar.com/startup-advice/how-to-get-a-liquor-license/
   dr: 42
-  linkType: dofollow
-  effort: low
+  linkType: mixed
+  effort: medium
   description: Small business content sharing.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -312,8 +372,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -322,17 +384,25 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
   profileLinkDofollow: null
   aiCrawled: true
-  geoScore: 74
+  geoScore: 73
   geoTier: medium
   geoSignals:
     crawlAccessScore: 30
@@ -340,8 +410,8 @@
     popularityScore: 5
     queryFitScore: 18
     authorityScore: 6
-    linkValueScore: 5
-  trancoRank: 320173
+    linkValueScore: 4
+  trancoRank: 328467
 - name: Capterra
   url: https://www.capterra.com
   category: business-directories
@@ -351,7 +421,7 @@
   effort: medium
   description: Software comparison directory.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -361,8 +431,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -371,11 +443,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: blocked
   indexable: false
@@ -469,8 +549,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -479,16 +561,24 @@
     metaExternalAgent: blocked
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   geoScore: 78
   geoTier: high
   geoSignals:
@@ -509,7 +599,7 @@
   effort: medium
   description: Agency directory for design/dev.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -519,8 +609,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -529,11 +621,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: blocked
   indexable: false
@@ -566,8 +666,10 @@
     claudeSearchBot: blocked
     claudeUser: blocked
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -576,16 +678,24 @@
     metaExternalAgent: blocked
     metaWebindexer: blocked
     metaExternalFetcher: blocked
+    metaExternalAds: blocked
     amazonbot: blocked
     amznSearchBot: blocked
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: blocked
+    diffbot: blocked
+    diffbotUser: blocked
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: false
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   geoScore: 63
   geoTier: medium
   geoSignals:
@@ -606,7 +716,7 @@
   effort: low
   description: Location-based business listings.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -616,8 +726,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -626,11 +738,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -655,7 +775,7 @@
   effort: medium
   description: Software review platform.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -665,8 +785,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -675,11 +797,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: blocked
   indexable: false
@@ -704,7 +834,7 @@
   effort: medium
   description: Company reviews and salaries.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -714,8 +844,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -724,11 +856,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: blocked
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: blocked
+    kagibot: allowed
+    diffbot: blocked
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: blocked
   indexable: false
@@ -761,8 +901,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -771,16 +913,24 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: false
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   geoScore: 72
   geoTier: medium
   geoSignals:
@@ -809,8 +959,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -819,16 +971,24 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   geoScore: 76
   geoTier: high
   geoSignals:
@@ -847,7 +1007,7 @@
   effort: medium
   description: International business directory.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -857,8 +1017,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -867,11 +1029,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: false
@@ -904,8 +1074,10 @@
     claudeSearchBot: allowed
     claudeUser: blocked
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: allowed
     perplexityBot: blocked
     perplexityUser: blocked
@@ -914,16 +1086,24 @@
     metaExternalAgent: blocked
     metaWebindexer: blocked
     metaExternalFetcher: blocked
+    metaExternalAds: blocked
     amazonbot: blocked
     amznSearchBot: blocked
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: blocked
+    diffbot: blocked
+    diffbotUser: blocked
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   geoScore: 81
   geoTier: high
   geoSignals:
@@ -944,7 +1124,7 @@
   effort: medium
   description: Small business directory.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -954,8 +1134,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -964,11 +1146,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: blocked
     bytespider: allowed
   indexable: false
@@ -1001,8 +1191,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -1011,16 +1203,24 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: false
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   geoScore: 79
   geoTier: high
   geoSignals:
@@ -1043,7 +1243,7 @@
   description: Independent software alternatives directory with product profiles
     and category comparisons.
   verified: true
-  lastVerified: 2026-12-16
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1053,8 +1253,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -1063,11 +1265,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -1091,7 +1301,7 @@
   effort: medium
   description: Agency matching platform.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1101,8 +1311,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -1111,11 +1323,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: false
@@ -1140,7 +1360,7 @@
   effort: medium
   description: Developer company directory.
   verified: true
-  lastVerified: 2026-12-15
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1150,8 +1370,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: allowed
     googleCloudVertexBot: allowed
     googleAgent: allowed
+    googleGeminiNotebook: allowed
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: allowed
@@ -1160,11 +1382,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: allowed
     amazonbot: allowed
     amznSearchBot: allowed
     amznUser: allowed
     mistralaiUser: allowed
+    mistralaiIndex: allowed
+    mistralaiTraining: allowed
     duckAssistBot: allowed
+    youBot: allowed
+    kagibot: allowed
+    diffbot: allowed
+    diffbotUser: allowed
+    ai2Bot: allowed
     ccBot: allowed
     bytespider: allowed
   indexable: true
@@ -1189,7 +1419,7 @@
   effort: medium
   description: Consumer review platform.
   verified: true
-  lastVerified: 2026-11-11
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1199,8 +1429,10 @@
     claudeSearchBot: allowed
     claudeUser: allowed
     googleExtended: allowed
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: allowed
     perplexityBot: allowed
     perplexityUser: blocked
@@ -1209,11 +1441,19 @@
     metaExternalAgent: allowed
     metaWebindexer: allowed
     metaExternalFetcher: allowed
+    metaExternalAds: blocked
     amazonbot: blocked
     amznSearchBot: blocked
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: blocked
+    diffbot: blocked
+    diffbotUser: blocked
+    ai2Bot: blocked
     ccBot: allowed
     bytespider: blocked
   indexable: false
@@ -1287,7 +1527,7 @@
   effort: medium
   description: Local business reviews.
   verified: true
-  lastVerified: 2026-12-07
+  lastVerified: 2026-12-24
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -1297,8 +1537,10 @@
     claudeSearchBot: blocked
     claudeUser: blocked
     googleExtended: blocked
+    googleOther: blocked
     googleCloudVertexBot: blocked
     googleAgent: blocked
+    googleGeminiNotebook: blocked
     bingbot: allowed
     perplexityBot: blocked
     perplexityUser: blocked
@@ -1307,11 +1549,19 @@
     metaExternalAgent: blocked
     metaWebindexer: blocked
     metaExternalFetcher: blocked
+    metaExternalAds: blocked
     amazonbot: blocked
     amznSearchBot: blocked
     amznUser: blocked
     mistralaiUser: blocked
+    mistralaiIndex: blocked
+    mistralaiTraining: blocked
     duckAssistBot: blocked
+    youBot: blocked
+    kagibot: blocked
+    diffbot: blocked
+    diffbotUser: blocked
+    ai2Bot: blocked
     ccBot: blocked
     bytespider: blocked
   indexable: true

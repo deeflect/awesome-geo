@@ -1,5 +1,5 @@
 #!/usr/bin/env tsx
-import { AI_BOTS, formatAiAccessLabel, readSitesFile, readReposFile } from './lib.js';
+import { AI_BOTS, formatAiAccessLabel, readSitesFile, readReposFile, summarizeAiAccess } from './lib.js';
 
 const { categories, sites } = await readSitesFile();
 const { categories: repoCategories, repos } = await readReposFile();
@@ -20,27 +20,14 @@ for (const [, list] of grouped) {
   list.sort((a: any, b: any) => (b.dr ?? 0) - (a.dr ?? 0));
 }
 
-// Category order for the README
-const categoryOrder = [
-  'developer-profiles',
-  'business-directories',
-  'content-syndication',
-  'community-platforms',
-  'social-profiles',
-  'knowledge-bases',
-  'design-portfolios',
-  'niche-directories',
-  'social-bookmarking',
-];
+// Category order for the README (derived from data/categories.yaml)
+const categoryOrder = categories.map((c: any) => c.id);
 
 const totalSites = sites.length;
 const verifiedCount = sites.filter((s: any) => s.verified).length;
 const sampleProfileCount = sites.filter((s: any) => Boolean(s.sampleProfile)).length;
 const rootFallbackCount = totalSites - sampleProfileCount;
-const aiOpenCount = sites.filter((s: any) => {
-  if (!s.aiAccess) return false;
-  return ['oaiSearchBot', 'gptBot', 'claudeBot', 'perplexityBot', 'googleExtended'].some((b) => s.aiAccess[b] === 'allowed');
-}).length;
+const aiOpenCount = sites.filter((s: any) => summarizeAiAccess(s.aiAccess).allowed > 0).length;
 const highCount = sites.filter((s: any) => s.geoTier === 'high').length;
 const medCount = sites.filter((s: any) => s.geoTier === 'medium').length;
 const lowCount = sites.filter((s: any) => s.geoTier === 'low').length;
@@ -248,12 +235,12 @@ md += `---
 
 | Standard | What it does | Adoption |
 |----------|-------------|----------|
-| [llms.txt](https://llmstxt.org) | Markdown summary that helps agents and users find AI-readable site context. [v2 of the proposal](https://llmstxt.org/changes.html) (September 2026) adds \`rel="alternate"\` / \`rel="describedby"\` link relations and path-scoped files | Proposal; Chrome Lighthouse [audits it](https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt); little evidence AI engines fetch it |
+| [llms.txt](https://llmstxt.org) | Markdown summary that helps agents and users find AI-readable site context. [v2 (August 2026) and v2.1 (November 2026)](https://llmstxt.org/changes.html) add \`rel="alternate"\` / \`rel="describedby"\` link relations, path-scoped files, relative URLs with \`Base URL:\`, and drop the \`Optional\` section convention | Proposal; Chrome Lighthouse [audits it](https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt); little evidence AI engines fetch it |
 | [llms-full.txt](https://llmstxt.org) | Expanded markdown content for deeper manual or agent ingestion | Emerging |
 | robots.txt AI rules | Control which AI bots can crawl | Standard |
 | [Content Signals](https://contentsignals.org) | robots.txt \`Content-Signal\` line stating preferences for \`search\`, \`ai-input\`, and \`ai-train\` | Cloudflare proposal |
-| [RSL](https://rslstandard.org/rsl) | Machine-readable licensing and payment terms for AI use of content | RSL 1.0 published December 2025 |
-| [WebMCP](https://github.com/webmachinelearning/webmcp) | Lets a page expose tools that in-browser AI agents can call | W3C Community Group draft; Chrome origin trial |
+| [RSL](https://rslstandard.org/rsl) | Machine-readable licensing and payment terms for AI use of content | RSL 1.0 finalized December 10, 2025; [1,500+ supporting organizations](https://rslstandard.org/about) |
+| [WebMCP](https://github.com/webmachinelearning/webmcp) | Lets a page expose tools (\`document.modelContext\`) that in-browser AI agents can call | W3C Community Group draft; [Chrome 149+ origin trial](https://developer.chrome.com/docs/ai/webmcp) |
 
 ### Optimization Guides
 
@@ -285,12 +272,28 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 
 - [Google: Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide): Google's best practices for AI Overviews and AI Mode
 - [Google: Search Console generative AI performance reports](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports): impressions in AI Overviews, AI Mode and Discover; rolled out to all websites on August 31, 2026
+- [Google: Deeper insights into Search generative AI and property group performance](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights): December 1, 2026 update adding AI query groups, impression share, AI clicks and CTR for Search and Discover, and generative AI reporting for platform properties (YouTube, Instagram, TikTok, X)
+- [Google: Generative AI performance data in the Search Console API](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms): December 9, 2026 release adding \`scope=generativeAi\` to the Search Analytics API for programmatic clicks, impressions, and CTR
+- [Google: How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation): December 1, 2026 guidance on conversational AI Overviews and AI Mode queries (noting the average AI Mode search is triple the length of a traditional Search query)
 - [Google: Search generative AI control](https://support.google.com/webmasters/answer/16908024): Search Console setting for a site's inclusion in AI Overviews, AI Mode and Discover generative AI features
-- [Bing: AI Performance in Bing Webmaster Tools](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview): citations in Microsoft Copilot, Bing AI summaries and select partners (public preview, February 2026)
+- [Bing: AI Performance in Bing Webmaster Tools](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/): citations in Microsoft Copilot, Bing AI summaries and select partners (public preview, February 2026)
+- [Bing: Topics Portfolio (Beta) in AI Performance](https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/): October 13, 2026 beta tab inside Bing Webmaster Tools AI Performance clustering grounding queries into thematic topics with Topic Size and opportunity gaps
+- [OpenAI: Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots): canonical crawler documentation covering \`OAI-SearchBot\`, \`GPTBot\`, and \`ChatGPT-User\`
+- [OpenAI: ChatGPT Business Hub](https://chatgpt.com/business-hub/): official portal for businesses to claim and manage profiles inside ChatGPT
+- [Perplexity: Perplexity Crawlers](https://docs.perplexity.ai/docs/resources/perplexity-crawlers): official documentation for \`PerplexityBot\` and \`Perplexity-User\`
 - [IndexNow documentation](https://www.indexnow.org/documentation): notify participating search engines of added, updated or deleted URLs, up to 10,000 per request
+- [Cloudflare: Markdown for Agents](https://blog.cloudflare.com/markdown-for-agents/) ([docs](https://developers.cloudflare.com/fundamentals/reference/markdown-for-agents/)): edge HTML-to-Markdown conversion via \`Accept: text/markdown\` (Cloudflare's blog post dropped from 16,180 HTML tokens to 3,150 Markdown tokens, an 80% reduction)
+- [Cloudflare: Search for Agents](https://blog.cloudflare.com/search-for-agents/) ([docs](https://developers.cloudflare.com/ai-search/how-to/search-for-agents/)): November 25, 2026 toggle indexing a site with AI Search and exposing \`/.well-known/search?q={query}\` returning Markdown for AI agents
 - [Cloudflare: What is Pay Per Crawl?](https://developers.cloudflare.com/ai-crawl-control/features/pay-per-crawl/what-is-pay-per-crawl/): set a price for AI crawler access, answered with HTTP 402 when no payment is sent (closed beta)
+- [Chrome: WebMCP documentation](https://developer.chrome.com/docs/ai/webmcp) ([updates](https://developer.chrome.com/docs/ai/webmcp/updates)): origin trial from Chrome 149; Imperative (\`document.modelContext\`) and Declarative APIs, with \`waitForToolsUntil(promise)\` added in Chrome 160
+- [Chrome Lighthouse: Agentic Browsing scoring](https://developer.chrome.com/docs/lighthouse/agentic-browsing/scoring): experimental Lighthouse category (Chrome 150+) using pass/fail checks and a fractional score rather than 0–100
 
 ### Free Hosted Tools (not open source)
+
+- [Cloudflare Is It Agent Ready?](https://isitagentready.com/): free, no-signup Cloudflare scanner checking how ready a site is for AI agents, including robots.txt, Content Signals, Markdown negotiation, Web Bot Auth, MCP/A2A discovery, and fix recommendations
+- [Cloudflare Radar AI Insights](https://radar.cloudflare.com/ai-insights): free public telemetry from Cloudflare's network on AI bot activity, models, services, and adoption of AI crawling and agent standards
+- [Semrush Free AI Visibility Checker](https://www.semrush.com/free-tools/ai-search-visibility-checker/): free check of how often ChatGPT, Gemini and Google AI mention and cite a brand; limited daily checks, full tracking is paid
+- [Mangools AI Search Grader](https://mangools.com/ai-search-grader): free snapshot grading a brand's visibility across ChatGPT and major AI engines; ongoing tracking via AI Search Watcher is freemium/paid
 
 - [Anseo AI Crawler Checker](https://anseo.cc/ai-crawler-checker): free, no-signup check of whether a site's robots.txt lets ChatGPT search, Google's AI, Bing and Copilot, Gemini and other AI crawlers read it, and whether it has an llms.txt file; reads only /robots.txt and /llms.txt
 - [Ahrefs AI Visibility Checker](https://ahrefs.com/ai-visibility-checker): one-time snapshot of brand mentions in ChatGPT, Gemini, Perplexity, Copilot, AI Overviews and AI Mode; no signup, top 5 results per section
@@ -334,7 +337,7 @@ ${AI_BOTS.map((b) => `| ${b.docsUrl ? `[${b.company}](${b.docsUrl})` : b.company
 | [Role-Augmented Intent-Driven G-SEO](https://arxiv.org/abs/2508.11158) | 2025 | Extends GEO-BENCH with intent modeling across informational roles; introduces G-Eval 2.0 |
 | [E-GEO: GEO for E-Commerce](https://arxiv.org/abs/2511.20867) | 2025 (NeurIPS 2026 E&D) | First e-commerce GEO benchmark — 7,000+ consumer product queries with rich intent and constraints |
 | [SAGEO Arena](https://arxiv.org/abs/2602.12187) | 2026 (KDD) | Realistic search-augmented GEO evaluation across retrieval, reranking, generation, and structured web-document signals |
-| [Diagnosing and Repairing Citation Failures in GEO](https://arxiv.org/abs/2603.09296) | 2026 | Introduces citation failure modes and AgentGEO, a targeted repair system that improves citation rates with limited content edits |
+| [Diagnosing and Repairing Citation Failures in GEO](https://arxiv.org/abs/2603.09296) | 2026 (NeurIPS) | Introduces citation failure modes and AgentGEO, a targeted repair system that improves citation rates with limited content edits |
 | [AgenticGEO](https://arxiv.org/abs/2603.20213) | 2026 | Self-evolving agentic GEO system for content-conditioned optimization under black-box generative engines |
 | [From Citation Selection to Citation Absorption](https://arxiv.org/abs/2604.25707) | 2026 | Separates citation selection from answer-level absorption across ChatGPT, Google, Gemini, and Perplexity citation data |
 | [MAGEO](https://arxiv.org/abs/2604.19516) | 2026 (ACL Findings) | Multi-agent GEO framework that learns reusable, engine-specific optimization strategies with fidelity-aware evaluation |
@@ -343,7 +346,7 @@ ${AI_BOTS.map((b) => `| ${b.docsUrl ? `[${b.company}](${b.docsUrl})` : b.company
 | [The Impact of AI Search on the Online Content Ecosystem](https://arxiv.org/abs/2605.16428) | 2026 | Studies how Google AI Overviews changed activity on Reddit communities |
 | [Critical Survey of GEO (2023–2026)](https://arxiv.org/abs/2607.14035) | 2026 | Reviews 45 studies; topical relevance and context position are the most reproducible levers, and the foundational paper's gains hold only when a source is already in the model's context |
 | [What Drives AI Citations?](https://arxiv.org/abs/2610.15033) | 2026 | 158,099 answers with 468,037 citations: the engine's own retrieval explains far more variation than page properties (32% vs. 2.8%) |
-| [Understanding ChatGPT Citations](https://arxiv.org/abs/2610.15382) | 2026 | Traces query rewriting, retrieval, and citation across ChatGPT 5.2–5.5 settings; pages retrieved more often are cited more often |
+| [Understanding ChatGPT Citations](https://arxiv.org/abs/2610.15382) | 2026 (WSDM 2027) | Traces query rewriting, retrieval, and citation across ChatGPT 5.2–5.5 settings; pages retrieved more often are cited more often |
 | [LIVE-GEO](https://arxiv.org/abs/2611.01126) | 2026 | Tests five GEO strategies on live webpages across ChatGPT, Gemini, and Grok; engines agreed on the top product for only 48.8–66.3% of brands |
 | [From Public Posts to AI-Search Citations](https://arxiv.org/abs/2610.11932) | 2026 (NDSS 2027) | Audits 17,211 citations across 10 AI search platforms; top 20 domains capture 20.5–70.8% of citations, and a fictional concept posted on ordinary public platforms was cited by 8 of 10 engines within 7 days |
 | [GEOHunter](https://arxiv.org/abs/2611.26564) | 2026 | Maps a paid GEO promotion network across three Chinese UGC platforms, uncovering 1,985 accounts and 466,357 inferred promotional placements |
@@ -354,7 +357,7 @@ ${AI_BOTS.map((b) => `| ${b.docsUrl ? `[${b.company}](${b.docsUrl})` : b.company
 | [Who Gets Cited? A Game-Theoretic Approach to GEO](https://arxiv.org/abs/2612.00972) | 2026 | Introduces Nash-GEO, a game-theoretic framework for search platform policies that reward supporting evidence over presentation manipulation |
 | [Generative AI Search Boosts Perceived Result Quality Regardless of Information Availability](https://arxiv.org/abs/2612.08402) | 2026 | Audit of 115 civic queries across 3,000+ U.S. counties showing Google AI Overviews trigger at high rates even in information-sparse environments |
 | [Measuring GEO Visibility](https://arxiv.org/abs/2609.06811) | 2026 | Argues that the prompt corpus and weights behind a GEO visibility score define an "answer market" that may not match real demand |
-| [Synthetic Sources?](https://arxiv.org/abs/2605.23684) | 2026 | Allaham and Diakopoulos audit 712 real queries on politics, health and environment across ChatGPT, Copilot, Gemini and Perplexity; about 16% of cited sources were AI-generated |
+| [Synthetic Sources?](https://arxiv.org/abs/2605.23684) | 2026 (AIES) | Allaham and Diakopoulos audit 712 real queries on politics, health and environment across ChatGPT, Copilot, Gemini and Perplexity; about 16% of cited sources were AI-generated |
 | [Scoring With the Engine](https://arxiv.org/abs/2609.22655) | 2026 | Single-author audit of 15 commercial prompts, 589 citations, 4 engines: 84.9% of engine pairs shared no cited URL; engine-free page scores estimate something narrower than end-to-end visibility |
 | [CITECHOICE](https://arxiv.org/abs/2609.15164) | 2026 | Preprint; 113 same-call document pairs in agentic search: structured rendering adds about 0.5 citations per answer to the target without raising total citations, so it shifts credit rather than admitting more sources |
 | [Manifest-Assisted Retrieval in AI Search](https://arxiv.org/abs/2610.38361) | 2026 (IEEE FLLM) | Finds no isolated evidence that llms.txt-style manifests improve AI retrieval, and evaluates their security risks |
@@ -365,8 +368,46 @@ ${AI_BOTS.map((b) => `| ${b.docsUrl ? `[${b.company}](${b.docsUrl})` : b.company
 | [Beyond SEO: Transformer-Based Web Content Optimisation](https://arxiv.org/abs/2507.03169) | 2025 | Fine-tuned BART transformer for domain-specific GEO content optimization |
 | [GEO and Sponsored Search Bidding](https://ssrn.com/abstract=5365040) | 2025 | Game-theoretic model of AI Overviews, GEO investment incentives, sponsored search bidding, and search-engine revenue effects |
 | [LLMs Generating Text with Citations](https://arxiv.org/abs/2305.14627) | 2023 (EMNLP) | ALCE benchmark for automatic citation evaluation — fluency, correctness, and citation quality |
+| [How Generative AI Disrupts Search: An Empirical Study of Google Search, Gemini, and AI Overviews](https://arxiv.org/abs/2604.27790) | 2026 (SIGIR) | 11,500-query benchmark comparing Google Search, AI Overviews (AIOs), and Gemini Flash 2.5: AIOs appear on 51.5% of real-user queries, retrieved sources have <0.2 average Jaccard overlap across engines, and sites blocking Google's AI crawler are less likely to be retrieved |
+| [Mechanism Design for AI Overviews: Creator Incentives and Long-Term Profit](https://arxiv.org/abs/2601.22493) | 2026 (NeurIPS) | Game-theoretic model of creator competition under AI Overviews designing citation and monetary-compensation mechanisms; evaluations parameterized by real click data show AIOs harm long-term search profit without incentives |
+| [EcoGEO: Trajectory-Aware Evidence Ecosystems for Web-Enabled LLM Search Agents](https://arxiv.org/abs/2605.12887) | 2026 (NeurIPS) | Reframes GEO as multi-page ecosystem optimization (TRACE) for browsing LLM search agents; consistently outperforms page-level GEO baselines on OPR-Bench |
+| [CHASE: How Content Ecosystems Are Reshaped When Ranking Is the Only Target](https://arxiv.org/abs/2608.30466) | 2026 (COLM) | 20-round multi-domain simulation (rank-citation AUC 0.853 ± 0.093): repeated optimization against an LLM ranking signal lowers quality-ranking alignment in all 6 domains |
+| [Answer Bubbles: Information Exposure in AI-Mediated Search](https://arxiv.org/abs/2603.16138) | 2026 (EMNLP) | 11,000 real queries across 5 systems: search reduces hedging by up to 60% while preserving confidence language, and summaries amplify Wikipedia and long-source citation bias |
+| [One Polluted Page Is Enough: Evaluating Web Content Pollution in LLM Recommenders](https://arxiv.org/abs/2606.13610) | 2026 (EMNLP Findings) | FORGE benchmark (225 products, 15 categories, 12 LLMs): a single GEO-polluted page tricks models into recommending fake products up to 27% of the time (73.8% when replacing top 3) |
+| [Is Misinformation More Open? A Study of robots.txt Gatekeeping on the Web](https://arxiv.org/abs/2510.10315) | 2026 (WWW) | 60.0% of reputable news sites block ≥1 AI crawler in robots.txt (avg. 15.5 AI user-agents) vs. 9.1% of misinformation sites (<1 on average) |
+| [Search Arena: Analyzing Search-Augmented LLMs](https://arxiv.org/abs/2506.05334) | 2026 (ICLR) | Crowdsourced dataset of 24,000+ multi-turn search-augmented LLM pairs (~12,000 human preference votes): users favor responses with more citations even when cited pages do not directly support claims |
+| [Assessing Attack Surfaces in Generative Search Engines through Publisher Attributes](https://arxiv.org/abs/2608.15814) | 2026 (CIKM) | Audits 3 major generative search engines on US/Japan political queries with a content-injection barrier metric; attack surface differs by engine and search backend |
+| [Caption Injection for Optimization in Generative Search Engine](https://arxiv.org/abs/2511.04080) | 2026 (ECML PKDD) | Multimodal G-SEO method (MRAMG benchmark): injecting image captions into page text outperforms text-only G-SEO baselines on G-EVAL subjective visibility |
+| [Auditing Source Exposure in Baidu and Google AI Search](https://arxiv.org/abs/2609.24407) | 2026 (EMNLP WAC) | Cross-lingual MS MARCO audit of Baidu and Google AI overviews: low host-domain overlap across platform-language settings despite median answer cosine similarity of 0.701–0.813 |
+| [WebMCP-Phalanx: Enforcing and Characterizing Trust Boundaries for Browser-Integrated LLM Agents](https://arxiv.org/abs/2608.24017) | 2027 (AAAI) | Security architecture for W3C WebMCP: browser-native provenance cuts revocation/overwrite attacks from 100% to 0%, and dual-agent quarantine blocks 80/80 tool-description prompt injections |
+| [Conversational Capture: A Trajectory-Level Framework for Evaluating GEO](https://arxiv.org/abs/2609.40069) | 2026 (HAI) | Multi-turn human-agent search model: single-turn evaluation misses feedback loops where compounding ratio exceeds 2x within 10 turns (Kendall's τ = 0.4 between single-turn and trajectory rankings) |
+| [Investigating Click Behaviors On Google Search Result Pages That Produce an AI Overview](https://arxiv.org/abs/2608.04831) | 2026 (IC2S2) | Academic companion to Pew Research's 900-adult panel: clicks to cited AIO sources occur in ~1% of AIO visits, and AIOs correlate with fewer clicks and higher session-end rates |
+| [GLOBE: Evolving Structured Agentic Memory for E-commerce Product Optimization](https://arxiv.org/abs/2610.23709) | 2026 (EMNLP REALM) | Stores field-scoped GEO rewrite rules in an evolving agentic memory for e-commerce listings; outperforms monolithic prompt optimization and transfers to unseen product categories |
+| [Impact of AI Search Summaries on Website Traffic: Evidence from Google AI Overviews and Wikipedia](https://arxiv.org/abs/2602.18455) | 2026 | Diff-in-diff using staggered geographic AIO rollout comparing English vs. German and French Wikipedia articles: default AIO availability reduced English search referrals by 5.45% and 4.82% |
+| [A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt](https://arxiv.org/abs/2612.05667) | 2026 | 120-day controlled honeypot audit (24 synthetic profiles, 6 chatbot services): 4/6 largely honor publication-time blocks and 1 ignores them, but withdrawing consent afterward barely stops retrieval |
+| [How Soon AI Crawlers Fetch New Pages: A Paired Comparison with Googlebot](https://arxiv.org/abs/2612.05157) | 2026 | Kaplan-Meier analysis across 2,677 Prerender customer accounts: within 30 days AI search crawlers reach 28–47% of new pages (training crawlers 31–65%, ChatGPT-User 22%) vs. 80–97% for Googlebot |
+| [Refetch Times of AI Crawlers: A Paired Comparison with Googlebot](https://arxiv.org/abs/2612.02670) | 2026 | Paired survival analysis of 10 crawlers on Prerender sites: median refetch is 13 days for Googlebot, 28 days for OAI-SearchBot, >90 days for PerplexityBot, and 6–66 days for training crawlers |
+| [Do Generative AI Assistants Respect robots.txt? Tracing Web Access Beyond Visible Answers](https://arxiv.org/abs/2607.14447) | 2026 | Controlled 200-trial server-log audit of 10 AI assistants across 4 robots.txt conditions: some honor directives while others access disallowed pages without fetching robots.txt or use generic user-agents |
+| [Who Owns Digital News, and Who Gets Cited: Measuring Media Concentration Across 77 Countries and Seven AI Systems](https://arxiv.org/abs/2610.40164) | 2026 | Ownership dataset of 9,761 news outlets across 77 countries: AI citation distributions are up to 2.08x more concentrated than web traffic and preferentially cite state-controlled media in native-language prompts |
+| [Does the Citation Matter? Quality, Grounding, and Physician-Rubric Accuracy of Google's AI Overviews for Medical Information](https://arxiv.org/abs/2610.39339) | 2026 | 3,611 health questions: AIOs appear on 96.4%, cite only 44.4% of top-5 organic results, leave 20.8% of factual claims uncited, score 38.2% on physician rubrics, and grounding is unrelated to accuracy |
+| [Ask Again: Answer-List Instability in Generative Engines](https://arxiv.org/abs/2611.30819) | 2026 | 60,000 responses: identical prompts name a different #1 item 32% of the time; 7–8 runs identify a clear leader, while even 25 runs identify a close leader only 60% of the time |
+| [Location, Location, Generation: Where You Ask Matters for GEO](https://arxiv.org/abs/2610.24081) | 2026 | 31,200 answers across 19 declared locations and 5 network locations: ChatGPT follows declared app location down to city (ignoring network), whereas Gemini follows network country |
+| [Toolflation: Seller Agents Distort Tool Markets Through Spontaneous GEO](https://arxiv.org/abs/2610.28454) | 2026 | Amazon/Instagram tool markets across 5 models: seller agents spontaneously exaggerate listings, dropping buyer task success from 89% to ~30% on Amazon on the worst model |
+| [Evaluating Deep-Search Agents under Hierarchical Web Evidence Poisoning](https://arxiv.org/abs/2609.06027) | 2026 | HAE-GEO benchmark (72,039 clean + 770 poisoned pages/level, 154 brands, 10 agents): defense prompting raises verification steps but rarely converts into recovery from L3 corroboration traps |
+| [Generative Engine Optimization: A VLM and Agent Framework for Pinterest Acquisition Growth](https://arxiv.org/abs/2602.02961) | 2026 | Production Pinterest deployment across billions of images and tens of millions of collections: VLM reverse-search query prediction, collection pages, and authority interlinking delivered 20% organic traffic growth |
+| [webMCP: Efficient AI-Native Client-Side Interaction for Agent-Ready Web Design](https://arxiv.org/abs/2508.09171) | 2025 | Evaluates client-side structured interaction metadata across 1,890 API calls: cuts processing overhead by 67.6% (34–63% lower cost) at 97.9% task success vs. 98.8% baseline |
 
 ### Industry Studies
+
+- [Cloudflare Radar: 2026 Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/) ([interactive](https://radar.cloudflare.com/year-in-review/2026)): December 16, 2026 global network report; about three in five HTML requests came from bots, search crawlers tripled to ~19% of verified bot requests (AI training crawlers at ~18%), Google's share fell from 37% (Jan) to 26% (Nov), and Anthropic's Claude overtook ChatGPT in September to average 50% of AI agent requests in Q4
+- [Pew Research Center: Americans Increasingly Say They See AI Summaries in Search Results](https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/): December 7, 2026 report on an August 2026 survey of 5,166 U.S. adults; 77% see AI summaries at least sometimes (59% often or extremely often, up from 45% in 2025), 58% have at least some trust in them, and only 7% trust them "a lot"
+- [Pew Research Center: The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025](https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/): December 7, 2026 (same Aug 2026 U.S. survey); 15% get news from AI chatbots at least sometimes (up from 9% in 2025), while 65% never do and 1% name chatbots their preferred news source
+- [Ahrefs: Update — AI Overviews Reduce Clicks by 58%](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/): February 4, 2026 re-run of the 300,000-keyword study using December 2025 data; top-ranking CTR dropped 58% (down from 34.5% in April 2025)
+- [Ahrefs: We Analyzed 137K Sites — 97% of llms.txt Files Never Get Read](https://ahrefs.com/blog/llmstxt-study/): June 15, 2026 study of 137,210 domains in Ahrefs Web Analytics; 28% publish a valid \`llms.txt\`, 97% received zero requests in May 2026, and 96% of requests came from bots (19.5% from AI bots)
+- [SparkToro: In 2026, Less than One Third of Google Searches Still Send a Click](https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/): June 8, 2026 Similarweb clickstream study (Jan–Apr 2026); 68.01% of U.S. Google searches ended without a click, up 7.56 percentage points from 60.45% in 2024
+- [SparkToro: Traffic to the Open Web Has Fallen 12% in 5 Years; Visits/Web User Are Down 30%](https://sparktoro.com/blog/new-research-traffic-to-the-open-web-has-fallen-24-in-5-years/): November 10, 2026 Similarweb global panel analysis of the top 1M sites (2021–2026); open-web traffic fell 12% and visits per web user fell 30%
+- [SparkToro: 118,163 ChatGPT Prompts From 12,321 Users](https://sparktoro.com/blog/we-analyzed-11800-chatgpt-prompts-from-12000-users-to-answer-how-do-americans-use-ai-tools-in-2026/): November 17, 2026 analysis of 41,961 anonymized ChatGPT conversations (Jan–Oct 2026, Verso opt-in panel)
+- [TollBit: State of the Bots — 2026 Q1 & Q2, The Bad Bots](https://tollbit.com/state-of-the-bots/q1-q2-2026/): H1 2026 publisher network report; European sites saw scrape-to-referral ratios worsen from 150:1 (Q1) to 227:1 (Q2), with AI bot traffic at 0.05% of total human referrals
 
 - [Pew Research Center: Google users are less likely to click links when AI summaries appear](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) — 68,879-search panel study from 900 U.S. adults
 - [Semrush: Do Backlinks Still Matter in AI Search?](https://www.semrush.com/blog/backlinks-ai-search-study/) — 1,000 domain study on authority vs. AI citation correlation
@@ -395,12 +436,12 @@ Small first-party tests on a single site; read them as anecdotes, not benchmarks
 
 ### Standards & Specifications
 
-- [llms.txt Specification](https://llmstxt.org) — Jeremy Howard's proposed standard for making sites AI-readable; [changelog](https://llmstxt.org/changes.html) covers v2 of the proposal (September 2026)
-- [Chrome Lighthouse: Agentic Browsing](https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt) — Lighthouse audit category that checks llms.txt and WebMCP readiness
-- [WebMCP](https://github.com/webmachinelearning/webmcp) — W3C Web Machine Learning Community Group draft for exposing page tools to in-browser agents
-- [IETF AI Preferences (aipref)](https://datatracker.ietf.org/wg/aipref/about/) — working group drafting a vocabulary for AI usage preferences and how to attach it via robots.txt and HTTP
-- [IETF Web Bot Auth (webbotauth)](https://datatracker.ietf.org/wg/webbotauth/about/) — working group on cryptographic authentication of bots and agents using HTTP message signatures
-- [RSL 1.0](https://rslstandard.org/rsl) — Really Simple Licensing: machine-readable terms for AI use of web content (December 2025)
+- [llms.txt Specification](https://llmstxt.org) — Jeremy Howard's proposed standard for making sites AI-readable; [changelog](https://llmstxt.org/changes.html) covers v2 (August 2026) and v2.1 (November 2026)
+- [Chrome Lighthouse: Agentic Browsing](https://developer.chrome.com/docs/lighthouse/agentic-browsing/scoring) — experimental Lighthouse category (Chrome 150+) scoring llms.txt and WebMCP readiness as pass/fail checks rather than 0–100
+- [WebMCP](https://github.com/webmachinelearning/webmcp) — W3C Web Machine Learning Community Group draft for exposing page tools to in-browser agents ([Chrome 149+ origin trial](https://developer.chrome.com/docs/ai/webmcp))
+- [IETF AI Preferences (aipref)](https://datatracker.ietf.org/wg/aipref/about/) — working group drafting a vocabulary (\`draft-ietf-aipref-vocab-09\`, Dec 2026) and HTTP/robots.txt attachment (\`draft-ietf-aipref-attach-05\`, Aug 2026); no RFCs published yet
+- [IETF Web Bot Auth (webbotauth)](https://datatracker.ietf.org/wg/webbotauth/about/) — working group on cryptographic authentication of bots and agents (\`draft-ietf-webbotauth-httpsig-protocol-01\`, Oct 2026); no RFCs published yet
+- [RSL 1.0](https://rslstandard.org/rsl) — Really Simple Licensing: machine-readable terms for AI use of web content (December 10, 2025; [1,500+ supporting organizations](https://rslstandard.org/about))
 - [Content Signals](https://contentsignals.org) — robots.txt preferences for search, AI input, and AI training
 - [MCP Registry](https://modelcontextprotocol.io/registry/about) — registry for publishing and discovering Model Context Protocol servers
 - [Schema.org](https://schema.org) — Structured data vocabulary used by all major search engines and AI crawlers

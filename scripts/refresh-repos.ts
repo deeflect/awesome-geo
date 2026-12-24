@@ -17,7 +17,8 @@ for (const filename of (await readdir(REPOS_DIR)).filter((f) => f.endsWith('.yam
   const chunks = (await readFile(filePath, 'utf8')).split(/\n(?=- name:)/);
 
   for (const [i, chunk] of chunks.entries()) {
-    const slug = chunk.match(/^ {2}repo: (.+)$/m)?.[1].trim();
+    const rawSlug = chunk.match(/^ {2}repo: (.+)$/m)?.[1].trim();
+    const slug = rawSlug?.replace(/^['"]|['"]$/g, '');
     if (!slug) continue;
 
     const gh = await fetchGitHubRepo(slug);
@@ -27,13 +28,15 @@ for (const filename of (await readdir(REPOS_DIR)).filter((f) => f.endsWith('.yam
 
     const spdx = gh.license?.spdx_id;
     const license = spdx && spdx !== 'NOASSERTION' ? spdx : null;
-    const pushedAt = String(gh.pushed_at).slice(0, 10);
+    const pushedAt = typeof gh.pushed_at === 'string' && /^\d{4}-\d{2}-\d{2}/.test(gh.pushed_at)
+      ? gh.pushed_at.slice(0, 10)
+      : chunk.match(/^ {2}pushedAt: (.+)$/m)?.[1].trim().replace(/^['"]|['"]$/g, '') ?? null;
 
     chunks[i] = chunk
       .replace(/^ {2}stars: .*$/m, `  stars: ${gh.stargazers_count}`)
       .replace(/^ {2}language: .*$/m, `  language: ${scalar(gh.language ?? null)}`)
       .replace(/^ {2}(license|pushedAt): .*\n?/gm, '')
-      .replace(/^ {2}maintained: .*$/m, `$&\n  license: ${scalar(license)}\n  pushedAt: ${scalar(pushedAt)}`);
+      .replace(/^ {2}maintained: .*$/m, `$&\n  license: ${scalar(license)}${pushedAt ? `\n  pushedAt: ${scalar(pushedAt)}` : ''}`);
     updated++;
   }
 

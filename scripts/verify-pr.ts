@@ -1,6 +1,7 @@
 #!/usr/bin/env tsx
+import { existsSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
-import { execSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import YAML from 'yaml';
 import { runSiteChecks } from './check-site.js';
@@ -8,10 +9,24 @@ import { applyGeoScore, formatAiAccessLabel, inferEffort, SiteEntry } from './li
 
 type Site = SiteEntry & Record<string, any>;
 
+const SITES_DIR = path.resolve(process.cwd(), 'data', 'sites');
+
+function escapeCell(value: unknown): string {
+  return String(value ?? '—').replace(/\|/g, '\\|').replace(/[\r\n]+/g, ' ').trim();
+}
+
+function isSafeSiteYamlPath(filePath: string): boolean {
+  if (!filePath.startsWith('data/sites/') || !filePath.endsWith('.yaml')) return false;
+  if (filePath.includes('..') || filePath.includes('\0')) return false;
+  const resolved = path.resolve(process.cwd(), filePath);
+  return resolved.startsWith(`${SITES_DIR}${path.sep}`);
+}
+
 function safeGitShow(filePath: string): Site[] {
   try {
-    const content = execSync(`git show origin/main:${filePath}`, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
-    return (YAML.parse(content) || []) as Site[];
+    const content = execFileSync('git', ['show', `origin/main:${filePath}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    const parsed = YAML.parse(content);
+    return Array.isArray(parsed) ? (parsed as Site[]) : [];
   } catch {
     return [];
   }
@@ -22,23 +37,27 @@ let changedFiles: string[] = [];
 
 try {
   const changedRaw = await readFile(changedFilePath, 'utf8');
-  changedFiles = changedRaw.split('\n').map((s) => s.trim()).filter((s) => s.endsWith('.yaml'));
+  changedFiles = changedRaw.split('\n').map((s) => s.trim()).filter(isSafeSiteYamlPath);
 } catch {
-  const fromGit = execSync(`git diff --name-only origin/main...HEAD -- 'data/sites/*.yaml'`, { encoding: 'utf8' });
-  changedFiles = fromGit.split('\n').map((s) => s.trim()).filter((s) => s.endsWith('.yaml'));
+  const fromGit = execFileSync('git', ['diff', '--name-only', '--diff-filter=ACMR', 'origin/main...HEAD', '--', 'data/sites/*.yaml'], { encoding: 'utf8' });
+  changedFiles = fromGit.split('\n').map((s) => s.trim()).filter(isSafeSiteYamlPath);
 }
 
 const newEntries: Array<{ file: string; site: Site }> = [];
 
 for (const file of changedFiles) {
-  const current = (YAML.parse(await readFile(path.resolve(process.cwd(), file), 'utf8')) || []) as Site[];
+  const resolved = path.resolve(process.cwd(), file);
+  if (!existsSync(resolved)) continue;
+  const parsed = YAML.parse(await readFile(resolved, 'utf8'));
+  const current = Array.isArray(parsed) ? (parsed as Site[]) : [];
   const base = safeGitShow(file);
 
-  const baseUrls = new Set(base.map((s) => s.url));
-  const baseNames = new Set(base.map((s) => s.name));
+  const baseByName = new Map(base.map((s) => [s.name, s]));
+  const baseByUrl = new Map(base.map((s) => [s.url, s]));
 
   for (const site of current) {
-    if (!baseUrls.has(site.url) && !baseNames.has(site.name)) {
+    const prev = baseByName.get(site.name) ?? baseByUrl.get(site.url);
+    if (!prev || prev.url !== site.url || prev.sampleProfile !== site.sampleProfile) {
       newEntries.push({ file, site });
     }
   }
@@ -49,7 +68,7 @@ let failCount = 0;
 
 for (const entry of newEntries) {
   if (!entry.site.sampleProfile) {
-    rows.push(`| ${entry.site.name} | — | — | — | — | ❌ Missing sampleProfile |`);
+    rows.push(`| ${escapeCell(entry.site.name)} | — | — | — | — | ❌ Missing sampleProfile |`);
     failCount += 1;
     continue;
   }
@@ -79,7 +98,7 @@ for (const entry of newEntries) {
     status = '⚠️ Low GEO value';
   }
 
-  rows.push(`| ${entry.site.name} | ${candidate.dr ?? '—'} | ${candidate.linkType ?? '—'} | ${formatAiAccessLabel(candidate.aiAccess)} | ${candidate.geoScore ?? '—'}/100 | ${status} |`);
+  rows.push(`| ${escapeCell(entry.site.name)} | ${escapeCell(candidate.dr)} | ${escapeCell(candidate.linkType)} | ${escapeCell(formatAiAccessLabel(candidate.aiAccess))} | ${escapeCell(candidate.geoScore)}/100 | ${status} |`);
 }
 
 const report = [

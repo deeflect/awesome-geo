@@ -191,7 +191,6 @@
   maintained: true
   license: null
   pushedAt: 2026-12-21
-  pushedAt: 2026-12-10
 
 - name: acr-scanner (Agent Commerce Ratings)
   repo: aithos-ecommerce/acr-scanner

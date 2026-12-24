@@ -1,6 +1,6 @@
 # Awesome GEO [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of **181 free platforms** and **109 open-source repos & tools** for **Generative Engine Optimization (GEO)** — SEO for the AI era.
+> A curated list of **181 free platforms** and **110 open-source repos & tools** for **Generative Engine Optimization (GEO)** — SEO for the AI era.
 >
 > Browse it with scores, search and free tools at **[geo.deeflect.com](https://geo.deeflect.com)**.
 
@@ -26,7 +26,7 @@ This list helps you build that foundation — for free. To see where your own si
 | Metric | Count |
 |--------|-------|
 | Total platforms | 181 |
-| Open-source repos & tools | 109 |
+| Open-source repos & tools | 110 |
 | Automated checks completed | 181 |
 | Representative public pages seeded | 152 |
 | Root-fallback checks | 29 |
@@ -52,7 +52,7 @@ This list helps you build that foundation — for free. To see where your own si
   - [AI Crawler Management](#ai-crawler-management) (9)
   - [GEO Monitoring & Tracking](#geo-monitoring--tracking) (20)
   - [Structured Data & Schema](#structured-data--schema) (9)
-  - [GEO Toolkits](#geo-toolkits) (16)
+  - [GEO Toolkits](#geo-toolkits) (17)
   - [Agent-Readable Content](#agent-readable-content) (10)
   - [Agent Skills & MCP Servers](#agent-skills--mcp-servers) (18)
 - [AI Discoverability](#ai-discoverability)
@@ -572,6 +572,7 @@ This list helps you build that foundation — for free. To see where your own si
 | [Sitewalk](https://github.com/eticastudio/technical-seo-audit-and-site-monitoring-mcp) | ⭐ 49 | 🔧 Tool | Python | Open-source technical SEO and AI-readiness site crawler that runs inside ChatGPT or self-hosted, with broken links, redirect chains, and prioritized fixes. |
 | [ai-seo-tools (RivalSee)](https://github.com/RivalSee/ai-seo-tools) | ⭐ 20 | 🔧 Tool | — | Open-source tools and prompts for AI crawler optimization by RivalSee. |
 | [AEO God Mode](https://github.com/AEO-God-Mode/aeo-god-mode) | ⭐ 15 | 🔧 Tool | PHP | WordPress plugin for AI-search readiness with schema, llms.txt, AI crawler logs, content gaps, and citation tracking. |
+| [acr-scanner (Agent Commerce Ratings)](https://github.com/aithos-ecommerce/acr-scanner) | ⭐ 14 | 🔧 Tool | Python | CLI and GitHub Action that score an online store's readiness for AI shopping agents on a public, versioned grid, from AI crawler and user-agent access in robots.txt to llms.txt, product structured data and agent protocols (UCP, MCP, A2A). |
 
 ### Agent-Readable Content
 
@@ -706,6 +707,12 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [Tokino free AI visibility scan](https://tokino.ai/free-scan): checks whether ChatGPT, Gemini, Claude and Perplexity name a US local business, who they name instead and the pages they cite; no account or card required
 - [HubSpot AI Search Grader](https://www.hubspot.com/ai-search-grader): free one-time AEO brand check showing how ChatGPT, Perplexity and Gemini perceive and cite a company; no account required
 - [Salience AI Crawler Impact Report](https://salience.com/tools/ai-crawler-impact-report/): reads an uploaded Apache, Nginx or CloudFront access log in the browser and reports the AI crawlers that read the site, with other bots reported separately; nothing is uploaded and no account is needed
+- [A7s AI Crawler Checker](https://a7s.ai/tools/ai-crawler-checker): checks pasted robots.txt rules for a path and optional query across 8 AI crawler tokens (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended, and Bytespider), showing the matching Allow/Disallow rule; runs in the browser with nothing uploaded or stored and no account needed
+- [Findly.tools AEO Checker](https://findly.tools/free-tools/aeo-checker): free, no-signup check of one page for ChatGPT search, Claude, Perplexity, Google AI Overviews and AI Mode, Google's AI outside Search, and Bing and Copilot: reads the page without running JavaScript, then the site's robots.txt, and shows for each engine whether it can use the page and the published rule that decides (robots.txt, noindex, nosnippet, max-snippet, too little text without JavaScript); no score
+- [CiteReplay llms.txt Validator](https://citereplay.com/llms-txt-validator): checks whether a site's llms.txt exists, loads within 2 seconds, follows the llmstxt.org format, and has working links, or drafts one from the site's pages; no signup (15 checks/min/IP). Companion [AI crawler checker](https://citereplay.com/ai-crawler-checker) checks robots.txt across 11 crawlers and verifies crawler IPs against official lists
+- [Broadcastwell free check](https://app.broadcastwell.com/start): asks AI engines three questions your buyers ask and shows every answer in full, with the companies it names and the pages it cites; no card and no account needed
+- [Geordy](https://geordy.ai/): writes a clean copy of each page for AI tools, plus llms.txt, and shows which AI crawlers fetch those copies; the free plan covers one site with up to 5 pages and needs an account, higher limits are paid
+- [Mentioned Studio AI Visibility Checker](https://mentionedstudio.com/en/resources/ai-visibility-checker/): writes 10 shopper-style questions for your brand and category; you ask them in ChatGPT, Gemini and Perplexity, record the answers, and get a score for how often they name your brand versus competitors; questions and score are generated in the browser, no account required
 
 ### AI Crawler User-Agents
 
@@ -856,6 +863,7 @@ Tokens and purposes as stated in each vendor's docs (linked). Tokens marked *rob
 - [Mimetic: Most llms.txt files on online stores were written by the platform](https://trymimetic.com/research/llms-txt-online-stores): vendor study of 22,684 online stores, September to November 2026; 63% serve an llms.txt, but 51% have the default file from their platform, such as Shopify or Wix, and 12% published their own
 - [NMOS.NET: Which crawlers do the top 10,000 sites block?](https://nmos.net/robots-txt-study): vendor study of the robots.txt files of the Tranco top 10,000, December 2026, with CSV; of 7,833 reachable sites, 14.7% block CCBot, 13.7% GPTBot and 13.1% ClaudeBot, and AI training crawlers are blocked by 9.2% on average against 5.2% for AI search crawlers
 - [MaxGrowth: How China's Three Major AI Engines Recommend Consumer Brands (90 Runs)](https://maxgrowth.ai/en/research/cn-ai-engines-brand-recommendation-benchmark-2026-07.html): vendor benchmark of 90 official API runs across Qwen, Doubao and DeepSeek on 30 Chinese consumer questions, July 2026, with downloadable stats; 84 of 90 answers named explicit brands, top-3 pairwise overlap averaged 0.25–0.39 Jaccard, and citation ecosystems diverged sharply (Zhihu appeared in Qwen and DeepSeek retrieval but zero of Doubao's 113 citations)
+- [Seonix: AI crawlers in robots.txt, 14,318 sites measured](https://seonix.ai/research/ai-bots-robots-txt): vendor study of 14,318 readable robots.txt files, November 2026, with CSV; 12.2% of sites block an AI training bot by name and 2.3% block an AI search or answer bot (GPTBot 8.0% against OAI-SearchBot 0.7%), and 35.8% of the training blocks sit in a file with the Cloudflare managed template
 
 ### Practitioner Tests
 

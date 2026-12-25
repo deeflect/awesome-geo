@@ -155,3 +155,27 @@
   maintained: true
   license: Apache-2.0
   pushedAt: 2026-09-01
+
+- name: open-geo-benchmarks
+  repo: emirflux/open-geo-benchmarks
+  url: https://github.com/emirflux/open-geo-benchmarks
+  category: geo-research
+  description: Reproducible 5-test GEO Engine Benchmark plus 10,344-domain Global AI Search Readiness CSV/JSON index (4,573 reachable HTTP 200).
+  stars: 0
+  language: Python
+  type: research
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-25
+
+- name: coding-agent-sdk-bench
+  repo: emirflux/coding-agent-sdk-bench
+  url: https://github.com/emirflux/coding-agent-sdk-bench
+  category: geo-research
+  description: Reproducible benchmark of deterministic agent-readability HTTP signals (Accept text/markdown, /llms.txt link health, WAF 403s, no-JS density) across 50 API/SDK docs with raw verification evidence.
+  stars: 0
+  language: Python
+  type: research
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-25

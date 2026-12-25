@@ -131,3 +131,15 @@
   maintained: true
   license: AGPL-3.0
   pushedAt: 2026-12-23
+
+- name: slimdom
+  repo: emirflux/slimdom
+  url: https://github.com/emirflux/slimdom
+  category: agent-readable-content
+  description: "3.2 MB zero-browser Rust CLI and stdio MCP server that compresses bloated HTML by 89.5%-97.2% (~1 ms/page) into agent-ready structured data and clickable action maps."
+  stars: 0
+  language: Rust
+  type: tool
+  maintained: true
+  license: MIT
+  pushedAt: 2026-12-25

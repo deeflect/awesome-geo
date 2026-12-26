@@ -1587,3 +1587,8 @@
     authorityScore: 10
     linkValueScore: 4
   trancoRank: 777
+- name: Grades.com
+  url: https://reviews.grades.com
+  category: business-directories
+  description: Review directory of US businesses with ratings gathered from many review sites; owners claim an existing profile for free.
+  sampleProfile: https://reviews.grades.com/az/tempe/guardian-garage-floors-10375/

@@ -22,14 +22,14 @@
   type: tool
   maintained: true
   license: BSD-2-Clause
-  pushedAt: 2026-12-24
+  pushedAt: 2026-12-28
 
 - name: WebMCP Tools (GoogleChromeLabs)
   repo: GoogleChromeLabs/webmcp-tools
   url: https://github.com/GoogleChromeLabs/webmcp-tools
   category: agent-readable-content
   description: Official Chrome Labs developer utilities and demos for exposing page tools to in-browser AI agents with WebMCP.
-  stars: 847
+  stars: 850
   language: TypeScript
   type: tool
   maintained: true
@@ -41,12 +41,12 @@
   url: https://github.com/LF3551/awesome-webmcp-sites
   category: agent-readable-content
   description: Directory of live websites exposing tools to AI agents with WebMCP, verified in a real browser and re-checked automatically.
-  stars: 511
+  stars: 512
   language: CSS
   type: reference
   maintained: true
   license: MIT
-  pushedAt: 2026-12-23
+  pushedAt: 2026-12-28
 
 - name: Awesome WebMCP
   repo: webfuse-com/awesome-webmcp
@@ -65,7 +65,7 @@
   url: https://github.com/webmachinelearning/webmcp
   category: agent-readable-content
   description: Official W3C Web Machine Learning Community Group specification for exposing browser page tools to AI agents via WebMCP.
-  stars: 5195
+  stars: 5204
   language: Bikeshed
   type: standard
   maintained: true
@@ -77,7 +77,7 @@
   url: https://github.com/sherwinvishesh/OpenGSO
   category: agent-readable-content
   description: Framework-agnostic CLI that scores AI readability (0-100), generates Markdown twins plus robots.txt and llms.txt, and serves twins at the same URL.
-  stars: 365
+  stars: 366
   language: JavaScript
   type: tool
   maintained: true
@@ -89,7 +89,7 @@
   url: https://github.com/GoogleChromeLabs/use-webmcp-tool
   category: agent-readable-content
   description: Official Chrome Labs React hook that registers WebMCP tools on document.modelContext and ties their lifecycle to React components.
-  stars: 207
+  stars: 208
   language: JavaScript
   type: library
   maintained: true
@@ -106,7 +106,7 @@
   type: library
   maintained: true
   license: MIT
-  pushedAt: 2026-12-23
+  pushedAt: 2026-12-28
 
 - name: markdown-for-agents
   repo: KKonstantinov/markdown-for-agents
@@ -118,7 +118,7 @@
   type: library
   maintained: true
   license: MIT
-  pushedAt: 2026-12-22
+  pushedAt: 2026-12-25
 
 - name: Narthex
   repo: deeflect/narthex
@@ -130,4 +130,4 @@
   type: tool
   maintained: true
   license: AGPL-3.0
-  pushedAt: 2026-12-23
+  pushedAt: 2026-12-26

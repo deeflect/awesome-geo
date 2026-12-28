@@ -5,7 +5,7 @@
   url: https://github.com/schemaorg/schemaorg
   category: structured-data
   description: Official Schema.org schemas and supporting software — the foundational vocabulary for JSON-LD structured data.
-  stars: 6348
+  stars: 6351
   language: HTML
   type: standard
   maintained: true
@@ -17,7 +17,7 @@
   url: https://github.com/spatie/schema-org
   category: structured-data
   description: Fluent PHP builder for all Schema.org types and JSON-LD generation. Battle-tested.
-  stars: 1514
+  stars: 1515
   language: PHP
   type: library
   maintained: true
@@ -29,7 +29,7 @@
   url: https://github.com/google/schema-dts
   category: structured-data
   description: TypeScript types for Schema.org JSON-LD vocabulary, useful for type-safe structured data generation.
-  stars: 1278
+  stars: 1279
   language: TypeScript
   type: library
   maintained: true
@@ -77,7 +77,7 @@
   url: https://github.com/scrapinghub/extruct
   category: structured-data
   description: Python library for extracting embedded structured metadata (JSON-LD, Microdata, Microformats, Open Graph, RDFa) from HTML markup.
-  stars: 994
+  stars: 996
   language: Python
   type: library
   maintained: true
@@ -94,7 +94,7 @@
   type: library
   maintained: true
   license: BSD-3-Clause
-  pushedAt: 2026-12-23
+  pushedAt: 2026-12-26
 
 - name: nuxt-schema-org
   repo: harlan-zw/nuxt-schema-org
@@ -106,4 +106,4 @@
   type: library
   maintained: true
   license: MIT
-  pushedAt: 2026-12-16
+  pushedAt: 2026-12-27

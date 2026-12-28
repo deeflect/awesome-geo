@@ -5,12 +5,12 @@
   url: https://github.com/ai-robots-txt/ai.robots.txt
   category: ai-crawler-management
   description: Community-maintained list of AI bots to block. Generates robots.txt, .htaccess, nginx, HAProxy configs.
-  stars: 4326
+  stars: 4328
   language: Python
   type: reference
   maintained: true
   license: MIT
-  pushedAt: 2026-12-24
+  pushedAt: 2026-12-28
 
 - name: AI Training Opt-Out
   repo: healsdata/ai-training-opt-out
@@ -22,14 +22,14 @@
   type: reference
   maintained: false
   license: Unlicense
-  pushedAt: 2026-11-29
+  pushedAt: 2026-12-27
 
 - name: GEOInflow
   repo: yaojingang/GEOInflow
   url: https://github.com/yaojingang/GEOInflow
   category: ai-crawler-management
   description: Self-hosted analytics for AI crawler visits, AI search referrals, server crawl logs and content coverage.
-  stars: 913
+  stars: 918
   language: TypeScript
   type: tool
   maintained: true
@@ -53,12 +53,12 @@
   url: https://github.com/TecharoHQ/anubis
   category: ai-crawler-management
   description: Reverse-proxy HTTP firewall that filters aggressive AI crawlers and scrapers using request checks and proof-of-work challenges.
-  stars: 25115
+  stars: 25207
   language: Go
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-21
+  pushedAt: 2026-12-28
 
 - name: caddy-defender
   repo: JasonLovesDoggo/caddy-defender
@@ -70,19 +70,19 @@
   type: tool
   maintained: true
   license: MIT
-  pushedAt: 2026-12-21
+  pushedAt: 2026-12-27
 
 - name: web-bot-auth
   repo: cloudflare/web-bot-auth
   url: https://github.com/cloudflare/web-bot-auth
   category: ai-crawler-management
   description: Cloudflare reference library to sign and verify automated HTTP requests for Web Bot Auth (RFC 9421).
-  stars: 205
+  stars: 204
   language: Rust
   type: library
   maintained: true
   license: Apache-2.0
-  pushedAt: 2026-12-20
+  pushedAt: 2026-12-26
 
 - name: Really Simple Licensing (RSL)
   repo: rslstandard/rsl

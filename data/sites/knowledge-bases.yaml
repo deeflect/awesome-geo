@@ -65,13 +65,13 @@
   category: knowledge-bases
   sampleProfile: https://arxiv.org/abs/2311.09735
   dr: null
-  trancoRank: 420
+  trancoRank: 421
   linkType: dofollow
   effort: low
   description: Open-access preprint archive for computer science, AI, physics, and
     math heavily cited by LLMs.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -183,13 +183,13 @@
   category: knowledge-bases
   sampleProfile: https://openlibrary.org/authors/OL23919A/J._K._Rowling
   dr: null
-  trancoRank: 5016
+  trancoRank: 5008
   linkType: dofollow
   effort: low
   description: Internet Archive's open wiki-style catalog of books and public
     author entity pages.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -296,19 +296,19 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1856
+  trancoRank: 1842
 - name: OSF
   url: https://osf.io
   category: knowledge-bases
   sampleProfile: https://osf.io/preprints
   dr: null
-  trancoRank: 6358
+  trancoRank: 6504
   linkType: mixed
   effort: medium
   description: Open Science Framework repository for public research projects,
     preprints, and researcher profiles.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -415,7 +415,7 @@
     queryFitScore: 16
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 256
+  trancoRank: 260
 - name: Semantic Scholar
   url: https://www.semanticscholar.org
   category: knowledge-bases
@@ -474,7 +474,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1952
+  trancoRank: 1958
 - name: Wikidata
   url: https://wikidata.org
   category: knowledge-bases
@@ -521,7 +521,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   geoScore: 86
   geoTier: high
   geoSignals:
@@ -531,7 +531,7 @@
     queryFitScore: 16
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 3758
+  trancoRank: 3703
   sampleProfile: https://www.wikidata.org/wiki/Q42
 - name: Wikimedia Commons
   url: https://commons.wikimedia.org
@@ -579,7 +579,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   geoScore: 71
   geoTier: medium
   geoSignals:
@@ -636,7 +636,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   geoScore: 94
   geoTier: high
   geoSignals:
@@ -653,13 +653,13 @@
   category: knowledge-bases
   sampleProfile: https://zenodo.org/records/25268574
   dr: null
-  trancoRank: 3333
+  trancoRank: 3246
   linkType: dofollow
   effort: low
   description: Open research repository by CERN issuing citable DOIs for papers,
     datasets, and software.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed

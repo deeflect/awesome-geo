@@ -10,7 +10,7 @@
   effort: low
   description: News aggregator.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -59,7 +59,7 @@
     queryFitScore: 7
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 2600
+  trancoRank: 2647
 - name: Diigo
   url: https://www.diigo.com
   category: social-bookmarking
@@ -118,7 +118,7 @@
     queryFitScore: 7
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 7066
+  trancoRank: 7275
 - name: Flipboard
   url: https://flipboard.com
   category: social-bookmarking
@@ -128,7 +128,7 @@
   effort: hard
   description: Content curation magazines.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -177,7 +177,7 @@
     queryFitScore: 7
     authorityScore: 8
     linkValueScore: 3
-  trancoRank: 3453
+  trancoRank: 3339
 - name: Pearltrees
   url: https://www.pearltrees.com
   category: social-bookmarking
@@ -187,7 +187,7 @@
   effort: medium
   description: Visual bookmarking platform.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -236,7 +236,7 @@
     queryFitScore: 7
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 13084
+  trancoRank: 13260
 - name: Raindrop.io
   url: https://raindrop.io
   category: social-bookmarking
@@ -246,7 +246,7 @@
   effort: low
   description: Bookmark manager with public collections.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -295,7 +295,7 @@
     queryFitScore: 7
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 24422
+  trancoRank: 24392
 - name: Start.me
   url: https://start.me
   category: social-bookmarking
@@ -354,7 +354,7 @@
     queryFitScore: 7
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 18210
+  trancoRank: 18274
 - name: StumbleUpon / Mix
   url: https://mix.com
   category: social-bookmarking
@@ -364,7 +364,7 @@
   effort: low
   description: Content discovery platform.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -413,7 +413,7 @@
     queryFitScore: 7
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 13680
+  trancoRank: 13869
 - name: Wakelet
   url: https://wakelet.com
   category: social-bookmarking
@@ -423,7 +423,7 @@
   effort: low
   description: Content curation platform.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -472,4 +472,4 @@
     queryFitScore: 7
     authorityScore: 8
     linkValueScore: 5
-  trancoRank: 11293
+  trancoRank: 11385

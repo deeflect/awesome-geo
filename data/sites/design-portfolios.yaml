@@ -10,7 +10,7 @@
   effort: medium
   description: Web design awards directory.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -59,7 +59,7 @@
     queryFitScore: 11
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 12477
+  trancoRank: 12633
 - name: Carbonmade
   url: https://carbonmade.com
   category: design-portfolios
@@ -69,7 +69,7 @@
   effort: low
   description: Online portfolio builder.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -118,7 +118,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 21462
+  trancoRank: 21914
 - name: Cargo
   url: https://cargo.site
   category: design-portfolios
@@ -128,7 +128,7 @@
   effort: medium
   description: Designer portfolio platform.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -177,7 +177,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 16991
+  trancoRank: 17045
 - name: Coroflot
   url: https://www.coroflot.com
   category: design-portfolios
@@ -236,7 +236,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 37757
+  trancoRank: 37762
 - name: CSS Design Awards
   url: https://www.cssdesignawards.com
   category: design-portfolios
@@ -246,7 +246,7 @@
   effort: medium
   description: CSS/web design awards.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -295,7 +295,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 107939
+  trancoRank: 108042
 - name: Dunked
   url: https://dunked.com
   category: design-portfolios
@@ -305,7 +305,7 @@
   effort: low
   description: Portfolio hosting for creatives.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -354,7 +354,7 @@
     queryFitScore: 11
     authorityScore: 4
     linkValueScore: 5
-  trancoRank: 321925
+  trancoRank: 320711
 - name: Figma Community
   url: https://figma.com/community
   category: design-portfolios
@@ -413,19 +413,19 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 857
+  trancoRank: 852
 - name: LottieFiles
   url: https://lottiefiles.com
   category: design-portfolios
   sampleProfile: https://lottiefiles.com/lottiefiles
   dr: null
-  trancoRank: 21502
+  trancoRank: 20321
   linkType: dofollow
   effort: low
   description: Free public profiles and portfolios for motion designers publishing
     Lottie animations.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -483,7 +483,7 @@
   effort: low
   description: Design inspiration platform.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -532,7 +532,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 47808
+  trancoRank: 47665
 - name: SiteInspire
   url: https://www.siteinspire.com
   category: design-portfolios
@@ -591,4 +591,4 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 135964
+  trancoRank: 134457

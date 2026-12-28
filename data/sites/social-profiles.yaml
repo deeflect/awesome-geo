@@ -47,7 +47,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   geoScore: 82
   geoTier: high
   geoSignals:
@@ -57,7 +57,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 3605
+  trancoRank: 3587
   sampleProfile: https://about.me/ev
 - name: Behance
   url: https://behance.net
@@ -115,7 +115,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 3
-  trancoRank: 605
+  trancoRank: 613
   sampleProfile: https://behance.net/dkargaev
 - name: Bio.link
   url: https://bio.link
@@ -175,7 +175,7 @@
     queryFitScore: 11
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 28633
+  trancoRank: 28741
 - name: Bluesky
   url: https://bsky.app
   category: social-profiles
@@ -185,7 +185,7 @@
   effort: medium
   description: Decentralized microblogging.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -234,7 +234,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 393
+  trancoRank: 392
 - name: Carrd
   url: https://carrd.com
   category: social-profiles
@@ -244,7 +244,7 @@
   effort: low
   description: One-page personal sites.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -293,7 +293,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 35341
+  trancoRank: 35259
 - name: Daily.dev
   url: https://daily.dev
   category: social-profiles
@@ -303,7 +303,7 @@
   effort: medium
   description: Developer news with profiles.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -352,7 +352,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 30183
+  trancoRank: 31450
 - name: Discord
   url: https://discord.com
   category: social-profiles
@@ -362,7 +362,7 @@
   effort: medium
   description: Community platform with server listings.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -411,7 +411,7 @@
     queryFitScore: 11
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 185
+  trancoRank: 187
 - name: Dribbble
   url: https://dribbble.com
   category: social-profiles
@@ -458,7 +458,7 @@
     bytespider: allowed
   indexable: true
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   geoScore: 84
   geoTier: high
   geoSignals:
@@ -468,7 +468,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 1842
+  trancoRank: 1845
   sampleProfile: https://dribbble.com/simplebits
 - name: Flickr
   url: https://flickr.com
@@ -479,7 +479,7 @@
   effort: low
   description: Photo sharing with profile links.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -528,7 +528,7 @@
     queryFitScore: 11
     authorityScore: 12
     linkValueScore: 5
-  trancoRank: 189
+  trancoRank: 192
 - name: Goodreads
   url: https://www.goodreads.com
   category: social-profiles
@@ -587,7 +587,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 500
+  trancoRank: 502
 - name: Gravatar
   url: https://gravatar.com
   category: social-profiles
@@ -634,7 +634,7 @@
     bytespider: blocked
   indexable: true
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   geoScore: 77
   geoTier: high
   geoSignals:
@@ -644,20 +644,20 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 183
+  trancoRank: 188
   sampleProfile: https://gravatar.com/automattic
 - name: Gumroad
   url: https://gumroad.com
   category: social-profiles
   sampleProfile: https://gumroad.gumroad.com
   dr: null
-  trancoRank: 3014
+  trancoRank: 2971
   linkType: mixed
   effort: medium
   description: Free creator storefront and bio profile subdomains for digital
     products, templates, and books.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -715,7 +715,7 @@
   effort: medium
   description: Photo/video with bio link.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -764,19 +764,19 @@
     queryFitScore: 11
     authorityScore: 15
     linkValueScore: 4
-  trancoRank: 14
+  trancoRank: 13
 - name: Keybase
   url: https://keybase.io
   category: social-profiles
   sampleProfile: https://keybase.io/chris
   dr: null
-  trancoRank: 10918
+  trancoRank: 11039
   linkType: dofollow
   effort: low
   description: Cryptographic identity directory linking verified domains, GitHub,
     and social accounts for sameAs disambiguation.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -883,7 +883,7 @@
     queryFitScore: 11
     authorityScore: 8
     linkValueScore: 4
-  trancoRank: 1062
+  trancoRank: 1058
 - name: Linktree
   url: https://linktr.ee
   category: social-profiles
@@ -893,7 +893,7 @@
   effort: medium
   description: Link-in-bio platform.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -942,7 +942,7 @@
     queryFitScore: 11
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 273
+  trancoRank: 275
 - name: Mastodon
   url: https://mastodon.social
   category: social-profiles
@@ -952,7 +952,7 @@
   effort: medium
   description: Federated social profile
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -1001,7 +1001,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 2658
+  trancoRank: 2683
 - name: Mesh
   url: https://me.sh
   category: social-profiles
@@ -1011,7 +1011,7 @@
   effort: low
   description: Personal CRM, formerly Clay.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1060,7 +1060,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 5
-  trancoRank: 106871
+  trancoRank: 106682
 - name: Peerlist
   url: https://peerlist.io
   category: social-profiles
@@ -1119,7 +1119,7 @@
     queryFitScore: 11
     authorityScore: 6
     linkValueScore: 4
-  trancoRank: 167963
+  trancoRank: 165037
 - name: Pinterest
   url: https://pinterest.com
   category: social-profiles
@@ -1129,7 +1129,7 @@
   effort: medium
   description: Visual bookmarking with profile links.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -1188,7 +1188,7 @@
   effort: low
   description: Podcast hosting with profiles, formerly Spotify for Podcasters.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -1246,7 +1246,7 @@
   effort: low
   description: Messaging with public channels.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1295,7 +1295,7 @@
     queryFitScore: 11
     authorityScore: 12
     linkValueScore: 5
-  trancoRank: 99
+  trancoRank: 100
 - name: Threads
   url: https://www.threads.com
   category: social-profiles
@@ -1305,7 +1305,7 @@
   effort: medium
   description: Meta microblogging platform.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -1354,7 +1354,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 4
-  trancoRank: 534
+  trancoRank: 531
 - name: TikTok
   url: https://tiktok.com
   category: social-profiles
@@ -1364,7 +1364,7 @@
   effort: medium
   description: Short video with bio link.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: blocked
     gptBot: blocked
@@ -1413,7 +1413,7 @@
     queryFitScore: 11
     authorityScore: 13
     linkValueScore: 4
-  trancoRank: 64
+  trancoRank: 65
 - name: Twitch
   url: https://twitch.tv
   category: social-profiles
@@ -1423,7 +1423,7 @@
   effort: medium
   description: Streaming platform with bio links.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: allowed
@@ -1472,13 +1472,13 @@
     queryFitScore: 11
     authorityScore: 12
     linkValueScore: 4
-  trancoRank: 244
+  trancoRank: 248
 - name: Unsplash
   url: https://unsplash.com
   category: social-profiles
   sampleProfile: https://unsplash.com/@unsplash
   dr: null
-  trancoRank: 428
+  trancoRank: 432
   linkType: mixed
   effort: medium
   description: High-authority photography platform with public contributor
@@ -1591,7 +1591,7 @@
     queryFitScore: 11
     authorityScore: 13
     linkValueScore: 4
-  trancoRank: 84
+  trancoRank: 85
 - name: WhatsApp Channels
   url: https://whatsapp.com/channel
   category: social-profiles
@@ -1601,7 +1601,7 @@
   effort: low
   description: Meta messaging channels.
   verified: true
-  lastVerified: 2026-12-24
+  lastVerified: 2026-12-28
   aiAccess:
     oaiSearchBot: allowed
     gptBot: blocked
@@ -1650,7 +1650,7 @@
     queryFitScore: 11
     authorityScore: 10
     linkValueScore: 5
-  trancoRank: 61
+  trancoRank: 64
 - name: X / Twitter
   url: https://x.com
   category: social-profiles
@@ -1707,7 +1707,7 @@
     queryFitScore: 11
     authorityScore: 13
     linkValueScore: 3
-  trancoRank: 47
+  trancoRank: 44
   sampleProfile: https://x.com/deeflectcom
 - name: YouTube
   url: https://youtube.com

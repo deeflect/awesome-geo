@@ -315,6 +315,7 @@ More guides on [geo.deeflect.com/guides](https://geo.deeflect.com/guides/):
 - [Broadcastwell free check](https://app.broadcastwell.com/start): asks AI engines three questions your buyers ask and shows every answer in full, with the companies it names and the pages it cites; no card and no account needed
 - [Geordy](https://geordy.ai/): writes a clean copy of each page for AI tools, plus llms.txt, and shows which AI crawlers fetch those copies; the free plan covers one site with up to 5 pages and needs an account, higher limits are paid
 - [Mentioned Studio AI Visibility Checker](https://mentionedstudio.com/en/resources/ai-visibility-checker/): writes 10 shopper-style questions for your brand and category; you ask them in ChatGPT, Gemini and Perplexity, record the answers, and get a score for how often they name your brand versus competitors; questions and score are generated in the browser, no account required
+- [Sigzen AI Crawler Check](https://sigzenai.com/free-tools/ai-crawler-check): free, no-signup check of a site's robots.txt against 16 named AI crawlers, including GPTBot, OAI-SearchBot, ClaudeBot and Googlebot, showing for each crawler whether it is allowed and the line that decides it; reads only /robots.txt and stores nothing about the domain
 
 ### AI Crawler User-Agents
 

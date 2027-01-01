@@ -152,6 +152,7 @@ This list helps you build that foundation — for free. To see where your own si
 | [Bing Places](https://www.bing.com/forbusiness) | 48 | mixed | medium | ✅ Open | 88/100 | Bing business listings. |
 | [Chamber of Commerce](https://www.chamberofcommerce.com) | 47 | dofollow | low | ✅ Open | 82/100 | Business membership directory. |
 | [SaaSHub](https://www.saashub.com) | — | mixed | medium | ✅ Open | 77/100 | Independent software alternatives directory with product profiles and category comparisons. |
+| [AffiliList](https://www.affililist.com/submit) | 30+ | Dofollow | SaaS Affiliate Directory | SaaS Affiliate Directory | SaaS Affiliate Directory | Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs |
 
 <details>
 <summary>🟡 Medium GEO Value (12 platforms)</summary>
